@@ -41,21 +41,22 @@ hd = wb.active
 hd.title = "HuongDan"
 hd.column_dimensions["A"].width = 110
 noi_dung = [
-    ("KPI-SX · BỘ KPI SẢN XUẤT · v0.2 nháp · 14/11/2026 · nhóm Nhân sự", f_tieude),
+    ("KPI-SX · BỘ KPI SẢN XUẤT · v0.5 nháp · 28/11/2026 · nhóm Nhân sự", f_tieude),
     ("Trạng thái: bản nháp, chưa duyệt. Đi kèm Bộ KPI sản xuất (KPI-SX) và Khung KPI của Công ty.", f_thuong),
     ("", f_thuong),
     ("1. Các sheet", f_dam),
     ("NhapTuan: đội trưởng (hoặc Đại diện ISO) chép số đếm từ phiếu NS-14 mỗi tuần, ô nền vàng. Dòng TỔNG THÁNG tự cộng.", f_thuong),
-    ("ChamXuong: 7 KPI xưởng. Tử số, mẫu số lấy tự động từ NhapTuan (X-01, 02, 03, 05, 06); X-04, X-07 nhập tay (ô vàng). Cột Chỉ tiêu để trống tới khi Giám đốc chốt cuối 03/2027.", f_thuong),
+    ("ChamXuong: 7 KPI xưởng. Tử số, mẫu số lấy tự động từ NhapTuan (X-01, 02, 03, 05, 06); X-04, X-07 nhập tay (ô vàng). Cột Chỉ tiêu để trống tới khi Giám đốc duyệt chỉ tiêu tạm quý 1/2027 (trước 10/01/2027) hoặc chốt chính thức cuối 03/2027.", f_thuong),
     ("ChamTho: 5 KPI thợ (phương án A). Mã NV001… là mã giả. T-01 lấy tổng điểm xưởng; điểm T-01 của kỳ quý là trung bình điểm xưởng của 3 tháng trong quý (ghi tay vào ô T-01, vì file chỉ chứa số liệu một tháng).", f_thuong),
     ("Mỗi xưởng một file: CN1 và CN2 dùng hai bản sao riêng (ghi tên xưởng ở ô NhapTuan!E1). Không nhập số hai xưởng vào cùng một file.", f_thuong),
+    ("HaiKhoan (từ v0.4; v0.5: chấm và trả từ 01/01/2027, sáu tháng đầu để đánh giá, điều chỉnh): hai khoản thưởng KPI 1 (theo tháng) và KPI 2 (theo quý), độc lập. Ô vàng điểm, ngưỡng, tỷ trọng để trống chờ Giám đốc; chưa có thì chỉ báo 'Chờ GĐ chốt thang'. Không tính tiền.", f_thuong),
     ("ViecCanXacNhan: các điểm còn chờ.", f_thuong),
     ("", f_thuong),
     ("2. Cách tính điểm (Khung KPI mục 5)", f_dam),
     ("Càng cao càng tốt: Điểm = KQ ÷ Chỉ tiêu × 100, tối đa 120.", f_thuong),
     ("Càng thấp càng tốt: KQ = 0 → 120; còn lại Điểm = Chỉ tiêu ÷ KQ × 100, tối đa 120.", f_thuong),
     ("Mục tiêu bằng 0 (an toàn): 0 vụ tai nạn lao động → 100; có tai nạn lao động → 0. Sự cố không ai bị thương không trừ điểm, chỉ theo dõi ở X-P3.", f_thuong),
-    ("KPI chưa có chỉ tiêu hoặc chưa có số liệu: ghi 'Chưa chấm', tỷ trọng tự chia lại cho KPI còn lại (cột Tỷ trọng dùng).", f_thuong),
+    ("KPI chưa có chỉ tiêu hoặc chưa có số liệu: dùng nguồn chính; chưa có thì chấm tạm (Khung KPI mục 5A, bảng Cách chấm tạm); chưa có cả cách tạm mới ghi 'Chưa chấm', tỷ trọng tự chia lại cho KPI còn lại (cột Tỷ trọng dùng).", f_thuong),
     ("Nếu các KPI chấm được cộng lại dưới 50% tỷ trọng: không ra tổng điểm, không xếp loại (đề xuất).", f_thuong),
     ("Xếp loại (đề xuất): A ≥ 90 · B 75 đến dưới 90 · C 60 đến dưới 75 · D dưới 60.", f_thuong),
     ("", f_thuong),
@@ -63,7 +64,7 @@ noi_dung = [
     ("Không nhập tay vào ô có công thức (nền trắng). Chỉ nhập ô nền vàng.", f_thuong),
     ("Không ghi tên người thật vào file này nếu file nằm ngoài thư mục 02_HO SO NHAN SU. Dùng mã nhân sự.", f_thuong),
     ("Số trong file là DỮ LIỆU GIẢ để thử công thức. Xoá trước khi dùng thật.", f_thuong),
-    ("Kỳ 01–03/2027: chỉ đo mốc, không chấm điểm. Kỳ chấm đầu: quý 2/2027. Kỳ đầu không gắn tiền (đề xuất).", f_thuong),
+    ("Từ 01/01/2027: chấm và trả (KPI 1 theo tháng, KPI 2 theo quý); sáu tháng đầu để đánh giá, điều chỉnh. Quý 1/2027 dùng chỉ tiêu tạm do đội trưởng đề xuất, Giám đốc duyệt trước 10/01/2027; chỉ tiêu chính thức chốt cuối 03/2027, áp từ quý 2.", f_thuong),
     ("Ô kiểm tổng tỷ trọng ở ChamXuong và ChamTho phải hiện 'Đúng 100%'.", f_thuong),
     ("Mở bằng Excel và nhấn Lưu sau khi nhập số, để Excel tính lại và lưu kết quả công thức (trình xem ngoài Excel có thể hiện ô trống).", f_thuong),
 ]
@@ -171,7 +172,7 @@ ke(cx, 4, rt + 5, 1, 13)
 for c, w in zip("ABCDEFGHIJKLM", [8, 34, 9, 9, 9, 14, 11, 11, 10, 11, 11, 12, 48]):
     cx.column_dimensions[c].width = w
 cx.conditional_formatting.add(f"H{rt+1}", FormulaRule(formula=[f'LEFT(H{rt+1},3)="SAI"'], fill=PatternFill("solid", fgColor="F4CCCC")))
-cx.cell(rt + 7, 1, "Ô nền vàng: nhập tay. Chỉ tiêu (cột G) để trống tới khi Giám đốc chốt cuối 03/2027 (theo ST-05). Tỷ trọng (cột H) là đề xuất của nhóm Nhân sự, Giám đốc chốt.").font = f_gia
+cx.cell(rt + 7, 1, "Ô nền vàng: nhập tay. Chỉ tiêu (cột G) để trống tới khi Giám đốc duyệt chỉ tiêu tạm quý 1/2027 hoặc chốt chính thức cuối 03/2027 (theo ST-05). Tỷ trọng (cột H) là đề xuất của nhóm Nhân sự, Giám đốc chốt.").font = f_gia
 
 # ---------- Sheet ChamTho ----------
 th = wb.create_sheet("ChamTho")
@@ -247,16 +248,69 @@ viec = [
     ("X1", "Tỷ trọng 7 KPI xưởng và 5 KPI thợ", "Giám đốc"),
     ("X2", "Phương án A cho KPI thợ", "Giám đốc"),
     ("X3", "Người đo X-01 → X-04 (ST-05 đang chờ)", "Giám đốc qua nhóm ISO"),
-    ("X4", "Chỉ tiêu mọi KPI: chốt cuối 03/2027 sau 3 tháng đo mốc", "Giám đốc"),
+    ("X4", "Chỉ tiêu mọi KPI: tạm quý 1/2027 duyệt trước 10/01/2027; chính thức chốt cuối 03/2027 sau 3 tháng đo mốc", "Giám đốc"),
     ("X5", "Nguồn T-03: phiếu công đoạn SX-01 có ô tự kiểm không", "Nhóm ISO, nhóm BM"),
     ("X6", "NS-14 và HS-01 ghi trùng ngày – đã chốt 14/11: thử giữ 3 cột ngày; khi HS-01 chạy bỏ cột, Phó Giám đốc lọc từ HS-01", "Xong"),
     ("X7", "Thang điểm, trần 120, mức A–D", "Giám đốc"),
+    ("X8", "Hai khoản thưởng (sheet HaiKhoan): duyệt phương án; điểm đủ, ngưỡng, điểm khi vượt ngưỡng của KPI 1; tỷ trọng KPI 2; hệ số; mức cơ sở; cách tính lợi nhuận", "Giám đốc"),
+    ("X9", "Nguồn số liệu còn thiếu: sổ đi trễ, bảng chấm công, ghi nhận không mang bảo hộ, định mức công đoạn, phiếu hàng lỗi, phiếu khắc phục, SX-01, báo cáo lợi nhuận", "Giám đốc, nhóm ISO, kế toán"),
 ]
 for i, v in enumerate(viec, 2):
     dong(vx, i, list(v))
 ke(vx, 1, len(viec) + 1, 1, 3)
 vx.column_dimensions["A"].width = 6; vx.column_dimensions["B"].width = 70; vx.column_dimensions["C"].width = 26
 
+# ---------- Sheet HaiKhoan (v0.4): hai khoản thưởng KPI độc lập, theo Phụ lục 2 Quy chế thưởng; ô vàng để trống chờ Giám đốc ----------
+hk = wb.create_sheet("HaiKhoan")
+hk["A1"] = "HAI KHOẢN THƯỞNG KPI ĐỘC LẬP – phương án trình Giám đốc, chưa chốt (Khung KPI mục 5A, KPI-SX mục 4A)"; hk["A1"].font = f_tieude
+hk["A2"] = "Ô nền vàng để TRỐNG: điểm, ngưỡng, tỷ trọng, mức tiền do Giám đốc chốt. Chưa nhập thì bảng báo 'Chờ GĐ chốt thang'. Không tính tiền. Mã nhân sự, không ghi tên."; hk["A2"].font = f_gia
+hk["A4"] = "A. KPI 1 – chuyên cần, tác phong, kỷ luật nội quy (theo tháng, mọi người thuộc quy chế); thang theo Phụ lục 2 Quy chế thưởng"; hk["A4"].font = f_dam
+dong(hk, 5, ["Mã", "Việc đếm", "Điểm đủ", "Ngưỡng giảm (từ … lần)", "Điểm khi vượt ngưỡng", "Nguồn, ghi chú", "Kiểm", "Đề xuất khởi điểm (không phải số đã chốt)"], f_dam, nen_dau)
+dxs = {"K1-01": "Điểm đủ 3; từ 3 lần → 1 điểm", "K1-02": "Điểm đủ 3; từ 1 buổi → 0 điểm", "K1-03": "Điểm đủ 2; từ 1 biên bản → 0 điểm", "K1-04": "Điểm đủ 2; từ 3 lần → 1 điểm"}
+kh1 = [("K1-01", "Đi trễ (lần/tháng)", "Sổ ghi đi trễ – chưa có nguồn"),
+       ("K1-02", "Nghỉ không phép, không báo (buổi/tháng)", "Bảng chấm công – chờ xác nhận có chưa; nghỉ có lương theo luật, nghỉ chế độ bảo hiểm không tính"),
+       ("K1-03", "Vi phạm nội quy đã lập biên bản, đã có kết luận hoặc đã giải trình (số biên bản/tháng)", "Hồ sơ kỷ luật; người tự báo ngay không tính"),
+       ("K1-04", "Không mang bảo hộ (lần/tháng)", "Ghi nhận của đội trưởng – chưa có nguồn")]
+for i, (m, t, g) in enumerate(kh1, 6):
+    dong(hk, i, [m, t, None, None, None, g, f'=IF(AND(ISNUMBER(C{i}),ISNUMBER(E{i}),E{i}>C{i}),"Điểm khi vượt > điểm đủ","")', dxs[m]])
+    for c in (3, 4, 5):
+        hk.cell(i, c).fill = nen_nhap
+dong(hk, 10, ["", "Điểm tối đa của tháng (tự cộng các điểm đủ)", '=IF(COUNT(C6:C9)<4,"",SUM(C6:C9))', "", "", "Bỏ một tiêu chí thì nhập 0 cả 3 ô (điểm đủ, ngưỡng, điểm khi vượt); điểm khi vượt không lớn hơn điểm đủ"])
+ke(hk, 5, 10, 1, 8)
+hk["A12"] = "Nhập số đếm theo người trong tháng (nền vàng; nhập 0 nếu không có, ô trống không tính là 0)"; hk["A12"].font = f_dam
+dong(hk, 13, ["Mã NV", "Đi trễ (K1-01)", "Nghỉ không phép (K1-02)", "Biên bản (K1-03)", "Không bảo hộ (K1-04)", "Điểm đạt", "Tỷ lệ % đạt KPI 1"], f_dam, nen_dau)
+for r in range(14, 20):
+    for c in range(1, 6):
+        hk.cell(r, c).fill = nen_nhap
+    hk.cell(r, 6, f'=IF(COUNT(B{r}:E{r})=0,"",IF(COUNT(B{r}:E{r})<4,"Nhập đủ 4 việc (0 nếu không có)",IF(COUNTIF($G$6:$G$9,"Điểm*")>0,"Sửa điểm khi vượt ≤ điểm đủ",IF(COUNT($C$6:$E$9)<12,"Chờ GĐ chốt thang",IF(B{r}>=$D$6,$E$6,$C$6)+IF(C{r}>=$D$7,$E$7,$C$7)+IF(D{r}>=$D$8,$E$8,$C$8)+IF(E{r}>=$D$9,$E$9,$C$9)))))')
+    hk.cell(r, 7, f'=IF(ISNUMBER(F{r}),IF(N($C$10)>0,F{r}/$C$10,"Chờ GĐ chốt thang"),"")').number_format = "0%"
+ke(hk, 13, 19, 1, 7)
+# Chặn số âm ở ô nhập số đếm và ô điểm, ngưỡng (R4, 15/11 -> 28/11/2026)
+dv_so = DataValidation(type="decimal", operator="greaterThanOrEqual", formula1="0", allow_blank=True,
+                       errorTitle="Số không hợp lệ", error="Nhập số không âm (0 nếu không có).", showErrorMessage=True)
+hk.add_data_validation(dv_so)
+dv_so.add("B14:E19"); dv_so.add("C6:E9")
+hk["A20"] = "Tỷ lệ % đạt KPI 1 của tháng = tổng điểm đạt ÷ điểm tối đa (từ 0% đến 100%). Không xếp loại KPI 1. KPI 1 độc lập với KPI 2; không nhân tỷ lệ ngày công; không phạt tiền, không cắt lương; chỉ đếm sự việc, không chấm cảm nhận."; hk["A20"].font = f_gia
+hk["A22"] = "B. KPI 2 – hiệu suất, lợi nhuận, chính xác, đầu mục công việc theo quy trình (theo quý; người có bộ KPI; xếp loại A, B, C, D = 0)"; hk["A22"].font = f_dam
+dong(hk, 23, ["Mã", "Nhóm", "Tiêu chí", "Đối tượng", "Nguồn dữ liệu", "Ai ghi", "Tỷ trọng", "Trạng thái nguồn", "Cách chấm tạm (6 tháng đầu)"], f_dam, nen_dau)
+kh2 = [("T-06", "Hiệu suất", "Sản lượng so với định mức công đoạn (chưa có định mức: tạm T-01)", "Thợ", "Định mức công đoạn", "Đội trưởng", "Định mức chưa có"),
+       ("X-08", "Lợi nhuận", "Lợi nhuận hoặc giá trị gia tăng của xưởng trong quý", "Đội trưởng", "Báo cáo kế toán theo xưởng", "Kế toán", "Chưa có"),
+       ("K-01", "Lợi nhuận", "Lợi nhuận gộp của các đơn đã bán, tính trên tiền đã thu trong quý", "Người phụ trách kinh doanh (đề xuất)", "Sổ bán hàng, tiền đã thu", "Kế toán", "Chưa có"),
+       ("P-01", "Lợi nhuận", "Lợi nhuận phần mình phụ trách trong quý", "Phó Giám đốc", "Báo cáo kế toán", "Kế toán", "Chưa có"),
+       ("T-07", "Chính xác", "Lỗi do công đoạn sau hoặc khách phát hiện, tính theo công đoạn, không theo tên người; lỗi tự báo không trừ", "Thợ", "Phiếu hàng lỗi, nhóm HÀNG LỖI", "Đội trưởng", "Phiếu hàng lỗi chưa có mẫu"),
+       ("T-03", "Quy trình", "Tự kiểm và ghi phiếu", "Thợ", "Phiếu công đoạn SX-01", "Chờ xác nhận", "SX-01 chưa phát hành"),
+       ("T-04", "Quy trình", "Kiểm cuối ca", "Thợ", "NS-12", "Chờ xác nhận", "Có (cần ghi người đứng máy theo ca)"),
+       ("T-08", "Quy trình", "Đóng phiếu khắc phục đúng hạn", "Thợ", "Phiếu khắc phục", "Đội trưởng", "Phiếu khắc phục chưa có mẫu"),
+       ("T-05", "Quy trình", "Báo lỗi, góp cách sửa", "Thợ", "Nhóm HÀNG LỖI; biên bản họp thứ Hai", "Đội trưởng", "Có")]
+tam = {"T-06": "Dùng điểm tổ (T-01)", "X-08": "Báo cáo tay hằng quý từ sổ kế toán; chưa lập được thì chưa chấm, chia lại tỷ trọng", "K-01": "Như X-08", "P-01": "Như X-08", "T-07": "Đếm từ nhóm HÀNG LỖI (ảnh, công đoạn); chưa tách được thì dùng X-03 của xưởng", "T-03": "Kiểm mẫu hằng tuần, ghi tay (số mẫu: GĐ quyết); có SX-01 thì dùng SX-01", "T-04": "Dùng NS-12", "T-08": "Đếm việc khắc phục đúng hạn trong biên bản họp thứ Hai", "T-05": "Nhóm HÀNG LỖI; biên bản họp thứ Hai"}
+for i, (m, n, t, d, s, w, tt) in enumerate(kh2, 24):
+    dong(hk, i, [m, n, t, d, s, w, None, tt, tam[m]]); hk.cell(i, 7).fill = nen_nhap
+ke(hk, 23, 32, 1, 9)
+hk["A33"] = "Ngoài hai khoản: T-02 Tay nghề (dùng cho xét nâng bậc, không tính thưởng); T-01 Kết quả của tổ (tạm thay hiệu suất cho tới khi có định mức). Điểm KPI 2 tính ở ChamXuong, ChamTho khi có tỷ trọng."; hk["A33"].font = f_gia
+hk["A35"] = "C. THƯỞNG (không tính tiền trong file này)"; hk["A35"].font = f_dam
+hk["A36"] = "KPI 1 = mức cơ sở chung × hệ số lương × tỷ lệ % đạt của tháng (không theo doanh thu; trả hằng tháng; chi ngoài quỹ lợi nhuận, có trần năm). KPI 2 = mức cơ sở KPI 2 của nhóm lương × hệ số xếp loại KPI 2 (A, B, C; D = 0), chi trong quỹ % lợi nhuận. Hai khoản độc lập, chấm và trả từ 01/01/2027, sáu tháng đầu để đánh giá, điều chỉnh. Mức cơ sở, hệ số lương, trần: Giám đốc chốt, ghi ở quy chế thưởng."; hk["A36"].font = f_thuong
+for col, w in zip("ABCDEFGHI", (9, 24, 40, 24, 24, 28, 26, 30, 40)):
+    hk.column_dimensions[col].width = w
 for ws in wb.worksheets:
     ws.sheet_view.showGridLines = False
 # Trang in: ngang, vừa 1 trang theo chiều rộng, để cột không bị cắt sang trang khác (15/11/2026)

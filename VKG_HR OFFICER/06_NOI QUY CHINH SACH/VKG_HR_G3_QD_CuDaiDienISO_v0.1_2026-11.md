@@ -17,20 +17,19 @@ Căn cứ yêu cầu của tiêu chuẩn ISO 9001 điều 5.3 về giao trách n
 **QUYẾT ĐỊNH:**
 
 **Điều 1. Cử Đại diện ISO**
-Cử Ông/Bà ………………………, hiện làm ……………………… [đề xuất: nhân viên kỹ thuật], làm **Đại diện ISO** của Công ty kể từ ngày …… tháng …… năm 2026. Ông/Bà vẫn làm công việc hiện tại.
+Giám đốc Đỗ Việt Khoa kiêm nhiệm **Đại diện ISO** của Công ty kể từ ngày …… tháng …… năm 2026, cho đến khi có quyết định cử người khác.
 
 **Điều 2. Nhiệm vụ, quyền hạn**
 1. Nhiệm vụ theo phụ lục nhiệm vụ kiêm nhiệm JD-KN mục 1: giữ danh mục tài liệu, bản đang hiệu lực; kiểm chung tài liệu mới; cấp mã khi được giao; đo, tổng hợp số liệu mục tiêu chất lượng M1–M5 (ST-05); chuẩn bị họp tuần ISO, xem xét lãnh đạo; lập lịch đánh giá nội bộ; báo Giám đốc kết quả hệ thống và cơ hội cải tiến.
 2. Quyền hạn theo ST-04 mục 7: yêu cầu bộ phận nộp hồ sơ, số liệu đúng hạn; thu tài liệu hết hiệu lực; báo Giám đốc khi thấy làm sai hệ thống.
-3. Thời gian dành cho nhiệm vụ Đại diện ISO: khoảng 20–30% thời gian làm việc; tỷ trọng nhiệm vụ của công việc hiện tại giảm tương ứng.
-4. Báo cáo trực tiếp: Giám đốc.
+3. Thời gian dành cho nhiệm vụ Đại diện ISO: khoảng 20–30% thời gian làm việc.
 
 **Điều 3. Quyền lợi**
-Phụ cấp kiêm nhiệm (nếu có) theo Quy chế lương VKG/HR/QC-001/2026, ghi tại phụ lục hợp đồng lao động ký cùng ngày.
+Phụ cấp kiêm nhiệm: [GĐ QUYẾT].
 
 **Điều 4. Hiệu lực và thi hành**
 1. Quyết định này có hiệu lực kể từ ngày ký.
-2. Ông/Bà có tên tại Điều 1, Phó Giám đốc, người phụ trách tổ sản xuất các xưởng và các cá nhân liên quan chịu trách nhiệm thi hành Quyết định này.
+2. Phó Giám đốc Kinh doanh, Phó Giám đốc Sản xuất, người phụ trách tổ sản xuất các xưởng và các cá nhân liên quan chịu trách nhiệm thi hành Quyết định này.
 
 **GIÁM ĐỐC**
 (Ký, ghi rõ họ tên, đóng dấu)
@@ -46,7 +45,7 @@ Phụ cấp kiêm nhiệm (nếu có) theo Quy chế lương VKG/HR/QC-001/2026,
 
 ### Ghi chú soạn thảo (không đưa vào bản ký)
 
-Soạn sẵn từ mẫu `VKG_HR_G3_MauQuyetDinhGiaoNhiemVu` theo R3 dòng 22 (H3: cử trước 30/11/2026). Vai kiêm nhiệm, không phải người quản lý: không cần nghị quyết Hội đồng thành viên (R3). Số do HR-00 cấp khi Giám đốc ký (đề xuất số tạm VKG/HR/QĐ-008/2026 nếu ký trước các quyết định khác). Tên người: Giám đốc ghi khi ký. Trạng thái: đã viết, chưa kiểm, chưa duyệt · v0.1 – 14/11/2026 · phiên HR-00b · không quốc hiệu (HT-016).
+Soạn sẵn từ mẫu `VKG_HR_G3_MauQuyetDinhGiaoNhiemVu` theo R3 dòng 22 (H3: cử trước 30/11/2026). Vai kiêm nhiệm, không phải người quản lý: không cần nghị quyết Hội đồng thành viên (R3). Số do HR-00 cấp khi Giám đốc ký (đề xuất số tạm VKG/HR/QĐ-008/2026 nếu ký trước các quyết định khác). 27/11/2026 Giám đốc chọn kiêm nhiệm Đại diện ISO (bỏ tên người và phụ cấp theo HĐLĐ; điểm phụ cấp [GĐ QUYẾT]). Trạng thái: đã viết, chưa kiểm, chưa duyệt · v0.1 – 14/11/2026 · phiên HR-00b · không quốc hiệu (HT-016).
 
 ### Lịch sử
 

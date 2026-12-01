@@ -17,14 +17,14 @@ Xét đề nghị của Giám đốc,
 **QUYẾT NGHỊ:**
 
 **Điều 1. Cơ cấu tổ chức quản lý**
-Thông qua cơ cấu tổ chức quản lý của Công ty gồm: Hội đồng thành viên; Giám đốc; Phó Giám đốc; các bộ phận Kỹ thuật, Kế toán, Sản xuất (tổ sản xuất xưởng CN1 – Chi nhánh và xưởng CN2 – Địa điểm kinh doanh Phước Tân), theo khung tại mục 2 tài liệu "Sơ đồ tổ chức, chức danh, trách nhiệm" (ST-04) kèm theo.
+Thông qua cơ cấu tổ chức quản lý của Công ty gồm: Hội đồng thành viên; Giám đốc; Phó Giám đốc Kinh doanh; Phó Giám đốc Sản xuất (tuyển mới, Giám đốc trực tiếp làm các việc của vị trí này đến khi có người); các bộ phận Kỹ thuật, Kế toán, Sản xuất (tổ sản xuất xưởng CN1 – Chi nhánh và xưởng CN2 – Địa điểm kinh doanh Phước Tân), theo khung tại mục 2 tài liệu "Sơ đồ tổ chức, chức danh, trách nhiệm" (ST-04) kèm theo.
 
 **Điều 2. Giao Giám đốc**
 Giao Giám đốc ban hành chi tiết sơ đồ tổ chức, danh mục chức danh, ma trận trách nhiệm, quyền hạn, mô tả công việc (ST-04 và JD) và bổ nhiệm, giao nhiệm vụ các vị trí không thuộc thẩm quyền Hội đồng thành viên.
 
-**Điều 3. Phó Giám đốc** [chọn một]
-- (Phương án A) Chấp thuận việc Giám đốc bổ nhiệm Ông Vũ Văn Tích giữ chức vụ Phó Giám đốc.
-- (Phương án B) Bổ nhiệm Ông Vũ Văn Tích giữ chức vụ Phó Giám đốc kể từ ngày ……; tiền lương, phụ cấp: …….
+**Điều 3. Phó Giám đốc Kinh doanh** [chọn một; Phó Giám đốc Sản xuất sẽ bổ nhiệm bằng quyết định riêng khi tuyển được người]
+- (Phương án A) Chấp thuận việc Giám đốc bổ nhiệm Ông Vũ Văn Tích giữ chức vụ Phó Giám đốc Kinh doanh.
+- (Phương án B) Bổ nhiệm Ông Vũ Văn Tích giữ chức vụ Phó Giám đốc Kinh doanh kể từ ngày ……; tiền lương, phụ cấp: …….
 
 **Điều 4. Kế toán trưởng**
 1. Chấp thuận việc thuê dịch vụ kế toán có kế toán trưởng của …… (tên đơn vị dịch vụ) từ ngày ……; Giám đốc ký hợp đồng dịch vụ, phí dịch vụ: …… (NĐ 174/2016 Đ.22). Trong thời gian thuê dịch vụ, đơn vị dịch vụ đảm nhận phần kế toán trưởng theo hợp đồng.
@@ -56,5 +56,9 @@ Mẫu soạn theo rà soát R3 dòng 1, 15, 18 (mức Cao): Luật DN Đ.55 k.2 
 
 ### Đã sửa theo câu trả lời R3-47 của Giám đốc (15/11/2026, tối)
 
-- Giám đốc trả lời "2": hiểu là phương án (2) – thuê ngay dịch vụ kế toán có kế toán trưởng, người trong công ty học lớp bồi dưỡng, có chứng chỉ thì chuyển về. Điều 4 viết lại thành ba khoản: (1) thuê dịch vụ, (2) cử người học, (3) bổ nhiệm khi có chứng chỉ. Bỏ khoản "tạm bố trí người phụ trách kế toán ≤ 12 tháng". Người trong công ty không ghi là kế toán trưởng, người phụ trách kế toán cho đến khi có chứng chỉ. Tên đơn vị dịch vụ, người học, chi phí, thời điểm để trống [CẦN XÁC NHẬN – Giám đốc].
+- Giám đốc trả lời "2" (15/11) và xác nhận ngày 22/11/2026 là phương án (2) – thuê ngay dịch vụ kế toán có kế toán trưởng, người trong công ty học lớp bồi dưỡng, có chứng chỉ thì chuyển về. Điều 4 viết lại thành ba khoản: (1) thuê dịch vụ, (2) cử người học, (3) bổ nhiệm khi có chứng chỉ. Bỏ khoản "tạm bố trí người phụ trách kế toán ≤ 12 tháng". Người trong công ty không ghi là kế toán trưởng, người phụ trách kế toán cho đến khi có chứng chỉ. Tên đơn vị dịch vụ, người học, chi phí, thời điểm để trống [CẦN XÁC NHẬN – Giám đốc].
 - Câu hỏi cho gói luật sư (chưa đối chiếu văn bản gốc): với quy mô hiện tại công ty có bắt buộc phải có kế toán trưởng không (Luật Kế toán, NĐ 174/2016, doanh nghiệp siêu nhỏ).
+
+### Đã sửa theo chỉ đạo của Giám đốc ngày 22/11/2026 và rà soát R3b (S-05)
+
+- Điều 1: cơ cấu có hai Phó Giám đốc. Điều 3: ghi rõ Phó Giám đốc Kinh doanh. Phó Giám đốc Sản xuất: Giám đốc trình nghị quyết riêng khi tuyển được người (nếu Điều lệ giao Hội đồng thành viên).

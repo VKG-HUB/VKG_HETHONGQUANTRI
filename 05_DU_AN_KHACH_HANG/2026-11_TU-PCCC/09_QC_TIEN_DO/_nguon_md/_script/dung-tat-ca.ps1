@@ -14,7 +14,7 @@ foreach ($f in (Get-ChildItem -LiteralPath $src -Filter "$Loc.md" | Sort-Object 
   $ma = ($f.BaseName -split '_')[0]
   $pb = if ($f.BaseName -match '_v(\d+\.\d+)$') { $matches[1] } else { '0.1' }
   $docx = Join-Path $out ($f.BaseName + '.docx')
-  $r = & powershell -NoProfile -ExecutionPolicy Bypass -File $tool -Md $f.FullName -Out $docx -Ma $ma -PhienBan $pb -MaNgay 'NHAP' -Loai TaiLieu 2>&1 | Out-String
+  $r = & powershell -NoProfile -ExecutionPolicy Bypass -File $tool -Md $f.FullName -Out $docx -Ma $ma -PhienBan $pb -MaNgay ' ' -Loai TaiLieu 2>&1 | Out-String
   $dong = "$(Get-Date -Format 'HH:mm:ss') $($f.BaseName): " + (($r -split "`r?`n" | Where-Object { $_ -match 'TRANG=|TIEN-TRINH-SOT|rror|Exception|throw|At ' }) -join ' | ')
   $dong | Out-File -LiteralPath $log -Encoding utf8 -Append
   $dong

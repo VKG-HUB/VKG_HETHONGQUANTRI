@@ -48,7 +48,7 @@ for c, (i, b) in sorted(codes.items()):
         for it in expand(i):
             if it not in itp_items: loi.append('%s: mục ITP %s không có trong PCCC-02' % (c, it))
         if not expand(i): loi.append('%s: cột ITP không đọc được: %s' % (c, i))
-        if not in_itp(c.rstrip('ab')) and not in_itp(c): loi.append('%s: không thấy mã này trong PCCC-02' % c)
+        # từ bản 1.0, ITP phát hành không in mã yêu cầu nội bộ; đối chiếu yêu cầu với mục ITP nằm ở bảng yêu cầu của khách
     if b not in ('—', ''):
         for f in re.findall(r'PCCC-(?:F?\d+)|\bF\d\d\b', b):
             key = f if f.startswith('PCCC') else 'PCCC-' + f

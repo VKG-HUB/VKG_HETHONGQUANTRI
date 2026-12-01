@@ -49,7 +49,7 @@ Phụ cấp chức vụ hoặc kiêm nhiệm (nếu có) theo Quy chế lương 
 | Vị trí | Ai quyết | Điều 2 khoản 1 | Thời gian kiêm nhiệm | Báo cáo trực tiếp | Bằng chứng đạt điều kiện (lưu kèm) | Thời điểm (lộ trình) |
 |---|---|---|---|---|---|---|
 | Đại diện ISO | Giám đốc | JD-KN mục 1 | 20–30% | Giám đốc | Danh sách ký bài nhận thức ISO (G7); cam kết học đánh giá nội bộ | Trước 30/11/2026 – đã soạn sẵn quyết định riêng |
-| Người phụ trách tổ sản xuất (đội trưởng) CN1 / CN2 | Giám đốc | JD-DTSX (gồm người phụ trách PCCC tại xưởng theo QĐ-003) | — (chức vụ) | Phó Giám đốc [CẦN XÁC NHẬN – G3-1] | Phiếu NS-09, ma trận HD-13; chứng nhận huấn luyện nhóm 1, PCCC | Trước khi ký nội quy (R2-08) – đã soạn sẵn quyết định riêng |
+| Người phụ trách tổ sản xuất (đội trưởng) CN1 / CN2 | Giám đốc | JD-DTSX (gồm người phụ trách PCCC tại xưởng theo QĐ-003) | — (chức vụ) | Phó Giám đốc Sản xuất (hiện Giám đốc) [CẦN XÁC NHẬN – G3-1] | Phiếu NS-09, ma trận HD-13; chứng nhận huấn luyện nhóm 1, PCCC | Trước khi ký nội quy (R2-08) – đã soạn sẵn quyết định riêng |
 | QC kiêm nhiệm CN1 | Giám đốc | JD-KN mục 2 | 10–15% [CẦN XÁC NHẬN] | Đội trưởng CN1 về việc, Đại diện ISO về hồ sơ | Phiếu NS-09 (mã kỹ năng theo HD-13); đã học tiêu chí kiểm | 12/2026 |
 | Trưởng kỹ thuật | Giám đốc | JD-KTTK và JD-KN mục 3 | — (chức vụ) | Giám đốc [CẦN XÁC NHẬN] | Bản vẽ, hồ sơ máy đã thiết kế, chạy thử | 01/2027 [CẦN XÁC NHẬN] |
 | QC kiêm nhiệm CN2 | Giám đốc | JD-KN mục 2 | 10–15% [CẦN XÁC NHẬN] | Đội trưởng CN2 về việc, Đại diện ISO về hồ sơ | Như QC CN1 | 04/2027 |

@@ -5,6 +5,7 @@
 | Soạn: Nhóm nhân sự (dự thảo) · Kiểm: — · Duyệt: Giám đốc – số QĐ: — | ISO 9001 điều 7.1.2, 7.1.6, 7.5 · Nhóm chủ: NS |
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
 Căn cứ: BLLĐ 2019 Đ.20, 27, 34–37, 45–48, 113 khoản 3, 125, 129; Luật BVDLCN 91/2025/QH15 Đ.25 – tra 14/11/2026. Đã qua một vòng rà soát độc lập (14/11/2026): BLLĐ chưa đối chiếu toàn văn; Đ.25, 27, 35 k2 qua bài viết. Chưa duyệt.
 **PTNS** = người phụ trách nhân sự (xem QT-02). Đội trưởng, người làm công tác ATVSLĐ: chức danh đề xuất, chưa bổ nhiệm; chưa có quyết định thì Giám đốc làm hoặc giao bằng tin nhắn.
 

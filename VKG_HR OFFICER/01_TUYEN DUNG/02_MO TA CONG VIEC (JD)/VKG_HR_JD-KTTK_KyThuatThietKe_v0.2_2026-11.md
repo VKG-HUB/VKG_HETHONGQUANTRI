@@ -42,13 +42,13 @@ Biến yêu cầu của Quý khách thành bản vẽ, file cắt, BOM đúng, l
 
 ## 4. Quyền hạn
 
-Không phát hành bản vẽ chưa kiểm; yêu cầu Quý khách làm rõ bản vẽ trước khi báo giá; dừng sản xuất một đơn khi phát hiện bản vẽ sai (báo đội trưởng, PGĐ).
+Không phát hành bản vẽ chưa kiểm; yêu cầu Quý khách làm rõ bản vẽ trước khi báo giá; dừng sản xuất một đơn khi phát hiện bản vẽ sai (báo đội trưởng, Phó Giám đốc Sản xuất).
 
 ## 5. Mối quan hệ công việc
 
 | Bên trong | Bên ngoài |
 |---|---|
-| Giám đốc, PGĐ (đơn hàng) · đội trưởng, thợ (bản vẽ, file cắt) · QC (mức A) · Đại diện ISO (hồ sơ) | Quý khách (bản vẽ, yêu cầu kỹ thuật) · nhà cung cấp linh kiện, thiết bị điện |
+| Giám đốc, Phó Giám đốc Kinh doanh (đơn hàng), Phó Giám đốc Sản xuất (kế hoạch, lệnh sản xuất) · đội trưởng, thợ (bản vẽ, file cắt) · QC (mức A) · Đại diện ISO (hồ sơ) | Quý khách (bản vẽ, yêu cầu kỹ thuật) · nhà cung cấp linh kiện, thiết bị điện |
 
 ## 6. Tiêu chuẩn
 
@@ -85,7 +85,7 @@ Văn phòng CN1; ra xưởng dùng bảo hộ như thợ. Huấn luyện nhóm 4
 | # | Nội dung | Ai |
 |---|---|---|
 | 1 | Chia việc 4 định biên kỹ thuật (báo giá, file cắt, thiết kế máy) | Giám đốc |
-| 2 | Kỹ thuật báo cáo Giám đốc hay PGĐ; có lập Trưởng kỹ thuật không | Giám đốc |
+| 2 | Kỹ thuật báo cáo Giám đốc hay Phó Giám đốc Sản xuất; có lập Trưởng kỹ thuật không, và Phó Giám đốc Sản xuất có kiêm không (ST-04 mục 2d) | Giám đốc |
 | 3 | Học vấn, kinh nghiệm khi tuyển thêm người | Giám đốc |
 
 ## Lịch sử
@@ -110,7 +110,7 @@ Văn phòng CN1; ra xưởng dùng bảo hộ như thợ. Huấn luyện nhóm 4
 | # | Nội dung | Ai |
 |---|---|---|
 | T-1 | Chia việc 4 định biên kỹ thuật (báo giá, file cắt, thiết kế máy) | Giám đốc |
-| T-2 | Kỹ thuật báo cáo Giám đốc hay PGĐ; có lập Trưởng kỹ thuật không | Giám đốc |
+| T-2 | Kỹ thuật báo cáo Giám đốc hay Phó Giám đốc Sản xuất; có lập Trưởng kỹ thuật không, và Phó Giám đốc Sản xuất có kiêm không (ST-04 mục 2d) | Giám đốc |
 | T-3 | Học vấn, kinh nghiệm khi tuyển thêm người | Giám đốc |
 
 ### Đã sửa theo rà soát (R3, 14/11/2026)
@@ -125,3 +125,7 @@ Văn phòng CN1; ra xưởng dùng bảo hộ như thợ. Huấn luyện nhóm 4
 |---|---|---|---|
 | v0.1 | 14/11/2026 | Nháp đầu (HR-00b, gói G6) | Chưa |
 | v0.2 | 14/11/2026 | Sửa theo rà soát R3 và R2-08. Bản v0.1 lưu `99_LUU TRU\G3G6_v0.1_2026-11` | Chưa |
+
+### Đã sửa chỗ "Phó Giám đốc" cũ (22/11/2026, HR-00b)
+
+- "PGĐ" đổi sang Phó Giám đốc Kinh doanh (đơn hàng) và Phó Giám đốc Sản xuất (kế hoạch, dừng sản xuất); câu chờ thêm ý "Phó Giám đốc Sản xuất kiêm trưởng kỹ thuật" (chưa chốt). Chưa dựng lại Word/PDF; dựng sau khi Giám đốc duyệt ST-04.

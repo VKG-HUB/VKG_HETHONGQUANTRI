@@ -6,6 +6,8 @@
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
+
 **Phục vụ ISO điều:** 5.3 · 7.2 a · 7.1.4 · 8.5.1 · 7.1.5.
 **Căn cứ pháp luật:** BLLĐ 45/2019/QH14 Đ.21; Luật ATVSLĐ 84/2015/QH13 Đ.21, Đ.23; NĐ 44/2016/NĐ-CP (nhóm 3, thẻ an toàn); TT 11/2020/TT-BLĐTBXH mục 61 "đột dập kim loại" (loại IV) – chấn không có trong danh mục; TT 06/2020, từ 01/01/2027 TT 27/2026/TT-BNV.
 **Chức danh đề xuất:** công ty chưa có chức danh chính thức; JD này áp dụng khi Giám đốc ban hành sơ đồ tổ chức (ST-04) và giao nhiệm vụ. Nơi làm việc ("CN1", "CN2" là mã nội bộ hai xưởng): CN1 = Chi nhánh Công ty, mã số 0311563372-002, địa chỉ 144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất), gồm văn phòng; CN2 = Địa điểm kinh doanh Phước Tân (địa điểm kinh doanh 001, mã 00001, trực thuộc công ty), P. Phước Tân, Đồng Nai.
@@ -20,7 +22,7 @@
 | Cấp bậc | Công nhân kỹ thuật · nhóm lương 4; người làm đột là việc chính có thể xếp nhóm 5 [CẦN XÁC NHẬN cùng Quy chế lương] |
 | Báo cáo trực tiếp | Người phụ trách tổ sản xuất (đội trưởng) CN1 |
 | Quản lý trực tiếp | Không |
-| Nơi làm việc | Xưởng CN1 (144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất)): chấn CNC AMADA 100, 80, 20 tấn; máy đột CNC |
+| Nơi làm việc | Xưởng CN1 (144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất)): chấn CNC AMADA 100, 80, 20 tấn; máy đột CNC AMADA PEGA 244 (lực đột 20 tấn, họng đột khoảng 1.000 × 1.000 mm, điều khiển FANUC, đột tấm tới 2 mm) |
 | Định biên · hiện có | 2 (CN1) · [đội trưởng điền] |
 
 ## 2. Mục đích công việc
@@ -56,7 +58,7 @@ Không chấn, đột khi phôi sai, bản vẽ không rõ, máy báo lỗi an t
 | Học vấn | Không bắt buộc bằng cấp |
 | Kinh nghiệm | Bậc vào làm theo kiểm tra tay nghề (Quy chế lương; Kế hoạch đào tạo); [CẦN XÁC NHẬN] số năm chấn CNC cho thợ chính |
 | Kiến thức | Đọc bản vẽ, ký hiệu chấn; khai triển, bù trừ chấn; vật liệu, độ dày tới 5 mm, dài tới 3 m |
-| Kỹ năng | Lắp, chọn khuôn; lập trình hoặc gọi chương trình trên bộ điều khiển AMADA và máy đột [CẦN XÁC NHẬN]; dùng thước góc, thước kẹp |
+| Kỹ năng | Lắp, chọn khuôn; lập trình hoặc gọi chương trình trên bộ điều khiển máy chấn AMADA và máy đột AMADA PEGA 244 (điều khiển FANUC) [CẦN XÁC NHẬN mức yêu cầu]; dùng thước góc, thước kẹp |
 | Sức khỏe | Đủ sức khỏe theo kết quả khám trước khi bố trí việc |
 | Phẩm chất | **Tâm:** kiểm chi tiết đầu · **Tín:** đúng hẹn · **Trung thực:** báo chấn hỏng, không trộn vào hàng đạt |
 

@@ -5,6 +5,7 @@
 | Soạn: Nhóm nhân sự (dự thảo) · Kiểm: — · Duyệt: Giám đốc – số QĐ: — | ISO 9001 điều 7.1.2, 7.5 · Nhóm chủ: NS |
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức và chưa có luật sư rà soát. Chưa ký khi chưa hoàn tất việc đó.**
 Căn cứ: BLLĐ 2019 Đ.12, 13, 14, 17, 18, 20, 22, 27; NĐ 145/2020/NĐ-CP Đ.3 (sổ quản lý lao động); Luật BHXH 41/2024/QH15 Đ.2, 28; NĐ 318/2025/NĐ-CP (đăng ký lao động cùng hồ sơ BHXH); Luật BVDLCN 91/2025/QH15 Đ.25 – theo bộ hồ sơ hợp đồng lao động và BHXH của Công ty (đang soạn), tra 14/11/2026. Đã qua một vòng rà soát độc lập (14/11/2026): BLLĐ, Luật Kế toán theo hiểu biết của người rà (chưa đối chiếu toàn văn); Luật BVDLCN qua bài viết; phần BHXH theo bộ hồ sơ nói trên. Chưa duyệt.
 **PTNS** = người phụ trách nhân sự (xem QT-02). **Đội trưởng, người làm công tác ATVSLĐ:** chức danh đề xuất, chưa bổ nhiệm; khi chưa có quyết định, Giám đốc làm hoặc giao bằng tin nhắn có lưu.
 

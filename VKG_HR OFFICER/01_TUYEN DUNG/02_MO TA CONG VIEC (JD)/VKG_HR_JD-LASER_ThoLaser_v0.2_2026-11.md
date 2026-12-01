@@ -50,7 +50,7 @@ Cắt tấm, ống kim loại trên máy laser đúng bản vẽ, đúng dung sa
 
 | Bên trong | Bên ngoài |
 |---|---|
-| Đội trưởng: nhận lệnh, báo tiến độ · Kỹ thuật: file cắt, bản vẽ · Thợ chấn, hàn: giao chi tiết · LĐPT: bốc tấm, gỡ chi tiết · QC kiêm nhiệm: kiểm lô · Kế toán, PGĐ: báo vật tư sắp hết | Kỹ thuật viên hãng máy: khi sửa chữa, theo chỉ đạo đội trưởng · Quý khách lấy hàng ngay (đơn lẻ): chỉ giao hàng đã tự kiểm theo mức C, theo chỉ đạo đội trưởng |
+| Đội trưởng: nhận lệnh, báo tiến độ · Kỹ thuật: file cắt, bản vẽ · Thợ chấn, hàn: giao chi tiết · LĐPT: bốc tấm, gỡ chi tiết · QC kiêm nhiệm: kiểm lô · Kế toán, Phó Giám đốc Sản xuất (duyệt mua): báo vật tư sắp hết | Kỹ thuật viên hãng máy: khi sửa chữa, theo chỉ đạo đội trưởng · Quý khách lấy hàng ngay (đơn lẻ): chỉ giao hàng đã tự kiểm theo mức C, theo chỉ đạo đội trưởng |
 
 ## 6. Tiêu chuẩn
 
@@ -148,3 +148,7 @@ QC kiêm nhiệm (JD-KN mục 2) · An toàn, vệ sinh viên, người hỗ tr�
 ### Đã sửa theo kiểm hình PDF lần 2 (15/11/2026)
 
 - Thay mã nội bộ (G2, G4, G5, G7, G8, G9, G11, MT2, MT5–MT7, "file 01 mục 3") bằng tên văn bản hoặc bỏ.
+
+### Đã sửa chỗ "Phó Giám đốc" cũ (22/11/2026, HR-00b)
+
+- "PGĐ" đổi sang Phó Giám đốc Sản xuất vì duyệt mua vật tư thuộc vị trí này (Giám đốc quyết 22/11/2026). Chưa dựng lại Word/PDF; dựng sau khi Giám đốc duyệt ST-04.

@@ -17,6 +17,10 @@ Cách ghi vị trí: `F1-K` = bảng khung và hệ sơn của F1; `F1-T` = bả
 Cột "Trống": **TRỐNG** = khách để ô trống hoặc ghi "…". Ô trống giữ trống trong tài liệu VKG và đưa vào danh sách câu hỏi (cột "Câu hỏi", xem `09_QC_TIEN_DO\PCCC-00 (bản hiện hành)`).
 Cột "ITP" và "Biểu mẫu": chỗ yêu cầu được kiểm soát trong bộ hồ sơ VKG (PCCC-02 và các biểu PCCC-Fxx).
 
+> Ghi thêm theo PCCC-QĐ-08 (25/11/2026): bảng này nay chỉ là **tài liệu tham khảo nội bộ**. VKG tự xây tiêu chuẩn riêng, không hỏi khách; các cột Câu hỏi, ITP, Biểu mẫu ghi theo bộ hồ sơ trước ngày 25/11 và **không còn khớp** số mục của ITP bản hiện hành. Bốn phép thử khách có ghi mà bộ hiện hành không dùng: độ nhám (D-04), muối hòa tan và pH (D-05), màng ướt (D-06), kéo bật ISO 4624 (trong D-10).
+
+> Ghi thêm theo PCCC-QĐ-06: bảng này là hồ sơ phân tích nội bộ, giữ tên khách và ký hiệu F1 đến F4 làm bằng chứng nguồn. Trong tài liệu phát hành, F1 đến F4 được gọi là KH-1 đến KH-4 và không ghi tên khách.
+
 ## Cập nhật v0.2 theo quyết định PCCC-QĐ-03
 
 Giám đốc quyết 16/11/2026: mọi tủ PCCC sơn tĩnh điện (thuê ngoài); sơn lỏng không dùng cho tủ. Bảng này vẫn giữ đủ yêu cầu của cả 4 file khách gửi để làm bằng chứng. Các yêu cầu chỉ áp cho sơn lỏng hoặc phun hạt nay ghi "—" ở cột ITP và Biểu mẫu, vì không còn chỗ trong bộ hồ sơ tủ: C-01, C-02, C-03, C-04, C-05, C-06, C-07, D-08b, E-08, E-09, E-11, E-12, E-13, E-21, E-22, E-24, E-25, E-26, E-27, E-28, E-31. Việc mẫu F2 không áp cho tủ còn chờ khách xác nhận (Q-18).

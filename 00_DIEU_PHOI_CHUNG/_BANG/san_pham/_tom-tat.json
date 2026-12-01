@@ -1,26 +1,26 @@
 {
-    "luc":  "2026-11-16 06:44",
-    "tong":  443,
-    "luu_tru_bo_qua":  452,
-    "chua_vao_dm":  231,
+    "luc":  "2026-11-27 06:44",
+    "tong":  477,
+    "luu_tru_bo_qua":  549,
+    "chua_vao_dm":  253,
     "theo_nhom":  [
                       {
                           "nhom":  "BM",
-                          "so":  222
+                          "so":  232
                       },
                       {
                           "nhom":  "Chung",
-                          "so":  16
+                          "so":  17
                       },
                       {
                           "nhom":  "ISO",
-                          "so":  59
+                          "so":  60
                       },
                       {
                           "nhom":  "NS",
-                          "so":  146
+                          "so":  168
                       }
                   ],
-    "chunk":  13,
-    "chunk_doi":  7
+    "chunk":  14,
+    "chunk_doi":  1
 }

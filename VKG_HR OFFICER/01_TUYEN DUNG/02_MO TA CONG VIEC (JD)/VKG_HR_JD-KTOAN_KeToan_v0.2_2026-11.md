@@ -31,10 +31,10 @@ Ghi chép, báo cáo tài chính đúng luật; tính lương, BHXH, thuế cho 
 
 | # | Nhiệm vụ | Tỷ trọng | Kết quả, bằng chứng |
 |---|---|---|---|
-| 1 | Hạch toán, lập, lưu chứng từ; hóa đơn; công nợ Quý khách, nhà cung cấp; báo cáo thuế, báo cáo tài chính | 40% | Sổ sách, báo cáo đúng hạn |
+| 1 | Hạch toán, lập, lưu chứng từ; hóa đơn; công nợ Quý khách, nhà cung cấp; báo cáo thuế, báo cáo tài chính; nhận và chuyển thư, công văn ở trụ sở chính | 40% | Sổ sách, báo cáo đúng hạn |
 | 2 | Tính lương theo quy chế lương (Quy chế lương), chấm công và KPI tuần (NS-14) do người phụ trách tổ gửi; trả lương; thuế TNCN | 20% | Bảng lương (giữ ngoài AI) |
 | 3 | HĐLĐ, BHXH, BHYT, BHTN, kinh phí công đoàn: soạn hồ sơ theo mẫu NS-01 đến NS-03 để Giám đốc ký; đăng ký, điều chỉnh BHXH; sổ quản lý lao động (NS-13); báo cáo tình hình sử dụng lao động (trước 05/12 hằng năm) | 20% | Hồ sơ BHXH; NS-13; báo cáo đã nộp |
-| 4 | Đối chiếu chứng từ nhập vật tư với đơn mua; theo dõi tồn kho trên sổ. **Không giữ kho, không giữ quỹ, không trực tiếp mua bán tài sản** (Luật Kế toán Đ.52 k.4); người giữ kho ở xưởng [CẦN XÁC NHẬN] | 10% | Chứng từ nhập đã đối chiếu; sổ tồn kho |
+| 4 | Đối chiếu chứng từ nhập vật tư với đơn mua; theo dõi tồn kho trên sổ. **Không kiêm thủ kho, thủ quỹ, không trực tiếp mua bán tài sản** (Luật Kế toán Đ.52 k.4; NĐ 174/2016 Đ.19 k.3 (kế toán không kiêm thủ kho, thủ quỹ; chưa đối chiếu nguyên văn)); người giữ kho ở xưởng là một lao động phổ thông kiêm; quỹ tiền mặt nhỏ do một người ngoài phòng kế toán giữ | 10% | Chứng từ nhập đã đối chiếu; sổ tồn kho |
 | 5 | Dự toán chi an toàn lao động, PCCC; kiểm diện bảo hiểm cháy nổ bắt buộc cùng PGĐ (Kế hoạch ATVSLĐ, PCCC) | 5% | Dự toán |
 | 6 | Giữ hồ sơ nhân sự thật ở thư mục Giám đốc chỉ định, có phân quyền [CẦN XÁC NHẬN]; trong thư mục làm việc với AI chỉ có mẫu trắng, bảng tổng hợp không tên; bảo mật dữ liệu cá nhân người lao động | 5% | Hồ sơ đủ theo danh mục hồ sơ nhân sự |
 | | **Tổng** | **100%** | |
@@ -86,7 +86,7 @@ Kế toán trưởng của công ty, chỉ khi đã có chứng chỉ bồi dư�
 |---|---|---|
 | 1 | Đơn vị dịch vụ kế toán, ngày bắt đầu; người đi học lớp bồi dưỡng kế toán trưởng; ai đang được ghi là kế toán trưởng với cơ quan thuế | Giám đốc, kế toán |
 | 2 | Chia việc 3 định biên kế toán | Giám đốc |
-| 3 | Người giữ kho ở xưởng (không phải kế toán) | Giám đốc |
+| 3 | Người giữ quỹ tiền mặt nhỏ (ngoài phòng kế toán) và hạn mức quỹ | Giám đốc |
 | 4 | Phần mềm kế toán đang dùng | Kế toán |
 | 5 | Thư mục lưu hồ sơ nhân sự thật và người được mở | Giám đốc |
 
@@ -111,9 +111,9 @@ Kế toán trưởng của công ty, chỉ khi đã có chứng chỉ bồi dư�
 
 | # | Nội dung | Ai |
 |---|---|---|
-| R3-47 (Giám đốc trả lời "2" ngày 15/11, thay R3-KTT 14/11) | Đơn vị dịch vụ kế toán, ngày bắt đầu; người đi học lớp bồi dưỡng kế toán trưởng; ai đang được ghi là kế toán trưởng với cơ quan thuế. Chữ "2" chỉ một chữ số, hiểu là phương án (2) – chờ Giám đốc xác nhận | Giám đốc, kế toán |
+| R3-47 (Giám đốc trả lời "2" ngày 15/11, thay R3-KTT 14/11) | Đơn vị dịch vụ kế toán, ngày bắt đầu; người đi học lớp bồi dưỡng kế toán trưởng; ai đang được ghi là kế toán trưởng với cơ quan thuế. Giám đốc đã xác nhận ngày 22/11/2026: phương án (2) (thuê dịch vụ kế toán có kế toán trưởng ngay; người trong công ty học lớp bồi dưỡng) | Giám đốc, kế toán |
 | A-1 | Chia việc 3 định biên kế toán | Giám đốc |
-| A-2 | Người giữ kho ở xưởng (không phải kế toán) | Giám đốc |
+| A-2 | Người giữ quỹ tiền mặt nhỏ (ngoài phòng kế toán) và hạn mức quỹ (thay câu người giữ kho: nay là lao động phổ thông kiêm) | Giám đốc |
 | A-3 | Phần mềm kế toán đang dùng | Kế toán |
 | Q4-3 | Thư mục lưu hồ sơ nhân sự thật và người được mở | Giám đốc |
 
@@ -146,3 +146,11 @@ Kế toán trưởng của công ty, chỉ khi đã có chứng chỉ bồi dư�
 
 - Phương án (2): "Báo cáo trực tiếp", "Quản lý trực tiếp", mục 9, "Việc cần xác nhận" số 1 sửa theo: kế toán trưởng của đơn vị dịch vụ làm theo hợp đồng; người trong công ty chỉ làm kế toán trưởng khi có chứng chỉ và được Hội đồng thành viên bổ nhiệm. Bỏ "người tạm phụ trách kế toán ≤ 12 tháng". Dòng R3 52 ở trên lỗi thời.
 - Câu hỏi cho gói luật sư (chưa đối chiếu văn bản gốc): với quy mô hiện tại công ty có bắt buộc phải có kế toán trưởng không (Luật Kế toán, NĐ 174/2016, doanh nghiệp siêu nhỏ).
+
+### Đã sửa theo đối chiếu với nhóm Claude chat (22/11/2026)
+
+- Nhiệm vụ 4: kế toán không kiêm thủ kho, thủ quỹ (NĐ 174/2016 Đ.19 k.3, chưa đối chiếu nguyên văn); người giữ kho là lao động phổ thông kiêm; câu chờ Giám đốc đổi sang người giữ quỹ và hạn mức.
+
+### Đã sửa theo Giám đốc trả lời 5 câu (22/11/2026)
+
+- Nhiệm vụ 1 thêm: nhận và chuyển thư, công văn ở trụ sở chính (Giám đốc đã quyết). Giữ nguyên tắc không kiêm thủ kho, thủ quỹ. Giữ số v0.2; bản trước lưu `99_LUU TRU\G3G6_v0.4_TruocTraLoi5Cau_2026-11`.

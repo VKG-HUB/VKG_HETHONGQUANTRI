@@ -2,6 +2,8 @@
 
 # QUYẾT ĐỊNH VỀ VIỆC BAN HÀNH KẾ HOẠCH ĐÀO TẠO NĂM 2027
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
+
 Số: [số]
 TP. Hồ Chí Minh, ngày …… tháng …… năm 2026
 
@@ -168,6 +170,7 @@ Từ **01/04/2027** mọi buổi đào tạo trong bảng mục 4 phải có h�
 | X7 | Nguyên văn BLLĐ Đ.59–62: nội dung bắt buộc của hợp đồng đào tạo, hạn nộp báo cáo hằng năm. Thêm (15/11/2026): Luật Giáo dục nghề nghiệp số 124/2025/QH15 (hiệu lực 01/01/2026, một số điều từ 01/7/2026) – **chưa biết số điều** về hợp đồng đào tạo, tập nghề; đọc nguyên văn trước khi lập mẫu hợp đồng đào tạo cho B3; đối chiếu BLLĐ Đ.24–27 (thử việc) | Rà soát pháp lý |
 | X8 | Số hiệu chính thức (câu H4) | Giám đốc |
 | X9 | Khung văn bản có số (HT-016) | Xong: dựng bằng `-Loai VanBanCoSo` (14/11/2026) |
+| X11 | Đánh giá viên đối chiếu nguyên văn các căn cứ pháp lý còn chưa xác minh (báo cáo đào tạo hằng năm BLLĐ Đ.60, hợp đồng đào tạo Đ.62, tập nghề Đ.61 và Luật Giáo dục nghề nghiệp, thẻ an toàn). Xong thì gỡ đoạn "Lưu ý" đầu văn bản (22/11/2026, theo HR-00) | Đánh giá viên, HR-00 |
 | X10 | Tách 10 người còn lại thành nhóm 3 / nhóm 4 (mục 4a) – tổng giờ-người chốt trong khoảng 280–360 | Giám đốc (chia 15 người theo bộ phận) |
 
 ### Lịch sử phiên bản

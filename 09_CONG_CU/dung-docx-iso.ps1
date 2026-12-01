@@ -12,6 +12,7 @@
 #   Bảng đầu tiên của ST/QT/HD là khung đầu (không tô); các bảng sau tô nhạt dòng đầu, lặp khi sang trang. Máy cần font Saira (HT-015).
 # Đóng Word: Close([ref]0); giải phóng COM mọi range, bảng, doc, app; sau Quit đợi tới 20 giây, Word do script mở còn sống
 #   thì in TIEN-TRINH-SOT=<mã> (ghi vào KHOA-OFFICE.md), KHÔNG tự tắt (theo mẫu dung-docx-hr00b.ps1 của HR-00b, 14/11/2026).
+# BẢN _moi (25/11/2026, ISO-02, theo HTQT-00 về trang trắng cuối PCCC-F07): sau khi dựng, in TRANG-CUOI-KIN=<n>% (độ kín trang cuối); CANH-BAO=TRANG-CUOI-THUA khi trang cuối < 35% và >= 2 trang; nếu đoạn trống cuối rơi sang trang riêng thì thu về 0,7 pt, rồi nới lề dưới 0,5 → 6 pt (in LE-DUOI-GIAM=<pt>) cho tới khi vào cùng trang, đo lại, in DA-SUA hoặc CANH-BAO=TRANG-TRANG-CUOI. Phần còn lại giữ nguyên bản đóng băng (MD5 690454E076090E2E102FF193A58BF177). Chưa thay bản chính; chờ HR-00 xác nhận.
 # Sửa 15/11/2026 lần 3 (ISO-02, theo HR-00 qua HTQT-00): KeepWithNext cho (a) dòng dẫn ngay trước bảng, (b) 2 hàng đầu của mỗi bảng (bảng không bắt đầu cuối trang chỉ với tiêu đề + 1 hàng).
 # Sửa 15/11/2026 lần 2 (ISO-02, theo HR-00 qua HTQT-00): (1) -MaNgay rỗng hoặc chỉ dấu cách thì chân trang không thêm dấu "." cuối mã; (2) tiêu đề mục/Điều (kiểu VKG Mục) đặt "giữ cùng đoạn sau" (KeepWithNext). Chưa chạy thử.
 # Sửa 15/11/2026 (ISO-02, theo HR-00 qua HTQT-00): mọi hàng bảng không bị chia đôi qua trang (AllowBreakAcrossPages = 0); hàng đầu các bảng (trừ khung đầu ST/QT/HD) vẫn lặp ở trang sau. Hàng cao hơn một trang vẫn phải chia.
@@ -201,6 +202,48 @@ try {
 
   $doc.Repaginate()
   $trang = $doc.ComputeStatistics(2)
+
+  # Trang trắng cuối (HTQT-00 báo 25/11/2026, PCCC-F07): đoạn trống cuối (cỡ 1 pt, bắt buộc có sau bảng) rơi sang trang mới khi nội dung kín gần hết trang.
+  # Đo trang của đoạn có chữ cuối cùng; nếu nhỏ hơn số trang thì thử thu đoạn trống, đo lại; in TRANG-CUOI-KIN và cảnh báo.
+  function Do-TrangCuoi {
+    $ps2 = $doc.PageSetup; $cao = [double]$ps2.PageHeight; $tren = [double]$ps2.TopMargin; $duoi = [double]$ps2.BottomMargin; Tha $ps2
+    $pars2 = $doc.Paragraphs; $n = $pars2.Count; $k2 = $n; $y = 0.0; $tcc = 0
+    while ($k2 -ge 1) {
+      $p2 = $pars2.Item($k2); $r2 = $p2.Range
+      if ($r2.Text.Trim([char]13, [char]7, ' ') -ne '') {
+        $e2 = $doc.Range($r2.End - 1, $r2.End - 1)
+        $y = [double]$e2.Information(6); $tcc = [int]$e2.Information(3)
+        $fs2 = $r2.Font; $y += [double]$fs2.Size * 1.3; Tha $fs2; Tha $e2; Tha $r2; Tha $p2; break
+      }
+      Tha $r2; Tha $p2; $k2--
+    }
+    Tha $pars2
+    $than = $cao - $tren - $duoi
+    return @{ TrangCuoiChu = $tcc; Pct = [int][Math]::Round(100 * [Math]::Max(0, $y - $tren) / $than) }
+  }
+  $dt = Do-TrangCuoi
+  if ($trang -ge 2 -and $dt.TrangCuoiChu -lt $trang) {
+    # Thu đoạn trống về cỡ chữ 1, giãn dòng đúng 0,7 pt, không cách đoạn (thử 25/11/2026: ẩn dấu đoạn Hidden không giúp được; thu cỡ giúp khi đoạn trống còn lớn hơn 0,7 pt)
+    $pc = $doc.Paragraphs; $lp = $pc.Item($pc.Count); $lr = $lp.Range
+    $lf = $lr.Font; $lf.Hidden = 0; $lf.Size = 1; Tha $lf
+    $lp.SpaceBefore = 0; $lp.SpaceAfter = 0; $lp.LineSpacingRule = 4; $lp.LineSpacing = 0.7
+    $doc.Repaginate(); $trang = $doc.ComputeStatistics(2); $dt = Do-TrangCuoi
+    Tha $lr; Tha $lp; Tha $pc
+    # Bảng kín sát đáy (PCCC-F07, 100%): nới lề dưới từng bước 0,5 / 1 / 2 / 3 / 4 / 6 pt cho tới khi đoạn trống cuối nằm cùng trang (lề dưới 50 pt, chân trang cách đáy 22 pt nên không thấy đổi)
+    if ($dt.TrangCuoiChu -lt $trang) {
+      $psm = $doc.PageSetup; $b0 = [single]$psm.BottomMargin
+      foreach ($dm in 0.5, 1, 2, 3, 4, 6) {
+        $psm.BottomMargin = [single]($b0 - $dm)
+        $doc.Repaginate(); $trang = $doc.ComputeStatistics(2); $dt = Do-TrangCuoi
+        if ($dt.TrangCuoiChu -ge $trang) { "LE-DUOI-GIAM=$dm pt"; break }
+      }
+      if ($dt.TrangCuoiChu -lt $trang) { $psm.BottomMargin = $b0 }
+      Tha $psm
+    }
+    if ($dt.TrangCuoiChu -lt $trang) { "CANH-BAO=TRANG-TRANG-CUOI (chưa sửa được tự động: giảm bớt nội dung trang cuối hoặc thêm đoạn chữ)" } else { "DA-SUA=TRANG-TRANG-CUOI" }
+  }
+  "TRANG-CUOI-KIN=$($dt.Pct)%"
+  if ($trang -ge 2 -and $dt.TrangCuoiChu -eq $trang -and $dt.Pct -lt 35) { "CANH-BAO=TRANG-CUOI-THUA (trang cuối chỉ kín $($dt.Pct)%)" }
   $doc.SaveAs2($Out, 16)
   $pdf = [IO.Path]::ChangeExtension($Out, '.pdf')
   $doc.SaveAs2($pdf, 17)

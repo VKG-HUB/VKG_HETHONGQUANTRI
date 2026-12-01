@@ -2,6 +2,8 @@
 Số: [số]
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức và chưa có luật sư rà soát. Chưa ký khi chưa hoàn tất việc đó.**
+
 Kèm theo Hợp đồng lao động số …………… ký ngày ……………
 Căn cứ Điều 22 Bộ luật Lao động số 45/2019/QH14 và Hợp đồng lao động nêu trên,
 Hôm nay, ngày ……………, tại ……………, chúng tôi gồm:

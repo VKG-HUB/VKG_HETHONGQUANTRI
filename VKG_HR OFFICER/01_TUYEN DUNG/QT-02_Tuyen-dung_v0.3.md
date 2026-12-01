@@ -5,6 +5,7 @@
 | Soạn: Nhóm nhân sự (dự thảo) · Kiểm: — · Duyệt: Giám đốc – số QĐ: — | ISO 9001 điều 7.1.2, 7.2 · Nhóm chủ: NS |
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
 Căn cứ: BLLĐ 2019 Đ.8, 11, 16, 17, 24–27; Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 Đ.25 (hiệu lực 01/01/2026); Luật Việc làm 74/2025/QH15 **[chưa đọc nguyên văn – chờ luật sư]** – tra 14/11/2026. Đã qua một vòng rà soát độc lập (14/11/2026): BLLĐ chưa đối chiếu toàn văn; Luật BVDLCN qua bài viết. Chưa duyệt.
 **PTNS** = người phụ trách nhân sự: hiện Giám đốc kiêm; phần giấy tờ giao kế toán làm [CẦN XÁC NHẬN]. Đội trưởng, Phó Giám đốc: chức danh đề xuất, chưa bổ nhiệm; khi chưa có quyết định, Giám đốc làm hoặc giao bằng tin nhắn có lưu.
 

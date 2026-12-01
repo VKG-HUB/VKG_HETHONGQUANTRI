@@ -106,3 +106,42 @@ Mỗi file có bảng "Đã sửa theo rà soát" ở cuối. Bản .docx, .pdf 
 - Dựng lại 6 file (MD5 script 690454E07609, giữ khóa 23:41–23:47, đã trả): ST-04 13 trang, lộ trình 5, JD-KN 5, JD-KTOAN 3, mẫu nghị quyết HĐTV 1, QĐ-001 2. QĐ-001 lỗi RPC_E_DISCONNECTED ở lượt đầu, lượt dựng riêng sau lỗi mảng một phần tử (chưa mở Word), lượt thứ ba xong. WINWORD trước, sau: không; EXCEL 28768 có từ trước (của Giám đốc, không đụng).
 - Kiểm bằng trích chữ (pypdf): 6 PDF không còn mã rà soát, PTKT, "tạm phụ trách". Không xem được hình trang: ST-04 tr.2–3 (sơ đồ cấp 2 dài hơn), mẫu nghị quyết 1 trang (Điều 4 dài hơn) cần HR-00 hoặc HR-01 xem hình.
 - Việc chờ Giám đốc: xác nhận chữ "2"; tên đơn vị dịch vụ kế toán, chi phí, ngày bắt đầu; người đi học lớp bồi dưỡng, thời điểm.
+## Ghi 22/11/2026 03:43–03:45 – dòng lưu ý căn cứ pháp lý chưa đối chiếu
+
+- Theo HR-00: thêm dòng "Lưu ý: một số căn cứ pháp lý ... chưa được đối chiếu ... Chưa ký khi chưa hoàn tất." ngay dưới dòng "BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ", trước mục 1, ở lộ trình bổ nhiệm, JD-GD, JD-HAN, JD-CHAN, JD-DTSX, JD-MAI. Không đổi nội dung khác.
+- Dựng lại 6 file (script MD5 690454E07609, giữ khóa 03:43–03:45, đã trả; không chạy hau-xu-ly-docx-hr04.ps1 vì bản dựng của HR-00b cắt phần nội bộ khỏi Word/PDF): lộ trình 5 trang, JD-GD 3, JD-HAN 4, JD-CHAN 3, JD-DTSX 4, JD-MAI 3. Không dựng lại ST-04. Kiểm trích chữ: dòng cảnh báo có ở trang 1 cả 6 file; không mã nội bộ. WINWORD trước, sau: không; EXCEL 21560 có sẵn, không đụng. Ổ C còn khoảng 6,4 GB.
+## Ghi 22/11/2026 03:47–03:51 – dựng lại sau khi Giám đốc xác nhận chữ 2
+
+- Dựng 4 file (khóa 03:47–03:50): ST-04, lộ trình 5 trang, JD-KN 5, JD-KTOAN 3. Lượt đầu ST-04 dựng kèm khối nội bộ và hau-xu-ly (17 trang); HR-00 quyết định đồng bộ kiểu thân sạch nên dựng lại riêng ST-04 (khóa 03:51, đã trả): 13 trang, không khối nội bộ. Lộ trình, JD-KN, JD-KTOAN, JD-CHAN giữ. WINWORD trước, sau: không; EXCEL 21560 có sẵn.
+
+## Ghi 22/11/2026 – đổi cơ cấu ban giám đốc (lệnh HR-00_LenhGD_DoiCoCauBanGD_22-11, mục 1–9)
+
+- File mới (md + docx + pdf, kiểu thân sạch): 06_NOI QUY CHINH SACH\ST-04 v0.4 (16 trang), G3_MauGiayUyQuyenPGD v0.2 (1 trang); 01_TUYEN DUNG\02_MO TA CONG VIEC (JD)\JD-PGD-KD v0.1 (3 trang), JD-PGD-SX v0.1 (3 trang, có dòng lưu ý căn cứ vì PCCC chưa đối chiếu), JD-GD v0.3 (3 trang, mục 3b phần kiêm tạm). Bản cũ (ST-04 v0.3, JD-PGD v0.2, JD-GD v0.2, giấy ủy quyền v0.1) chuyển sang 99_LUU TRU\G3G6_v0.3_2026-11, đã so kích thước với bản gốc.
+- ST-04 v0.4: ban giám đốc hai Phó Giám đốc (PKD, PSX; GĐ kiêm PSX), mục 2c "Vai của Giám đốc" hai cột, người giữ kho, trụ sở chính, ma trận thêm cột PKD, PSX (12 cột), P8 tách P8a, P8b, thêm P7b hàng lỗi, mua hàng tách ba người, QC CN2 không tự kiểm mức A. Mỗi dòng ma trận một Q (đã tự kiểm).
+- Gói luật sư G1_GoiLuatSu_LS5_v0.1: thêm việc 11 (ký giấy ủy quyền trước quyết định bổ nhiệm), đổi "10 việc" thành "11 việc".
+- Khóa Office 04:40–04:42 (script MD5 690454E07609), trả; WINWORD trước, sau: không; EXCEL 21560 có sẵn. Kiểm trích chữ: không mã nội bộ, không tên người; không thấy được hình trang (bảng 12 cột ST-04 trang 8–13 cần xem hình).
+- Chưa làm: hình sơ đồ (artifact sơ đồ cũ vẫn ghi ST-04 v0.2, kế toán tạm ≤ 12 tháng, một Phó Giám đốc: cần cập nhật; chưa có bản lưu HTML trong máy này); JD-DTSX, JD-KTTK, JD-KN, QĐ-007, lộ trình, mẫu nghị quyết còn dẫn chiếu "Phó Giám đốc" (HR-00 mục 11); kế hoạch tuyển dụng, định biên (HR-00 mục 10); rà soát độc lập.
+## Ghi 22/11/2026 04:50–04:59 – sửa theo R3b (đổi cơ cấu ban giám đốc)
+
+- Sửa theo `RA_SOAT\R3b_DoiCoCauBanGD_22-11_RaSoat.md`: U-01 (Cao) và U-02..U-05, S-02..S-10, K-01..K-10, R-01, R-02; QĐ-007 và mẫu nghị quyết HĐTV đổi thành Phó Giám đốc Kinh doanh. Cách đánh số: giữ tên file và số phiên bản (ST-04 v0.4, giấy ủy quyền v0.2, JD-PGD-KD v0.1, JD-PGD-SX v0.1, JD-GD v0.3, QĐ-007 v0.2, mẫu nghị quyết v0.1); bản đã rà (trước khi sửa) lưu `99_LUU TRU\G3G6_v0.4_RaSoatR3b_2026-11`; mỗi file có mục "Đã sửa theo rà soát R3b" ở phần nội bộ.
+- Hình sơ đồ (S-01): artifact đã cập nhật theo v0.4 (hai Phó Giám đốc, dịch vụ kế toán, người giữ kho, trụ sở chính, bước 8, 9; bỏ mã nội bộ khỏi ảnh). Chưa chèn vào Word (công cụ dựng chưa hỗ trợ ảnh); ST-04 ghi rõ "bản trình này chưa có hình".
+- Chưa làm: S-11 (ma trận ngang). K-02 chỉ có 4 KPI (chưa đủ 5–7 vì chưa có số liệu hợp lệ, không thêm số mới). K-05: chỉ sửa câu lưu ý ở JD-PGD-SX, JD-GD; bốn JD (HAN, CHAN, DTSX, MAI) và lộ trình vẫn câu cũ "đánh giá viên đang đối chiếu" – HR-00 quyết có đồng bộ không. Mục 11 còn lại (JD-DTSX, JD-KTTK, JD-KN, lộ trình, mẫu giao nhiệm vụ): chờ Giám đốc duyệt ST-04 v0.4.
+- Dựng Word/PDF 7 file (khóa 04:55–04:58 và 04:58–04:59, script MD5 690454E07609, đã trả): ST-04 17 trang, giấy ủy quyền 1, QĐ-007 2, mẫu nghị quyết HĐTV 1, JD-PGD-KD 3, JD-PGD-SX 3, JD-GD 3. WINWORD trước, sau: không; EXCEL 21560 có sẵn. Kiểm trích chữ: không mã nội bộ; không xem được hình trang.
+## Ghi 22/11/2026 05:00–05:11 – đối chiếu nhóm Claude chat: kế toán không kiêm kho, quỹ
+
+- Giữ ST-04 v0.4. Thêm: kế toán không kiêm thủ kho, thủ quỹ (NĐ 174/2016 Đ.19 k.3, chưa đối chiếu nguyên văn) ở ST-04 (mục 3.1, 4, 5.2), JD-KTOAN; người giữ kho mỗi xưởng là một lao động phổ thông kiêm (ST-04, JD-LDPT mục 9); người giữ quỹ tiền mặt nhỏ ngoài phòng kế toán, người và hạn mức [CẦN XÁC NHẬN] thay vào câu 13 (câu về người giữ kho đã bỏ). Dựng lại ST-04 (17 trang), JD-KTOAN (3), JD-LDPT (3); khóa 05:09–05:11 đã trả.
+
+## Ghi 22/11/2026 05:12–05:27 – Giám đốc trả lời 5 câu
+
+- Bản mới: ST-04 v0.5 (18 trang), giấy ủy quyền v0.3 (1), JD-PGD-KD v0.2 (3), JD-PGD-SX v0.2 (3); JD-KTOAN giữ v0.2 (3, thêm nhận thư, công văn). Bản trước (ST-04 v0.4, giấy ủy quyền v0.2, JD-PGD-KD v0.1, JD-PGD-SX v0.1, JD-KTOAN v0.2 cũ) lưu 99_LUU TRU\G3G6_v0.4_TruocTraLoi5Cau_2026-11.
+- Áp ngay: PKD không duyệt mua (bỏ mua vào khỏi giấy ủy quyền, JD-PGD-KD; PSX duyệt, hạn mức [CẦN XÁC NHẬN]); nhân viên kế toán nhận thư, công văn; bỏ dấu chờ biên bản giao nhận, đầu mối một cửa, báo tuần. Phương án PSX kiêm trưởng kỹ thuật: ST-04 mục 2d và JD-PGD-SX (chưa chốt, nêu cách giữ độc lập). Câu 3 (hàng mức A CN2) không sửa. Khóa 05:25–05:27 đã trả.
+
+### Ghi 22/11/2026 08:20–08:24 – dòng cảnh báo căn cứ (lệnh HR-00)
+
+- ST-04 v0.5: thêm dòng "Lưu ý" nhóm B ngay dưới "Căn cứ pháp luật" (BLLĐ, Luật ATVSLĐ, Luật PCCC, NĐ 174/2016 Đ.19 k.3). Giấy ủy quyền v0.3: thêm dòng "Lưu ý" về Luật DN Đ.67 dưới dòng Căn cứ. Giữ số bản; bản trước cất ở `99_LUU TRU\G3G6_v0.5_TruocCanhBaoCanCu_2026-11` (md, docx, pdf).
+- Dựng lại Word/PDF: giấy ủy quyền 1 trang, ST-04 18 trang (số trang không đổi). Kiểm bằng pypdf: trang 1 có dòng cảnh báo, không mã nội bộ. Lượt đầu 08:20 dựng ST-04 lỗi (mảng một phần tử), dựng lại 08:23; khóa đã trả, không để tiến trình Word sót.
+
+### Ghi 22/11/2026 – Luồng 1 (lệnh HR-00)
+
+- Việc 1: `00_TONG QUAN\HR-00_Luong1_CauChoGD_CoCau.md` – tám câu a–h, mỗi câu 2–3 phương án, hệ quả, đề xuất. Việc 2: `00_TONG QUAN\HR-00_Luong1_BangThayDoi_PhuongAn.md` – bảng "chọn X thì sửa dòng Y" cho a, b, c, d; chưa áp vào file thật, chưa dựng Word/PDF.
+- Việc 3: sửa .md chỗ "PGĐ" cũ không phụ thuộc câu nào: JD-DTSX, JD-HAN, JD-KTTK, JD-LAPRAP, JD-LASER, QĐ giao phụ trách tổ, QĐ cử Đại diện ISO, mẫu quyết định giao nhiệm vụ, lộ trình bổ nhiệm (thêm bước 8 Phó Giám đốc Sản xuất, bước 1 thành Phó Giám đốc Kinh doanh; bỏ tên người ở dòng mục 2). Bản trước cất ở `99_LUU TRU\G3G6_TruocSuaPGDCu_22-11_2026-11`. Chưa dựng lại Word/PDF. Không sửa file của nhóm khác (G2, NQ-001, QC-002, G1, G5, G7, G10, G8 QT, QC-001); ma trận ngang S-11 chưa làm.

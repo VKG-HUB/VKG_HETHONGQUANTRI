@@ -3,7 +3,7 @@
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ** · lộ trình cho Giám đốc; mã rà soát (R1, R3, HT-…) chỉ để tra cứu nội bộ
 
 > **Phục vụ ISO điều:** 7.1.2 (con người); 7.5 (thông tin dạng văn bản); 4.2 (yêu cầu của các bên liên quan).
-> **Căn cứ pháp luật (tra ngày 13–14/11/2026):** BLLĐ 45/2019/QH14 Điều 12–14, 20–27; Luật BHXH 41/2024/QH15 Điều 2, 31, 39, 41; NĐ 145/2020/NĐ-CP Điều 3–4; NĐ 318/2025/NĐ-CP Điều 5, 7; NĐ 105/2026/NĐ-CP; NĐ 283/2026/NĐ-CP; NĐ 399/2026/NĐ-CP; Công văn 28771/SNV-VLATLĐ (TP.HCM). Chi tiết: `G1_BaoCaoRuiRo_HDLD_BHXH_v0.5.md` mục 2, 9.
+> **Căn cứ pháp luật (tra ngày 13–14/11/2026):** BLLĐ 45/2019/QH14 Điều 12–14, 20–27; Luật BHXH 41/2024/QH15 Điều 2, 31, 39, 41; NĐ 145/2020/NĐ-CP Điều 3–4; NĐ 318/2025/NĐ-CP Điều 5, 7; NĐ 105/2026/NĐ-CP; NĐ 283/2026/NĐ-CP; NĐ 399/2026/NĐ-CP; Công văn 28771/SNV-VLATLĐ (TP.HCM). Chi tiết: `G1_BaoCaoRuiRo_HDLD_BHXH_v0.6.md` mục 2, 9.
 > **Trạng thái:** đã viết, đã rà soát độc lập lần 1 và lần 2 (R1), đã sửa theo cả hai; v0.5 sửa theo câu trả lời R1-BHXH (14/11); chưa rà lại dòng Cao; chưa duyệt.
 
 Phiên bản v0.5 – 14/11/2026 · Tên tạm (chưa cấp mã) · Người viết: phiên HR-02 (G1) · Người duyệt: Giám đốc

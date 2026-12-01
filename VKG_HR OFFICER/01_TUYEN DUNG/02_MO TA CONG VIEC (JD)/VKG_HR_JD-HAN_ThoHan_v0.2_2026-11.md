@@ -6,6 +6,8 @@
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
+
 **Phục vụ ISO điều:** 5.3 (trách nhiệm) · 7.2 a (năng lực cần có) · 7.1.4 (môi trường làm việc an toàn) · 8.5.1 (sản xuất có kiểm soát).
 **Căn cứ pháp luật:** BLLĐ 45/2019/QH14 Đ.21 (HĐLĐ ghi công việc, địa điểm làm việc), Đ.113 k.1 (nghỉ hằng năm 14 ngày với nghề nặng nhọc, độc hại); Luật ATVSLĐ 84/2015/QH13 Đ.21 (khám sức khỏe), Đ.23 (bảo hộ); NĐ 44/2016/NĐ-CP (huấn luyện nhóm 3, thẻ an toàn); TT 11/2020/TT-BLĐTBXH mục II.52 "Hàn điện, hàn hơi" (loại IV); TT 06/2020/TT-BLĐTBXH, từ 01/01/2027 TT 27/2026/TT-BNV (công việc có yêu cầu nghiêm ngặt về ATVSLĐ).
 **Chức danh đề xuất:** công ty chưa có chức danh chính thức; JD này áp dụng khi Giám đốc ban hành sơ đồ tổ chức (ST-04) và giao nhiệm vụ. Nơi làm việc ("CN1", "CN2" là mã nội bộ hai xưởng): CN1 = Chi nhánh Công ty, mã số 0311563372-002, địa chỉ 144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất), gồm văn phòng; CN2 = Địa điểm kinh doanh Phước Tân (địa điểm kinh doanh 001, mã 00001, trực thuộc công ty), P. Phước Tân, Đồng Nai.
@@ -61,7 +63,7 @@ Khi được giao vai kiêm nhiệm (QC kiêm nhiệm, an toàn vệ sinh viên�
 | Học vấn | Không bắt buộc bằng cấp. Có chứng chỉ sơ cấp hoặc trung cấp nghề hàn là lợi thế |
 | Kinh nghiệm | Bậc vào làm xếp theo kết quả kiểm tra tay nghề (Quy chế lương Điều 5; Kế hoạch đào tạo). Thợ chính: [CẦN XÁC NHẬN] số năm hàn TIG hoặc MIG |
 | Kiến thức | Đọc bản vẽ cơ khí, ký hiệu mối hàn; vật liệu inox, thép carbon, nhôm; biến dạng khi hàn; an toàn hàn điện, khí |
-| Kỹ năng | Đạt bài hàn mẫu thực tế (hiện PGĐ thử khi tuyển – ISO-01; từ 2027 theo phiếu NS-09 và ma trận tay nghề HD-13). Tư thế hàn đạt được (bằng, ngang, đứng, trần) ghi theo bậc [CẦN XÁC NHẬN cùng Kế hoạch đào tạo]. Dùng thước cuộn, thước kẹp, ê ke |
+| Kỹ năng | Đạt bài hàn mẫu thực tế (hiện Phó Giám đốc Sản xuất thử khi tuyển; Giám đốc kiêm – ISO-01; từ 2027 theo phiếu NS-09 và ma trận tay nghề HD-13). Tư thế hàn đạt được (bằng, ngang, đứng, trần) ghi theo bậc [CẦN XÁC NHẬN cùng Kế hoạch đào tạo]. Dùng thước cuộn, thước kẹp, ê ke |
 | Sức khỏe | Đủ sức khỏe làm nghề nặng nhọc, độc hại theo kết quả khám sức khỏe trước khi bố trí việc (Luật ATVSLĐ Đ.21) |
 | Phẩm chất (Tâm · Tín · Trung thực) | **Tâm:** làm kỹ cả mối hàn bị che khuất · **Tín:** xong đúng hẹn đã báo đội trưởng · **Trung thực:** báo lỗi, không mài che mối hàn lỗi |
 
@@ -99,7 +101,7 @@ QC kiêm nhiệm (JD-KN mục 2) · An toàn, vệ sinh viên và người hỗ 
 
 | # | Nội dung | Ai |
 |---|---|---|
-| 1 | Số năm kinh nghiệm cho thợ chính; tư thế hàn yêu cầu theo bậc | Giám đốc, PGĐ, đội trưởng (cùng Kế hoạch đào tạo) |
+| 1 | Số năm kinh nghiệm cho thợ chính; tư thế hàn yêu cầu theo bậc | Giám đốc, Phó Giám đốc Sản xuất, đội trưởng (cùng Kế hoạch đào tạo) |
 | 2 | Hàn laser có thuộc mục "hàn điện, hàn hơi" của danh mục nặng nhọc không | Rà soát pháp lý (Quy chế lương đang ghi cùng câu hỏi) |
 | 3 | Khoảng cách dọn vật dễ cháy quanh chỗ hàn | Người soạn hướng dẫn an toàn (HD-07) |
 | 4 | Chế độ đi lại khi điều động giữa CN1 và CN2 | Giám đốc (Nội quy lao động; Quy chế lương) |
@@ -126,7 +128,7 @@ QC kiêm nhiệm (JD-KN mục 2) · An toàn, vệ sinh viên và người hỗ 
 
 | # | Nội dung | Ai |
 |---|---|---|
-| H-1 | Số năm kinh nghiệm cho thợ chính; tư thế hàn yêu cầu theo bậc | Giám đốc, PGĐ, đội trưởng (cùng G7) |
+| H-1 | Số năm kinh nghiệm cho thợ chính; tư thế hàn yêu cầu theo bậc | Giám đốc, Phó Giám đốc Sản xuất, đội trưởng (cùng G7) |
 | H-2 | Hàn laser có thuộc mục "hàn điện, hàn hơi" của danh mục nặng nhọc không | Phiên rà soát pháp lý (G5 đang ghi cùng câu hỏi) |
 | H-3 | Khoảng cách dọn vật dễ cháy quanh chỗ hàn | HR-06 (HD-07) |
 | H-4 | Chế độ đi lại khi điều động giữa CN1 và CN2 | Giám đốc (G4, G5) |
@@ -152,3 +154,7 @@ QC kiêm nhiệm (JD-KN mục 2) · An toàn, vệ sinh viên và người hỗ 
 ### Đã sửa theo kiểm hình PDF lần 2 (15/11/2026)
 
 - Thay mã nội bộ (G2, G4, G5, G7, G8, G9, G11, MT2, MT5–MT7, "file 01 mục 3") bằng tên văn bản hoặc bỏ.
+
+### Đã sửa chỗ "Phó Giám đốc" cũ (22/11/2026, HR-00b)
+
+- "PGĐ" thử tay nghề và người trả lời câu chờ đổi sang Phó Giám đốc Sản xuất (hiện Giám đốc kiêm). Chưa dựng lại Word/PDF; dựng sau khi Giám đốc duyệt ST-04.

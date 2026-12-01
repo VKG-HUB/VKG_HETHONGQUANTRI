@@ -2,6 +2,8 @@
 
 Số: [số]
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
+
 Bản nháp: đã viết, chưa rà soát độc lập, chưa duyệt. Căn cứ pháp luật và mức chắc chắn ghi ở bản nháp .md cùng tên trong thư mục 06_NOI QUY CHINH SACH.
 
 

@@ -87,7 +87,7 @@ Chấp hành giờ làm theo nội quy (Nội quy lao động), không đưa và
 
 ## 9. Nhiệm vụ kiêm nhiệm có thể được giao
 
-Không đề xuất.
+**Người giữ kho của xưởng** (mỗi xưởng một lao động phổ thông kiêm; Giám đốc giao bằng quyết định): nhận, kiểm hàng nhập theo đơn mua, từ chối hàng sai loại, thiếu; xuất kho theo lệnh sản xuất; ghi sổ kho. Không duyệt mua; không phải nhân viên kế toán (kế toán không kiêm thủ kho, NĐ 174/2016 Đ.19 k.3, chưa đối chiếu nguyên văn). Thời gian dành và phụ cấp theo quy chế lương [CẦN XÁC NHẬN].
 
 ## Việc cần xác nhận
 
@@ -95,6 +95,7 @@ Không đề xuất.
 |---|---|---|
 | 1 | Lao động phổ thông có dùng xe nâng, palăng không (quyết định nhóm huấn luyện) | Đội trưởng |
 | 2 | Hiện có bao nhiêu người làm phụ việc | Đội trưởng |
+| 3 | Người cụ thể giữ kho ở mỗi xưởng, thời gian dành cho việc này | Giám đốc |
 
 ## Lịch sử
 
@@ -139,3 +140,7 @@ Không đề xuất.
 ### Đã sửa theo kiểm hình PDF lần 2 (15/11/2026)
 
 - Thay mã nội bộ (G2, G4, G5, G7, G8, G9, G11, MT2, MT5–MT7, "file 01 mục 3") bằng tên văn bản hoặc bỏ.
+
+### Đã sửa theo đối chiếu với nhóm Claude chat (22/11/2026)
+
+- Mục 9: thêm vai kiêm nhiệm người giữ kho của xưởng (lao động phổ thông kiêm), theo chỉ đạo Giám đốc sau đối chiếu; nhiệm vụ chi tiết theo ST-04 mục 7. Chưa có mục tương ứng ở JD-KN.

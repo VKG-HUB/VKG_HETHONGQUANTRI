@@ -4,6 +4,8 @@ Lập: HR-00, 15/11/2026 sáng sớm, theo bản .md và PDF có trên ổ đế
 
 **Cách đọc:** "Rà soát" là kết quả R1–R5 rà lại đêm 14–15/11. "Còn chặn nộp" là việc phải xong trước 19/11. "Chặn ký" là việc của Giám đốc, không chặn nộp. Hình PDF: ghi "đã xem hình" chỉ khi phiên đã xác nhận; còn lại là "chỉ trích chữ".
 
+**G1–G11 là nhóm tài liệu, không phải nhóm chat.** G1 Hợp đồng lao động, BHXH · G2 An toàn lao động, PCCC · G3 Sơ đồ tổ chức, bổ nhiệm · G4 Nội quy lao động (NQ-001) · G5 Quy chế lương · G6 Mô tả công việc (JD) · G7 Đào tạo · G8 Tuyển dụng · G9 Quy trình nhân sự · G10 KPI · G11 Quy chế dân chủ. Mỗi nhóm có một phiên **soạn** (HR-00b, HR-01, HR-02, HR-04, HR-06) và một phiên **rà soát độc lập** (R1–R5); R1–R5 chỉ kiểm tra, không soạn nội dung. Cột "Rà soát" là kết quả của phiên R, cột "Còn chặn nộp" là việc phiên soạn phải làm.
+
 ## 1. Tóm tắt trạng thái
 
 | Nhóm | Số tài liệu | Rà soát | Còn chặn nộp |
@@ -122,6 +124,24 @@ Mọi nội dung sửa theo R1–R5 đã vào .md. Word/PDF dựng lại cho: G1
 Đã sửa bằng hình: ST-04 mục 2b ở đầu trang 3 cùng bảng, hết tiêu đề lặp nhầm (HR-01 xem); QĐ-001 trang 1 kết Điều 4 khoản 1; phiếu G9 bảng "Yêu cầu 2" ở đầu trang 2 (HR-01); QĐ-003 "Điều 4" sang trang 2 (HR-06); QĐ-004 Phụ lục 2 nguyên bảng trang 5, QĐ-005 chữ ký trang 1 (HR-06); QC-001 Điều 9b, "QUYẾT ĐỊNH:" hết lẻ (HR-02).
 
 Lỗi trình bày còn lại, chấp nhận cho bản trình: QC-001 Chương/Điều cùng style (ISO-02 làm cấp thấp hơn sau 20/11 nếu có thời gian), Phụ lục 1b QC-001 chia giữa các hàng; bài nhận thức trang 3 chỉ 3 dòng, HD-13 trang 6 và QĐ-006 trang 5 trống nửa dưới (ngắt trang trước phần nội bộ). Chưa xem hình: QĐ-006 trang 6; phiếu G8, QT-03, QT-04 trang 1, kế hoạch trang 1, 3–6 sau lượt cuối (chỉ số trang; bản trước sạch); NS-04..08, NS-12 sau lượt cuối. Chưa dựng bản ký (sau khi Giám đốc chốt nội dung).
+
+## 3c. Cập nhật 18/11 (HR-00) – thay đổi sau 15/11, chưa phải bản cuối (bản cuối 19/11)
+
+1. **R3-47 đã có trả lời (Giám đốc chọn phương án 2, tối 15/11):** thuê dịch vụ kế toán có kế toán trưởng ngay, cử người nội bộ học lớp bồi dưỡng kế toán trưởng, chuyển về nội bộ khi có chứng chỉ. Chữ "2" là suy luận từ phương án 2 của đánh giá viên, ghi ở "Việc cần xác nhận". HR-00b đã sửa .md và dựng lại Word/PDF 6 file: ST-04 (13 tr.), lộ trình (5), JD-KN (5), JD-KTOAN (3), mẫu nghị quyết HĐTV (1), QĐ-001 (2); script 690454E07609. Còn chờ: tên người, đơn vị dịch vụ, chi phí.
+2. **Gói luật sư LS5 (G1) thêm việc 10 "Kế toán trưởng"** (Luật Kế toán Đ.52–54; NĐ 174/2016 Đ.21): chỉ sửa .md, tài liệu kèm, không có Word.
+3. **QĐ-006:** .md thêm đề xuất người xác nhận NS-17 (người dạy ký; đội trưởng xác nhận; Giám đốc hoặc Phó GĐ xác nhận khi đội trưởng dạy). Word/PDF chưa dựng lại; dựng cùng lượt 19/11 sau khi Giám đốc chốt, chỉ file đổi, theo khóa Office.
+4. **NS-02 đã trả lời (đồng ý đề xuất đánh giá viên):** Giám đốc không điền 229–337 dấu [CẦN …]; nhóm dùng danh sách câu gốc `00_TONG QUAN\HR-00_CauGocCanGD_v0.1.md` (khoảng 23 câu, nộp kèm bộ, không nằm trong tài liệu nào). Dấu [CẦN …] giữ nguyên trong bản trình. Số dấu 337 (HR-00 đếm, 48 file) khác 229 (đánh giá viên): đối chiếu lại 19/11. Nhóm (b) (số đề xuất kèm căn cứ, ví dụ B3) chưa điền vào file nào.
+5. **NS-17, NS-18 (BM):** bản v0.9, Giám đốc thử từ 22/11; HR-04 đã trả lời K01–K14 khớp NS-09/HD-13 v0.2. Không nằm trong bộ nộp 20/11.
+6. **Quy tắc OneDrive và ổ C (Giám đốc 16/11):** chỉ mở file cần, không quét cả cây; Giám đốc đã báo Free up space, đọc và dựng tiếp được nhưng không dựng hàng loạt cả bộ.
+
+7. **19/11 ~03:10 – dựng lại 3 file đổi nội dung** (giữ khóa Office, script `dung-docx-iso.ps1` MD5 690454E07609, rồi `hau-xu-ly-docx-hr04.ps1`; trước và sau chỉ có EXCEL 21560 có từ trước): JD-CHAN 4 trang (ghi máy đột AMADA PEGA 244, HT-034); ST-04 17 trang (thân 13 trang, khối nội bộ trang 14–17 do ngắt trang trước phần nội bộ; số 13 trang báo 15/11 là cả file chưa ngắt trang; bảng 11 cột trang 7, 8, 10 thưa chữ, chưa xem hình); QĐ-006 7 trang (có đề xuất người xác nhận NS-17). Kiểm bằng trích chữ: phần thân không còn mã nội bộ (HT-, R-, H3, I7); "G1" ở QĐ-006 là nhãn dòng của chính tài liệu, giữ.
+8. **Đối chiếu dấu thời gian .md và Word/PDF (19/11 ~03:10):** mọi .md trong thư mục NS cũ hơn bản Word/PDF, trừ mẫu quyết định giao nhiệm vụ (.md 15/11 23:34, Word 08:47; HR-00b báo chỉ đổi phần nội bộ, không dựng lại). Chưa đối chiếu các file Excel NS-04..NS-18 (không đổi từ 15/11).
+
+Việc 3, 8, 9 của bảng mục 3: việc 3 xong (HR-00b); 8 làm 19/11 (danh sách kiểm: ngày lễ 6 dòng ở `BAO_CAO_NHANH\HR-06.md` mục B; đối chiếu số người BHXH với kế toán); 9 đối chiếu dấu thời gian xong, đóng gói còn lại.
+
+9. **Ghi chú đóng gói (HTQT-00, 19/11):** căn cứ pháp lý các điều ngày lễ của NQ-001 chưa rà độc lập (chờ phiên pháp lý Opus); hình PDF ST-04 và một số trang chưa xem, Giám đốc xem nhanh trên Word; nhóm (b) NS-02 (số năm kinh nghiệm B3) chờ Giám đốc, đã ghi vào VIEC-CHO-GIAM-DOC.
+
+10. **22/11 – Giám đốc đồng ý đề xuất đánh giá viên (luật sư thu hẹp, 03:29) và xác nhận chữ "2" của R3-47 = phương án (2):** 30 file có thêm dòng "Lưu ý: một số căn cứ pháp lý … chưa được đối chiếu …" ở đầu trang (xem `HR-00_PhamViLuatSu_ThuTuKy_v0.1.md`); ST-04 dựng lại kiểu thân sạch 13 trang (thay bản 17 trang 19/11 có khối nội bộ), JD-CHAN 3 trang, QĐ-006 7 trang, NS-01 4 trang, QT-02, QT-04, QT-05 3 trang. Phạm vi luật sư và thứ tự ký 3 bậc ở file nói trên.
 
 ## 4. Chặn ký và câu chờ Giám đốc
 

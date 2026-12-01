@@ -1,7 +1,7 @@
 ---
 loai: ho-so-chung-doanh-nghiep
 ten: Hồ sơ chung Việt Khoa Group (VKG)
-cap-nhat: 2026-11-14
+cap-nhat: 2026-11-27
 pham-vi: Bối cảnh nền cho mọi nghiệp vụ (nhân sự, kế toán, kinh doanh, sản xuất, pháp chế…)
 ---
 
@@ -75,8 +75,8 @@ Người đứng đầu cả hai đơn vị: Ông Đỗ Việt Khoa. Chi nhánh 
 | Địa điểm | Địa chỉ | Diện tích | Chức năng |
 |---|---|---|---|
 | **Văn phòng chính** | 42A Đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM | (chung với CN1) | Điều hành, giao dịch, nhận khách |
-| **Xưởng CN1, Đông Hòa** | 42A Đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM | 1.000 m² | Cắt laser tấm 6 kW, cắt laser ống, chấn, đột, hàn laser, chế tạo thiết bị inox |
-| **Xưởng CN2, Phước Tân** | Tổ 13, KP Tân Lập, P. Phước Tân, Đồng Nai | 1.000 m² xưởng + 500 m² kho bãi | Cắt laser tấm khổ lớn 12 kW, thép dày, kết cấu |
+| **Xưởng CN1, Đông Hòa** | 42A Đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM | 1.000 m² | Cắt laser tấm 6 kW, cắt laser ống, chấn, đột, hàn laser, chế tạo thiết bị inox. Giờ làm 08h00–17h00 (nghỉ trưa 12h00–13h00), Thứ Hai đến Thứ Bảy |
+| **Xưởng CN2, Phước Tân** | Tổ 13, KP Tân Lập, P. Phước Tân, Đồng Nai | 1.000 m² xưởng + 500 m² kho bãi | Cắt laser tấm khổ lớn 12 kW, thép dày, kết cấu. Giờ làm như CN1 |
 
 - **144/46 và 42A Thống Nhất là CÙNG MỘT NƠI** (Giám đốc xác nhận 14/11/2026, câu DC1): địa chỉ đổi số do thay đổi địa giới, địa chỉ hành chính; giấy chứng nhận chi nhánh còn ghi 144/46. Không phải hai địa điểm, không phát sinh việc đăng ký thay đổi vì hoạt động khác nơi.
   - **Giấy tờ đứng tên chi nhánh** (hợp đồng, hóa đơn, hồ sơ pháp lý, chứng chỉ ISO): ghi đúng theo giấy **"144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM"**; khi cần cho rõ thì thêm "(nay là số 42A Thống Nhất)".
@@ -121,17 +121,17 @@ Bốn mảng theo hệ nhận diện (Giám đốc chốt): Gia công Laser CNC 
 
 ## 5. Năng lực sản xuất
 
-### 5.1 Máy móc chính (Giám đốc xác nhận 2026-10-30 và 2026-11-01)
+### 5.1 Máy móc chính (Giám đốc xác nhận 2026-10-30 và 2026-11-01; tất cả đang dùng, xác nhận 2026-11-23)
 
 | Thiết bị | Thông số | Vị trí |
 |---|---|---|
-| Laser cắt tấm 12 kW | Khổ khoảng 2,5 × 12 m; thép carbon dày tới 30–40 mm | CN2 Phước Tân |
-| Laser cắt tấm 6 kW | Khổ 1,5 × 3 m; ±0,2 mm; thép tới 30 mm, inox tới 25 mm | CN1 Đông Hòa |
+| Laser cắt tấm 12 kW | 1 máy; khổ khoảng 2,5 × 12 m; thép carbon dày tới 30–40 mm | CN2 Phước Tân |
+| Laser cắt tấm 6 kW | 1 máy; khổ 1,5 × 3 m; ±0,2 mm; thép tới 30 mm, inox tới 25 mm | CN1 Đông Hòa |
 | Laser cắt ống 3 kW | Ống, hộp tới 120 mm, dài 6 m; thép 6 mm, inox 4 mm; ±0,2 mm | CN1 Đông Hòa |
-| Chấn CNC AMADA | 3 máy (100, 80, 20 tấn); dày tới 5 mm, dài tối đa 3 m; sai số ±0,8 mm (số lượng ít), ±0,2 mm (số lượng nhiều) | CN1 Đông Hòa |
-| Đột CNC | Đột lỗ, đột lưới chi tiết tấm | CN1 Đông Hòa |
+| Chấn CNC AMADA | 3 máy: 100 tấn (dày tới 5 mm, dài chấn 2,5 m), 80 tấn (dày tới 5 mm, dài 2 m), 20 tấn (dày tới 2 mm, dài 1.200 mm; chấn chi tiết nhỏ); sai số ±0,8 mm (số lượng ít), ±0,2 mm (số lượng nhiều) | CN1 Đông Hòa |
+| Đột CNC AMADA PEGA 244 | 1 máy; lực đột 20 tấn; họng đột và hành trình chân kẹp 40 inch (khoảng 1.000 × 1.000 mm), dời chân kẹp tự động để đột khổ dài (tối đa 1 × 2,5 m, ước lượng); bộ điều khiển FANUC (1987). Đột lỗ, đột lưới chi tiết tấm dày tới 2 mm, ±0,2 mm (QĐ-134). Giám đốc cung cấp 18/11/2026; chi tiết và phần còn trống: `MAY_MOC\MAY-DOT-CNC_AMADA-PEGA-244\HO-SO-MAY_dot-CNC_AMADA-PEGA-244.md` | CN1 Đông Hòa |
 | Hàn laser | COSTAR CS-1500W | CN1 Đông Hòa |
-| Hàn TIG, MIG, hàn điểm; đánh bóng, mài | | Cả hai xưởng |
+| Hàn TIG, MIG, hàn điểm; đánh bóng, mài | Máy hàn Weldcom 200–300 A (số máy hàn [CẦN XÁC NHẬN]); mài, đánh bóng 10 máy nhỏ | Cả hai xưởng |
 
 **Vật liệu gia công:** thép carbon, inox 201/304/310/316, nhôm.
 
@@ -232,5 +232,7 @@ Các chính sách dưới đây Giám đốc đã xác nhận (2026-10-30, 2026-
 | 2026-11-14 | Nhân sự 15 người, cả 15 đã đóng BHXH; Phó GĐ Vũ Văn Tích chưa bổ nhiệm chính thức (QĐ-007 đang soạn); mã chi nhánh: Đông Hòa 0311563372-001, Phước Tân 0311563372-002 (thay ghi chép cũ Đông Hòa -002); file này là **bản gốc duy nhất**, bản trong `WEBSITE DN\07-TAI-LIEU-DN` là bản sao | Giám đốc trả lời bảng điều hành HT-018, câu H2b HT-019; HTQT-00 ghi |
 | 2026-11-14 (sau) | **Theo giấy tờ nhà nước cấp:** Đông Hòa là chi nhánh **0311563372-002**, địa chỉ đăng ký 144/46 Thống Nhất; Phước Tân là **địa điểm kinh doanh 00001**, không phải chi nhánh. Thay phần mã chi nhánh của dòng trên (HT-019). Lưu 2 bản scan vào `04_GIAY_TO_PHAP_LY` | Giấy chứng nhận ĐK hoạt động chi nhánh (thay đổi lần 2, 10/08/2025); Giấy chứng nhận ĐK địa điểm kinh doanh (09/12/2025); HT-020 |
 | 2026-11-14 (cuối) | 144/46 và 42A Thống Nhất là cùng một nơi (đổi số do thay đổi địa chỉ hành chính); cách ghi từng loại giấy tờ ở mục 2 | Giám đốc trả lời câu DC1; HT-021 |
+| 2026-11-23 | Mục 5.1: tất cả máy đang dùng | Giám đốc xác nhận 23/11/2026 |
+| 2026-11-27 | Mục 2: giờ làm 08h00–17h00, Thứ Hai đến Thứ Bảy (thay 07h30–16h30) | Giám đốc xác nhận 27/11/2026 |
 
 **Thay thế thông tin cũ:** "thành lập 2011", "15 năm kinh nghiệm", "Công ty TNHH TM DV Kỹ thuật Việt Khoa", "báo giá 15 phút", "bảo hành 24 tháng", "chi nhánh Đông Hòa 0311563372-001", "chi nhánh Phước Tân 0311563372-002" và "144/46 Thống Nhất là địa chỉ cũ" là thông tin cũ, **không dùng nữa**. Từ 2012 đến 2026 là 14 năm.

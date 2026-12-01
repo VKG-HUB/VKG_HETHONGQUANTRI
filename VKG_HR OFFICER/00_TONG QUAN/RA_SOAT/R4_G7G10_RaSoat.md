@@ -8,6 +8,11 @@ Skill: đọc file `00_TONG QUAN\02_SKILLS\SKILL_vkg-hr-ra-soat-chat-luong.md` v
 
 > **Cập nhật 14/11 chiều tối:** phần chưa rà ở điểm dừng đã rà xong và bản v0.2 đã rà lại – xem **mục 11** (kết luận ở 11.4 thay mục 1).
 > **Cập nhật 15/11 đêm:** rà lại sau sửa 14/11 đêm – xem **mục 12** (kết luận ở 12.4 thay 11.4 cho tài liệu có thay đổi).
+> **Cập nhật 28/11:** rà Khung KPI v0.3, KPI-SX v0.3 (hai khối thưởng) – xem **mục 13**.
+> **Cập nhật 28/11 (sau):** rà Khung KPI v0.4, KPI-SX v0.4 (hai khoản KPI 1, KPI 2) – xem **mục 14** (thay kết luận 13.4).
+> **Cập nhật 28/11 (05:04 sửa):** rà lại bản v0.4 đã sửa – xem **mục 15** (thay kết luận 14.3).
+> **Cập nhật 28/11 (05:08 sửa lần 2):** rà lại – xem **mục 16** (thay mục 15): Khung KPI, KPI-SX v0.4 **Trình duyệt được**.
+> **Cập nhật 28/11 (v0.5):** rà Khung KPI v0.5, KPI-SX v0.5 – xem **mục 17** (thay mục 16). Kết luận cuối ở **17.5**: Trình duyệt được.
 
 ---
 
@@ -281,3 +286,249 @@ Hạn mức 5 giờ 88% khi lưu. Đã xong: điểm 1–9 HR-00 giao cho mọi 
 4. Tuần thử NS-14: ghi nhận R4-28.
 
 **HR-00:** (1) quyết cách dựng bản ký – bỏ phần nội bộ bằng script, mở rộng quy ước sang mã nội bộ (R4-25); (2) chuyển HR-06 góp ý câu chữ thẻ an toàn (12.1 điểm 8) – nếu HR-06 sửa thì HR-04 chép bản sau cùng.
+
+---
+
+## 13. Rà Khung KPI v0.3 và KPI-SX v0.3 – hai khối thưởng (28/11/2026)
+
+Theo yêu cầu HR-04 (HR-00 giao rà độc lập), 28/11/2026. **Bản đã đọc:** `05_DANH GIA KPI\VKG_HR_KhungKPI_v0.3_2026-11.md` (toàn văn), `VKG_HR_KPI-SX_SanXuat_v0.3_2026-11.md` (đầu file, mục 4, 4A, phần nội bộ), `VKG_HR_KPI-SX_SanXuat_v0.3_2026-11.xlsx` sheet HaiKhoi, HuongDan (đọc công thức bằng openpyxl, không chạy Excel); `00_TONG QUAN\HR-00_ThongNhatHaiKhoiKPI_28-11.md`. **Đối chiếu thêm:** `03_LUONG THUONG PHUC LOI\04_THUONG & PHUC LOI\G5_QuyCheThuong_v0.7.md` (Điều 2, 3, 5, Chương IV, Phụ lục 2, phần nội bộ "Hai khoản KPI") và `01_QUY CHE LUONG\G5_QuyCheLuong_ThangBangLuong_v0.7.md` (Điều 8, 11a, 12, 17) – cả hai sửa sáng 28/11 (04:50, 04:58), cùng giờ với bản v0.3 của HR-04. Luật: không tra mới; BLLĐ Đ.104, 127 ghi [Hiểu biết]. Không sửa bản nháp. **Rà soát hỗ trợ, không thay ý kiến luật sư.**
+
+### 13.1 Phát hiện chính: hai bản KPI v0.3 lệch cấu trúc với Quy chế thưởng v0.7
+
+Khung KPI v0.3 mục 5A, KPI-SX v0.3 mục 4A và sheet HaiKhoi theo đúng file thống nhất của HR-00 (một khoản thưởng: xếp loại khối 2 × hệ số tuân thủ × tỷ lệ ngày công). Nhưng **Quy chế thưởng v0.7 đã đổi theo Giám đốc 28/11** sang cấu trúc khác, và Quy chế lương v0.7 đã bỏ phụ cấp chuyên cần:
+
+| Điểm | Khung KPI v0.3, KPI-SX v0.3 (theo file HR-00) | Quy chế thưởng v0.7, Quy chế lương v0.7 |
+|---|---|---|
+| Số khoản thưởng | Một khoản; khối 1 là **điều kiện** (hệ số đủ/giảm/không xét) nhân vào khoản đó | **Hai khoản tách riêng, tính độc lập** (QCT Điều 5 k.1): thưởng KPI 1 = mức cơ sở KPI 1 × hệ số KPI 1; thưởng KPI 2 = mức cơ sở KPI 2 × hệ số xếp loại KPI 2. Không đạt khoản này vẫn đủ khoản kia |
+| Khối 1 | Không chấm điểm; đầu ra 3 mức đủ/giảm/không xét | Hệ số KPI 1 = **tổng điểm tiêu chí thành phần** theo thang Phụ lục 2 (QCT Điều 9 k.3) |
+| Tỷ lệ ngày công | Nhân thẳng vào thưởng (công thức gợi ý; D-01) | **Bỏ nhân tỷ lệ ngày công** (QCT Điều 5 k.4): ngày công đã trừ ở lương (QCL Điều 11a) và xét ở KPI 1; thay bằng điều kiện ngày công tối thiểu |
+| Câu "Công ty có trả chuyên cần không" (Khung X10, hai nhánh) | Còn mở, hai nhánh | **Đã có trả lời:** QCL v0.7 Điều 8 k.1 "Không có phụ cấp chuyên cần trong quy chế này"; đi trễ, nghỉ không phép nằm ở KPI 1 (QCT Điều 9 k.2a). Nhánh 1 không còn |
+| Khối 2 / KPI 2 | Hiệu suất, chính xác, trách nhiệm, quy trình | Hiệu suất, **lợi nhuận**, chính xác, đầu mục công việc theo quy trình (QCT Điều 3 k.4, Điều 5 k.1b) – Khung KPI **chưa có tiêu chí lợi nhuận** |
+| Kỳ khối 2 | Quý | Tháng hoặc quý [GĐ QUYẾT] (QCT Điều 5 k.3) |
+| Tên | Khối 1, khối 2, hệ số tuân thủ | KPI 1, KPI 2, hệ số KPI 1 |
+| Dẫn chiếu | "Quy chế lương Điều 8 khoản 1" (khoản chuyên cần); "HS-CA Chương IV" | QCL Điều 8 k.1 không còn chuyên cần; HS-CA đã thay bằng hệ số KPI 1 |
+
+HR-02 đã tự ghi lệch này ở phần nội bộ Quy chế thưởng v0.7 ("Lệch ngoài quyền HR-02: Khung KPI, KPI-SX cần cấu trúc lại …; `HR-00_ThongNhatHaiKhoiKPI_28-11.md` cần cập nhật"). **Nếu trình cùng lúc, Giám đốc nhận hai công thức thưởng khác nhau cho cùng một khoản.** Đây không phải lỗi của HR-04 (HR-04 làm đúng file HR-00), nhưng phải xử lý trước khi trình.
+
+### 13.2 Bảy điểm HR-04 hỏi
+
+| # | Điểm | Kết quả | Bằng chứng, ghi chú |
+|---|---|---|---|
+| 1 | Không có tỷ trọng, ngưỡng, mức tiền tự đặt | **Đạt** | Mọi ô ngưỡng, tỷ trọng, hệ số A–D, mức cơ sở ghi [GĐ QUYẾT] (Khung 5A, KPI-SX 4A); sheet HaiKhoi ô C6:D8, F22:F27 để trống; chỉ báo "Chờ GĐ chốt ngưỡng". Tỷ trọng cũ T-01…T-05 ở mục 4 ghi rõ chỉ cho bảng tính thử (Khung 5A lưu ý 3) |
+| 2 | Khối 1 không thành phạt tiền, cắt lương (Đ.127) | **Đạt có điều kiện** | Ý đúng: khối 1 chỉ tác động vào thưởng, công bố trước, không cắt lương (Khung 5A điều 1, mục 7 k.4; KPI-SX 4A "Quy tắc"; HaiKhoi A18). BLLĐ Đ.127 **khoản 2** cấm "phạt tiền, cắt lương thay việc xử lý kỷ luật lao động" [Hiểu biết] – ghi rõ khoản như QCT Điều 2 k.3. Điều kiện để không bị coi là cắt lương: (a) khoản này phải thật là thưởng theo Đ.104 (QCT Điều 2 k.1 đã viết: không ghi vào HĐLĐ như khoản cố định); khoản trả **hằng tháng** với mức cơ sở cố định dễ bị coi là khoản bổ sung thuộc tiền lương – khi đó giảm vì vi phạm là cắt lương. QCT đã đưa vào phiếu luật sư (việc 24); Khung X14, X15 nên dẫn chiếu cùng việc này. (b) Đầu vào "vi phạm nội quy **đã lập biên bản**": biên bản chưa phải kết luận; nên tính khi đã có kết luận xử lý, hoặc sau khi người lao động được giải trình (QCT Điều 9 k.5 đã có) – R4-32. (c) Nội quy NQ-001 chỉ có hiệu lực sau đăng ký; trước đó không có "vi phạm nội quy" để đếm (Đ.127 k.3 [Hiểu biết]) – mốc 01/07/2027 đã an toàn |
+| 3 | Không tính hai lần ngày công, đi trễ; hai nhánh | **Chưa đạt** (lỗi logic, và đã lỗi thời) | (a) Nhánh 1 nói "chuyên cần giữ ngày công" nhưng công thức gợi ý vẫn × tỷ lệ ngày công → ngày công tính hai lần ở nhánh 1. (b) Ở cả hai nhánh, tỷ lệ ngày công nhân vào thưởng trong khi lương đã trừ ngày công (QCL Điều 11a) – HR-02 coi đây là tính hai lần và đã bỏ (QCT Điều 5 k.4). (c) KPI-SX 4A nhánh 1 bỏ hẳn đi trễ ("khối 1 chỉ còn D-03 và D-04"), còn Khung 5A nói "và đi trễ nếu quy chế lương đã tính ở đó" – hai bản không khớp. (d) Câu hỏi hai nhánh đã có trả lời (13.1). **Đề xuất:** bỏ hai nhánh và D-01 khỏi khối 1; theo QCT v0.7: KPI 1 gồm đi trễ, nghỉ không phép không báo trước, vi phạm có biên bản, không mang bảo hộ; ngày công chỉ là điều kiện tối thiểu. Nếu Giám đốc giữ tỷ lệ ngày công thì phải dùng "ngày công tính thưởng" gồm ngày nghỉ có lương và nghỉ chế độ BHXH (QCT Điều 3 k.7) – R4-31 |
+| 4 | "Chính xác" theo công đoạn, không theo tên người, và cam kết ST-02 | **Đạt** | Khung 5A lưu ý 1, KPI-SX 4A T-07 và "Điểm khác hướng ban đầu", Khung mục 8 nhất quán; lỗi tự báo không trừ; HR-00 đã đồng ý (X11), Giám đốc chưa duyệt – ghi đúng. Khớp QCT Điều 10 k.1. Góp ý (Thấp): ở công đoạn chỉ có **một người** (ví dụ laser ống), "theo công đoạn" thực chất là theo người – nên ghi: công đoạn một người thì T-07 tính chung cho tổ, hoặc để Giám đốc biết khi duyệt |
+| 5 | Công thức hệ số tuân thủ (HaiKhoi) | **Đạt** về tính đúng; **lỗi thời** nếu theo QCT v0.7 | `H12 = IF(COUNT(E12:G12)=0,"",IF(COUNT($C$6:$D$8)<6,"Chờ GĐ chốt ngưỡng",CHOOSE(1+MAX(…),"Đủ","Giảm","Không xét")))` lấy mức xấu nhất của D-02, D-03, D-04 – đúng mô tả ô A18; không lỗi cú pháp; chưa có dữ liệu thử nên không có giá trị lưu. Góp ý (Thấp, R4-33): (a) ô trống trong E:G được hiểu là 0 lần → "Đủ" (thiếu số liệu thành đạt); (b) không kiểm ngưỡng "không xét" ≥ ngưỡng "giảm"; (c) nếu Giám đốc bỏ một tiêu chí mà để trống ngưỡng, công thức kẹt mãi ở "Chờ GĐ chốt ngưỡng" (COUNT < 6); (d) D-01 = B/C không chặn trần 1 – làm thêm ngày nghỉ làm tỷ lệ > 100%; (e) "người tự báo ngay không bị giảm" chỉ ở ghi chú, công thức đếm mọi biên bản – HuongDan nên nói rõ không nhập sự việc tự báo; (f) 6 dòng nhập (12–17) có thể thiếu cho một xưởng. **Theo QCT v0.7** (hệ số KPI 1 = tổng điểm theo thang), cách "mức xấu nhất → đủ/giảm/không xét" phải làm lại |
+| 6 | Mã nội bộ trong thân | **Đạt có góp ý** | Thân hai file không còn HT-, I7, tên phiên (R4-25 đã sửa). Còn: Khung 5A điều 3 dẫn "HS-CA của quy chế thưởng (Chương IV)" – tên này đã bỏ ở QCT v0.7; mã mới D-01…D-05 dễ lẫn với **xếp loại D** của cùng tài liệu (đề nghị tiền tố khác, ví dụ K1-01). Phần nội bộ: dòng **Trạng thái vẫn ghi v0.2 · 14/11** ở cả hai file; bảng Lịch sử xếp v0.1, v0.3, v0.2; KPI-SX bảng Việc cần xác nhận chèn X9 giữa X2 và X3 (Thấp, R4-34) |
+| 7 | Mục 7 khoản 5 giữ (KPI không là căn cứ kỷ luật) | **Đạt** | Khung mục 7 k.5 giữ nguyên văn v0.2; 5A ghi "khối 1 lấy hồ sơ kỷ luật làm đầu vào, không làm ngược lại"; khớp QCT Điều 10 k.2. Góp ý (Thấp): mục 7 k.4 dẫn "Quy chế lương Điều 12 khoản 2" cho ý cấm phạt tiền – ở QCL v0.7 Điều 12 k.2 là khấu trừ; câu "không dùng để phạt tiền" nằm ở **Điều 11a khoản 2** |
+
+### 13.3 Phát hiện mới
+
+| STT | Tài liệu, vị trí | Vấn đề | Mức | Đề xuất |
+|---|---|---|---|---|
+| R4-30 | Khung 5A, mục 7 k.2; KPI-SX 4A; xlsx HaiKhoi; file HR-00 28/11 | Cấu trúc hai khối lệch Quy chế thưởng v0.7 và Quy chế lương v0.7 (bảng 13.1): một khoản × hệ số tuân thủ × tỷ lệ ngày công, so với hai khoản độc lập KPI 1, KPI 2; khối 1 không điểm, so với hệ số KPI 1 theo thang điểm; thiếu tiêu chí lợi nhuận; câu chuyên cần đã có trả lời | **Cao** (chặn trình cùng bộ) | HR-00 cập nhật `HR-00_ThongNhatHaiKhoiKPI_28-11.md` theo QCT v0.7 (hoặc xác nhận với Giám đốc bản nào đúng) **trước**; rồi HR-04 viết lại 5A, 4A, HaiKhoi: đổi tên KPI 1, KPI 2; bỏ hai nhánh, D-01, nhân tỷ lệ ngày công; khối 1 thành thang điểm (ô trống [GĐ QUYẾT]); thêm "lợi nhuận" ở KPI 2 với [CẦN XÁC NHẬN đo ở cấp nào, nguồn kế toán] – thợ không tự tác động lợi nhuận công ty, đề xuất đo ở cấp xưởng hoặc để Giám đốc quyết |
+| R4-31 | Khung 5A bảng khối 1 "Ngày công"; KPI-SX D-01 | "Công thực tế ÷ công chuẩn" không loại ngày nghỉ có lương, nghỉ chế độ BHXH (ốm, thai sản, TNLĐ) → giảm thưởng vì thực hiện quyền nghỉ theo luật | TB (nếu giữ tỷ lệ ngày công) | Bỏ theo R4-30; nếu giữ thì dùng định nghĩa "ngày công tính thưởng" của QCT Điều 3 k.7 |
+| R4-32 | Khung 5A khối 1 "Vi phạm nội quy đã lập biên bản"; KPI-SX D-03 | Biên bản chưa là kết luận; giảm thưởng trước khi xử lý xong | Thấp | Tính khi đã có kết luận xử lý, hoặc sau khi người lao động được giải trình (khớp QCT Điều 9 k.5) |
+| R4-33 | HaiKhoi H12:H17 | Ô trống hiểu là 0 lần; không kiểm thứ tự ngưỡng; kẹt "Chờ GĐ" khi bỏ một tiêu chí; tỷ lệ ngày công không chặn 100% (13.2 điểm 5) | Thấp | Sửa khi làm lại sheet theo R4-30 |
+| R4-34 | Cả hai file | Dòng Trạng thái còn v0.2 · 14/11; Lịch sử sai thứ tự; X9 chen giữa; mã D-0x trùng chữ với xếp loại D; còn chữ "HS-CA"; dẫn chiếu QCL Điều 12 k.2 thay vì Điều 11a k.2 | Thấp | Một lượt chữ cùng lúc với R4-30 |
+
+### 13.4 Kết luận
+
+| Tài liệu | Chất lượng | Pháp lý | Còn lại |
+|---|---|---|---|
+| Khung KPI v0.3 | **Cần sửa rồi trình** (mục 5A, mục 7 k.2; phần còn lại giữ như v0.2) | **Đạt có điều kiện** | R4-30 (Cao), R4-31 (TB), R4-32, R4-34 |
+| KPI-SX v0.3 (`.md` mục 4A + `.xlsx` HaiKhoi) | **Cần sửa rồi trình** | **Đạt có điều kiện** | R4-30 (Cao), R4-31 (TB), R4-33, R4-34 |
+
+Không phải làm lại toàn bộ: mục 1–5, 6–9 của Khung, mục 1–4 của KPI-SX và các sheet NhapTuan, ChamXuong, ChamTho không đổi so với bản v0.2 đã Đạt (mục 12). Phần đúng của v0.3 nên giữ khi viết lại: không tự đặt số; chính xác theo công đoạn; T-02 ngoài thưởng; chỉ tác động vào thưởng; mục 7 k.5. **Rà soát hỗ trợ, không thay ý kiến luật sư.**
+
+### 13.5 Việc tiếp theo
+
+**HR-00 (trước):** chốt một cấu trúc với Giám đốc (QCT v0.7 hai khoản độc lập, hay file HR-00 một khoản); cập nhật `HR-00_ThongNhatHaiKhoiKPI_28-11.md`; báo HR-04, HR-02 cùng lúc. Thêm vào phiếu luật sư việc 24: giảm thưởng KPI 1 theo biên bản vi phạm có bị coi là cắt lương (BLLĐ Đ.127 k.2) khi thưởng trả hằng tháng.
+**HR-04 (sau khi HR-00 chốt):** viết lại Khung 5A, mục 7 k.2, KPI-SX 4A, sheet HaiKhoi theo R4-30; R4-31…R4-34 cùng lượt.
+**R4:** rà lại khi có v0.4.
+
+---
+
+## 14. Rà Khung KPI v0.4 và KPI-SX v0.4 – hai khoản thưởng KPI 1, KPI 2 (28/11/2026)
+
+Theo yêu cầu HR-04 (v0.4 thay v0.3). **Bản đã đọc:** `05_DANH GIA KPI\VKG_HR_KhungKPI_v0.4_2026-11.md` (đầu file, mục 5A, 7, phần nội bộ), `VKG_HR_KPI-SX_SanXuat_v0.4_2026-11.md` (mục 4A, phần nội bộ), `VKG_HR_KPI-SX_SanXuat_v0.4_2026-11.xlsx` sheet HaiKhoan, HuongDan (openpyxl, không chạy Excel); `00_TONG QUAN\HR-00_ThongNhatHaiKhoiKPI_28-11.md` bản cập nhật. **Đối chiếu:** `G5_QuyCheThuong_v0.8.md` (Điều 5, 9, 10; sửa 05:04, sau bản v0.4 của HR-04 lúc 05:01–05:03) và `G5_QuyCheLuong_ThangBangLuong_v0.8.md` (Điều 8, 11a, 17). Luật không tra mới; BLLĐ Đ.104, 127 [Hiểu biết]. Không sửa bản nháp. **Rà soát hỗ trợ, không thay ý kiến luật sư.**
+
+### 14.1 Bảy điểm HR-04 hỏi
+
+| # | Điểm | Kết quả | Bằng chứng, ghi chú |
+|---|---|---|---|
+| 1 | Không tự đặt tỷ trọng, thang điểm, ngưỡng, mức tiền | **Đạt** (có góp ý ở R4-36) | Mọi ô số ghi [GĐ QUYẾT] (Khung 5A, KPI-SX 4A); HaiKhoan C6:C14, G28:G36 để trống, báo "Chờ GĐ chốt thang". Không có số tự đặt. Nhưng sheet đã **chọn sẵn cách chấm** KPI 1 ("điểm gốc − số lần × điểm trừ", xếp loại A–D) – xem R4-36 |
+| 2 | KPI 1 không phạt tiền, cắt lương; tự báo ngay không tính | **Đạt có điều kiện** | Khung 5A quy tắc 3, 4; KPI-SX 4A "Quy tắc KPI 1"; HaiKhoan A24, D8: khớp QCT v0.8 Điều 2 k.3, Điều 9 k.6, k.8. Điều kiện: (a) ghi rõ **Đ.127 khoản 2** (bản v0.4 vẫn chỉ "Đ.127"); (b) cách chấm trừ đều theo từng lần đi trễ, từng biên bản làm mỗi sự việc thành một số tiền bị bớt cố định – dễ bị nhìn như phạt tiền theo lần hơn cách thang ngưỡng của QCT Phụ lục 2 (R4-36); (c) biên bản chưa có kết luận vẫn đếm (R4-32 còn); (d) khoản trả hằng tháng có thể bị coi là tiền lương – đã ghi quy tắc 8, X14 (phiếu luật sư việc 24) |
+| 3 | Tiêu chí lợi nhuận cho đội trưởng, kinh doanh, Phó Giám đốc – nguồn chưa có đã ghi chưa | **Đạt** | Ba nơi (Khung bảng "Tiêu chí lợi nhuận theo vị trí", KPI-SX 4A X-08, K-01, P-01, HaiKhoan dòng 29–31) đều ghi nguồn **"Chưa có"**, người ghi là kế toán, cách tính và chỉ tiêu [GĐ QUYẾT] + kế toán (X12, X13). Góp ý (Thấp): (a) "Người phụ trách kinh doanh" chưa có trong danh mục chức danh – ghi "đề xuất" như đội trưởng, Phó Giám đốc; (b) lợi nhuận xưởng phụ thuộc giá bán, đơn hàng ngoài quyền đội trưởng – nên ưu tiên "giá trị gia tăng" hoặc chi phí trong tầm của xưởng; (c) KPI lợi nhuận của Phó Giám đốc có thể thuộc Hội đồng thành viên nếu Điều lệ giao (QCT Điều 1 k.3) – ghi chú cùng câu; (d) X-08 cộng vào bộ KPI xưởng X-01…X-07 thế nào (tỷ trọng) chưa nói – thêm vào X9 KPI-SX |
+| 4 | "Chính xác" theo công đoạn vs cam kết ST-02 | **Đạt** | T-07 "tính theo công đoạn, không theo tên người; lỗi tự báo không trừ" ở Khung 5A, KPI-SX 4A, HaiKhoan C32; khớp Khung mục 8, QCT Điều 10 k.1; HR-00 đồng ý, Giám đốc chưa duyệt – ghi đúng (X10). Góp ý cũ còn: công đoạn chỉ một người thì "theo công đoạn" là theo người |
+| 5 | Công thức HaiKhoan | **Đúng cú pháp; lệch QCT v0.8 ở 2 chỗ** | `H18 = IF(COUNT(C18:F18)=0,"",IF(COUNT($C$6:$C$10)<5,"Chờ GĐ chốt thang",MAX(0,$C$10-(N(C18)*$C$6+…+N(F18)*$C$9))))` – điểm không âm, đúng mô tả A24. `I18` xếp loại A/B/C/D theo C11:C13. `G18` "Đạt/Không đạt" khi công thực tế ≥ C14. Chưa có dữ liệu thử nên không có giá trị lưu. **Lệch:** (a) QCT Điều 9 k.3: **hệ số KPI 1 = tổng điểm đạt ÷ điểm tối đa (0–1)** và Điều 5 k.2 nhân hệ số đó; sheet không tính hệ số (chỉ có điểm và xếp loại), trong khi A40 lại viết "× hệ số KPI 1" – R4-36. (b) Cột G "điều kiện ngày công" theo công thực tế – R4-35. Góp ý nhỏ (R4-33 còn một phần): ô trống trong C:F đọc là 0 lần → điểm tối đa (thiếu số liệu thành đạt); bỏ một tiêu chí thì nhập điểm trừ 0 là được (không còn kẹt); 6 dòng nhập (18–23) |
+| 6 | Mã nội bộ trong thân | **Đạt có góp ý** | Thân không còn HT-, I7, tên phiên, "HS-CA". Còn (Thấp, R4-34): mã **D-01…D-04** đứng cạnh "xếp loại … D = 0" trong cùng bảng, cùng sheet – dễ đọc nhầm; Khung mục 7 k.4 vẫn dẫn "Quy chế lương **Điều 12 khoản 2**" cho ý không phạt tiền – đúng là **Điều 11a khoản 2** (QCL v0.8). Phần nội bộ: Trạng thái đã ghi v0.4 (đã sửa); bảng Lịch sử vẫn xếp v0.1, v0.4, v0.3, v0.2; KPI-SX X9 vẫn chen giữa X2 và X3 |
+| 7 | Mục 7 khoản 5 giữ | **Đạt** | Nguyên văn như v0.2; 5A quy tắc 7; khớp QCT Điều 10 k.2. Mục 7 k.2 (kết quả KPI dùng xét "hoàn thành nhiệm vụ" khi nâng bậc) khớp QCL v0.8 Điều 17 k.2; không trái QCT Điều 10 k.3 (QCT nói **thưởng** KPI không là điều kiện nâng bậc, còn **kết quả** KPI thì dùng) |
+
+**Dòng cũ:** R4-30 (Cao) **Đạt** – cấu trúc đã theo hai khoản độc lập KPI 1, KPI 2, mức cơ sở theo nhóm lương, KPI 2 có lợi nhuận, bỏ hai nhánh chuyên cần, không nhân tỷ lệ ngày công, khớp QCT v0.8 Điều 5 k.1–3. R4-31 chuyển thành R4-35. R4-32 chưa sửa. R4-33 sửa một phần. R4-34 sửa một phần.
+
+### 14.2 Phát hiện mới
+
+| STT | Tài liệu, vị trí | Vấn đề | Mức | Đề xuất |
+|---|---|---|---|---|
+| R4-35 | Khung 5A quy tắc 1; KPI-SX 4A "Quy tắc KPI 1"; HaiKhoan C14, cột G; X9; file HR-00 quy tắc 1 | Bản v0.4 (và file HR-00) dùng **điều kiện ngày công tối thiểu để được xét cả hai khoản**. QCT **v0.8** Điều 5 k.4 (sửa sau v0.4 4 phút) đã bỏ điều kiện này: KPI 1, KPI 2 tính theo số ngày có hợp đồng trong kỳ; **ngày nghỉ, đi trễ chỉ xét ở hệ số KPI 1, không là điều kiện của KPI 2**. Ngoài ra sheet đo bằng "công thực tế" – người nghỉ phép năm, nghỉ ốm, thai sản, TNLĐ có thể mất cả hai khoản vì thực hiện quyền nghỉ theo luật | **TB** | HR-00 chốt một cách (theo QCT v0.8 hoặc giữ điều kiện tối thiểu) và sửa file thống nhất; HR-04 chép theo. Nếu giữ điều kiện thì đếm "ngày công tính thưởng" gồm ngày nghỉ có lương và nghỉ chế độ BHXH (QCT Điều 3 k.7) và chỉ áp cho KPI 1 |
+| R4-36 | HaiKhoan B10:C13, H, I, A24, A40; Khung 5A dòng "Thang điểm, xếp loại riêng"; KPI-SX 4A | Cách chấm KPI 1 trong sheet (một điểm gốc, trừ đều mỗi lần, xếp loại A–D) **khác QCT Điều 9 k.3 và Phụ lục 2**: mỗi tiêu chí có điểm đủ, ngưỡng giảm, điểm khi vượt ngưỡng; hệ số KPI 1 = tổng điểm đạt ÷ điểm tối đa (0–1); không có xếp loại KPI 1. Sheet không tính "hệ số KPI 1" mà công thức thưởng (A40) dùng. Trừ đều theo từng lần cũng dễ bị xem là phạt theo lần (R4-36 liên quan điểm 2) | **TB** | Làm sheet theo Phụ lục 2: mỗi tiêu chí một dòng điểm đủ, ngưỡng, điểm khi vượt (ô trống [GĐ QUYẾT]); cột "hệ số KPI 1" = tổng điểm đạt ÷ điểm tối đa; bỏ xếp loại KPI 1 (hoặc ghi rõ là phương án khác để Giám đốc chọn). Khung 5A sửa dòng "Thang điểm, xếp loại riêng" của KPI 1 thành "thang điểm theo Phụ lục 2 quy chế thưởng; hệ số 0–1" |
+| R4-37 | Khung 5A bảng lợi nhuận; KPI-SX 4A | Góp ý lợi nhuận (14.1 điểm 3): chức danh "người phụ trách kinh doanh" chưa ghi đề xuất; X-08 chưa nói cách ghép vào KPI xưởng; Phó Giám đốc có thể thuộc Hội đồng thành viên | Thấp | Ghi "đề xuất"; thêm vào X9, X12 |
+
+### 14.3 Kết luận
+
+| Tài liệu | Chất lượng | Pháp lý | Còn lại |
+|---|---|---|---|
+| Khung KPI v0.4 | **Cần sửa rồi trình** (sửa ít: quy tắc 1, dòng thang KPI 1, dẫn chiếu) – trước: Cần sửa (v0.3) | **Đạt có điều kiện** | R4-35, R4-36 (TB); R4-32, R4-34, R4-37 (Thấp) |
+| KPI-SX v0.4 (`.md` 4A + `.xlsx` HaiKhoan) | **Cần sửa rồi trình** | **Đạt có điều kiện** | R4-35, R4-36 (TB); R4-33, R4-34, R4-37 (Thấp) |
+
+**Không còn dòng Cao.** Cấu trúc hai khoản độc lập đã đúng; hai dòng TB là chỗ lệch với QCT v0.8 sửa sau bản v0.4 vài phút và với Phụ lục 2 – sửa trong một lượt, không phải làm lại. **Rà soát hỗ trợ, không thay ý kiến luật sư.**
+
+### 14.4 Việc tiếp theo
+
+**HR-00:** chốt "điều kiện ngày công tối thiểu" theo QCT v0.8 hay giữ (R4-35), sửa quy tắc 1 của file thống nhất; báo HR-04, HR-02.
+**HR-04:** R4-35 theo quyết định HR-00; R4-36 (sheet KPI 1 theo Phụ lục 2, có cột hệ số 0–1); cùng lượt: Đ.127 khoản 2, Điều 11a k.2, R4-32 (biên bản đã có kết luận hoặc đã giải trình), mã D-0x, thứ tự Lịch sử, X9, R4-37.
+**R4:** rà lại khi có bản sửa (chỉ các dòng trên).
+
+---
+
+## 15. Rà lại bản v0.4 đã sửa (28/11/2026, 05:04–05:05)
+
+HR-04 báo đã sửa R4-31 → R4-34 trong cùng tên file v0.4 (Khung `.md` 05:04, KPI-SX `.md` 05:04, `.xlsx` 05:05). **Lưu ý thứ tự:** mục 14 rà bản v0.4 lúc 05:01–05:03, nên một phần mục 14 (R4-32, R4-33, R4-34 "chưa sửa") đã cũ; mục này thay kết luận 14.3. Đọc lại: Khung mục 5A, 7, phần nội bộ; KPI-SX mục 4A, phần nội bộ; sheet HaiKhoan (openpyxl, không chạy Excel). Không sửa bản nháp. **Rà soát hỗ trợ, không thay ý kiến luật sư.**
+
+| Dòng | Kết quả | Bằng chứng, ghi chú |
+|---|---|---|
+| R4-30 (Cao) | **Đạt** | Như 14.1 |
+| R4-31 (TB) | **Đạt** | Khung 5A quy tắc 1, KPI-SX 4A "Quy tắc KPI 1", HaiKhoan B17: "ngày công" ở điều kiện tối thiểu = ngày công tính thưởng, gồm nghỉ có lương và nghỉ chế độ BHXH (QCT Điều 3 k.7) – người nghỉ theo luật không bị loại |
+| R4-32 (Thấp) | **Đạt** | K1-03: "Số biên bản đã có kết luận xử lý hoặc đã cho người lao động giải trình" (QCT Điều 9 k.5) ở Khung và KPI-SX |
+| R4-33 (Thấp) | **Đạt** | `H18 = IF(COUNT(C18:F18)=0,"",IF(COUNT(C18:F18)<4,"Nhập đủ 4 việc (0 nếu không có)",IF(COUNT($C$6:$C$10)<5,"Chờ GĐ chốt thang",MAX(0,…))))`: ô trống không còn đọc là 0. R4 đọc công thức thay cho ca HR-04 chưa thử được – **nhập thiếu 1–3 việc** → COUNT < 4 → báo "Nhập đủ 4 việc"; nhập chữ thay số cũng rơi vào ca này; đúng. `I18` kiểm thứ tự ngưỡng A ≥ B ≥ C. Còn nhỏ: không chặn số âm ở C18:F18 hay ở điểm trừ (số âm làm điểm tăng) – có thể thêm kiểm dữ liệu khi dựng bản dùng thật |
+| R4-34 (Thấp) | **Đạt** | Mã K1-01…K1-04 ở Khung, KPI-SX, sheet; Khung mục 7 k.4 dẫn "Quy chế tiền lương Điều 11a khoản 2"; Lịch sử xếp v0.4 → v0.1; Trạng thái v0.4; danh mục Việc cần xác nhận đúng thứ tự X1 → X9 (KPI-SX), X1 → X15 (Khung) |
+| R4-35 (TB) | **Chưa đạt – chờ HR-00** | Khung 5A quy tắc 1, KPI-SX 4A, HaiKhoan B14 ("để được xét KPI 1, KPI 2"), cột G vẫn giữ **điều kiện ngày công tối thiểu cho cả hai khoản**. QCT v0.8 Điều 5 k.4 (05:04) đã thay bằng: tính theo số ngày có hợp đồng trong kỳ; ngày nghỉ, đi trễ chỉ xét ở KPI 1, **không là điều kiện của KPI 2**. File thống nhất HR-00 (05:00) vẫn ghi điều kiện tối thiểu. Đã sửa định nghĩa ngày công (R4-31) nên rủi ro người nghỉ theo luật đã hết; còn lại là **lệch giữa ba tài liệu** – HR-00 chốt một cách |
+| R4-36 (TB) | **Chưa đạt** | Sheet vẫn chấm KPI 1 "điểm gốc − số lần × điểm trừ" + xếp loại A–D; không có cột "hệ số KPI 1" mà công thức thưởng (A40, Khung 5A, QCT Điều 5 k.2) dùng; QCT Điều 9 k.3 + Phụ lục 2: hệ số = tổng điểm đạt ÷ điểm tối đa (0–1), mỗi tiêu chí có điểm đủ, ngưỡng. Khung 5A dòng "Thang điểm, xếp loại riêng" của KPI 1 vẫn như cũ. Sửa tối thiểu: thêm cột hệ số = H ÷ C10; ghi rõ "trừ đều mỗi lần" và "thang ngưỡng theo Phụ lục 2" là hai phương án để Giám đốc chọn; bỏ hoặc ghi "phương án" cho xếp loại KPI 1 |
+| R4-37 (Thấp) | **Chưa sửa** | "Người phụ trách kinh doanh" chưa ghi "đề xuất"; X-08 ghép vào bộ KPI xưởng chưa nói |
+| Đ.127 khoản 2 | **Chưa sửa** (Thấp) | Khung 5A quy tắc 3 vẫn "BLLĐ Đ.127" |
+
+**Kết luận (thay 14.3):**
+
+| Tài liệu | Chất lượng | Pháp lý | Còn lại |
+|---|---|---|---|
+| Khung KPI v0.4 (05:04) | **Cần sửa rồi trình** – sửa ít (quy tắc 1 theo HR-00, dòng thang KPI 1, Đ.127 k.2, "đề xuất") | **Đạt có điều kiện** | R4-35, R4-36 (TB); R4-37, Đ.127 k.2 (Thấp) |
+| KPI-SX v0.4 (05:04, `.xlsx` 05:05) | **Cần sửa rồi trình** – thêm cột hệ số KPI 1, điều kiện ngày công theo HR-00 | **Đạt có điều kiện** | R4-35, R4-36 (TB); R4-37 (Thấp) |
+
+Không còn dòng Cao; R4-30 → R4-34 đã đạt. Hai dòng TB còn lại sửa trong một lượt ngắn: R4-35 chờ HR-00 quyết, R4-36 HR-04 làm được ngay.
+
+---
+
+## 16. Rà lại bản v0.4 sửa lần 2 (28/11/2026, 05:08)
+
+HR-04 báo đã sửa theo mục 14–15 trong cùng tên file v0.4 (Khung `.md`, KPI-SX `.md`, `.xlsx` cùng lưu 05:08). Đọc lại: Khung mục 5A, 7, Việc cần xác nhận; KPI-SX mục 4A; sheet HaiKhoan (openpyxl, đọc công thức; không chạy Excel). Không sửa bản nháp. **Rà soát hỗ trợ, không thay ý kiến luật sư.**
+
+| Dòng | Kết quả | Bằng chứng, ghi chú |
+|---|---|---|
+| R4-35 (TB) | **Đạt** (phần HR-04); còn chờ HR-00 | Khung 5A quy tắc 1 và KPI-SX 4A: không nhân, không đặt điều kiện ngày công; ghi "Quy chế thưởng bản v0.8 đã bỏ (Điều 5 khoản 4); [CẦN XÁC NHẬN – chờ HR-00 quyết]"; ngày nghỉ có lương, nghỉ chế độ BHXH không tính vào việc đếm KPI 1 (QCT Điều 9 k.2). Sheet đã bỏ cột điều kiện ngày công. Khớp QCT v0.8. File thống nhất HR-00 vẫn ghi điều kiện tối thiểu – việc của HR-00 |
+| R4-36 (TB) | **Đạt** | Sheet HaiKhoan theo QCT Phụ lục 2: mỗi tiêu chí có Điểm đủ (C), Ngưỡng giảm (D), Điểm khi vượt ngưỡng (E); `C10 = SUM(C6:C9)` điểm tối đa; `F14 = … IF(B14>=$D$6,$E$6,$C$6)+…+IF(E14>=$D$9,$E$9,$C$9)` (chỉ khi đủ 4 số đếm và đủ 12 ô thang); `G14 = F14/$C$10` hệ số 0–1; bỏ xếp loại KPI 1; ô trống không tính 0. Khung 5A dòng "Điểm, hệ số" và KPI-SX 4A ghi cùng cách. Bốn ca HR-04 thử khớp công thức R4 đọc. Góp ý nhỏ (Thấp): (a) ghi chú F10 "bỏ một tiêu chí thì nhập điểm đủ 0" chưa đủ – công thức cần **đủ 12 ô** nên phải nhập 0 cả ngưỡng và điểm khi vượt, nếu không bảng kẹt ở "Chờ GĐ chốt thang"; (b) không kiểm "điểm khi vượt ≤ điểm đủ" (nhập ngược thì hệ số > 1); (c) chưa chặn số âm |
+| Đ.127 khoản 2 | **Đạt** | Khung 5A quy tắc 3, KPI-SX 4A "Quy tắc KPI 1" |
+| R4-37 (Thấp) | **Đạt một phần** | "Người phụ trách kinh doanh (đề xuất, chưa có chức danh chính thức)" ở Khung và KPI-SX. Chưa nói X-08 (lợi nhuận xưởng) ghép với bộ KPI xưởng X-01…X-07 thế nào – có thể để cùng câu hỏi tỷ trọng X9 |
+| Chữ còn sót | Thấp | Khung X8 vẫn ghi "Thang điểm **và xếp loại riêng** của KPI 1" – nay không xếp loại KPI 1; sửa thành "thang điểm, ngưỡng, điểm tối đa, hệ số KPI 1" |
+
+**Kết luận (thay mục 15):**
+
+| Tài liệu | Chất lượng | Pháp lý | Còn lại |
+|---|---|---|---|
+| Khung KPI v0.4 (05:08) | **Trình duyệt được** | **Đạt có điều kiện** (luật sư xem việc 24: thưởng hằng tháng và BHXH, Đ.127 k.2; đối chiếu nguyên văn Đ.104, 127 – X14, X15) | Thấp: X8 chữ "xếp loại"; X-08 ghép KPI xưởng. Chờ HR-00: điều kiện ngày công ở file thống nhất |
+| KPI-SX v0.4 (`.md` + `.xlsx` 05:08) | **Trình duyệt được** | **Đạt có điều kiện** (như trên) | Thấp: ghi chú F10 (nhập 0 cả 3 ô khi bỏ tiêu chí), kiểm điểm khi vượt ≤ điểm đủ, số âm |
+
+**Không còn dòng Cao, không còn dòng TB** ở hai tài liệu này. R4-30 → R4-36 đã đạt; còn vài góp ý Thấp sửa khi tiện, không chặn trình. Việc của HR-00: sửa quy tắc 1 file `HR-00_ThongNhatHaiKhoiKPI_28-11.md` (bỏ điều kiện ngày công tối thiểu theo QCT v0.8, hoặc quyết giữ và báo HR-02, HR-04).
+
+### 16.1 Bổ sung sau khi HR-04 dựng lại và HR-00 chốt (28/11)
+
+- **Kiểm dữ liệu số không âm:** sheet HaiKhoan có kiểm dữ liệu `decimal ≥ 0`, báo lỗi khi nhập sai, ở B14:E19 (số đếm) và C6:E9 (điểm đủ, ngưỡng, điểm khi vượt) – **Đạt** (góp ý (c) mục 16).
+- **KPI-SX 4A:** thêm đoạn "Cách chấm KPI 1 (Giám đốc chọn)": (a) thang ngưỡng theo Phụ lục 2 – sheet đang làm; (b) trừ đều mỗi lần – chưa làm; hệ số = điểm đạt ÷ điểm tối đa ở cả hai cách. Thêm đoạn X-08 là KPI xưởng thứ 8, thêm vào mục 2 khi có báo cáo kế toán theo xưởng, tỷ trọng [GĐ QUYẾT] – **Đạt** (R4-37 xong).
+- **R4-35 đóng:** HR-00 đã chốt và sửa file thống nhất, quy tắc 1: không đặt điều kiện ngày công tối thiểu; thưởng tính theo số ngày có hợp đồng (QCT v0.8 Điều 5 k.4); nghỉ chỉ xét ở KPI 1. Hai file v0.4 còn dòng "[CẦN XÁC NHẬN – chờ HR-00 quyết]" (Khung 5A quy tắc 1, KPI-SX 4A) và Khung X9 còn "điều kiện ngày công tối thiểu" – HR-04 xóa theo tin HR-00.
+- **Còn Thấp, không chặn trình:** ghi chú F10 nên ghi "nhập 0 cả 3 ô (điểm đủ, ngưỡng, điểm khi vượt)"; chưa kiểm điểm khi vượt ≤ điểm đủ; Khung X8 còn chữ "xếp loại riêng" của KPI 1.
+
+Kết luận mục 16 giữ nguyên: Khung KPI v0.4, KPI-SX v0.4 **Trình duyệt được**, pháp lý **Đạt có điều kiện** (luật sư việc 24).
+
+### 16.2 Rà lại bản sửa tại chỗ (28/11, Khung, KPI-SX `.md` 05:10, `.xlsx` 05:11)
+
+| Điểm | Kết quả | Bằng chứng |
+|---|---|---|
+| R4-35 | **Đạt** | Khung 5A quy tắc 1, KPI-SX 4A "Quy tắc KPI 1": "Không đặt điều kiện ngày công tối thiểu và không nhân tỷ lệ ngày công" (QCT v0.8 Điều 5 k.4); đã bỏ dòng [CẦN XÁC NHẬN – chờ HR-00] |
+| Ghi chú F10 | **Đạt** | "Bỏ một tiêu chí thì nhập 0 cả 3 ô (điểm đủ, ngưỡng, điểm khi vượt); điểm khi vượt không lớn hơn điểm đủ" |
+| Điểm khi vượt ≤ điểm đủ | **Đạt** | Cột Kiểm `G6 = IF(AND(ISNUMBER(C6),ISNUMBER(E6),E6>C6),"Điểm khi vượt > điểm đủ","")`; `F14` báo "Sửa điểm khi vượt ≤ điểm đủ" khi `COUNTIF($G$6:$G$9,"Điểm*")>0` trước khi tính – hệ số không thể > 1. Kiểm dữ liệu ≥ 0 giữ nguyên |
+| Khung X8 | **Đạt** | Không còn "xếp loại riêng" |
+| Lưu ý khi trình Giám đốc; bảng thứ tự dựng nguồn (Khung 5A, mới) | **Đạt** | Ghi đúng: KPI 2 giai đoạn đầu chỉ phân biệt từng người ở T-03, T-04, T-05, T-08; công đoạn một người thì "theo công đoạn" là theo người, Giám đốc quyết; **3/13 tiêu chí** có nguồn (K1-03, T-04, T-05) – R4 đếm lại khớp (4 tiêu chí KPI 1 + 9 KPI 2). Thứ tự dựng nguồn có người dựng, mốc ghi "đề xuất" |
+| Còn sót (Thấp) | Sửa khi tiện | Mục X9 ở Khung (dòng 182) và KPI-SX (dòng 130) vẫn liệt kê "(điều kiện) ngày công tối thiểu" là việc chờ Giám đốc – nay HR-00 đã chốt không dùng; xóa cụm này |
+
+Kết luận giữ: Khung KPI v0.4, KPI-SX v0.4 **Trình duyệt được**, pháp lý **Đạt có điều kiện** (luật sư việc 24). Không còn dòng Cao, TB.
+
+### 16.3 Đóng (28/11, 05:25)
+
+- Mục X9: HR-04 đã xóa cụm "ngày công tối thiểu" ở bản 05:12 (Khung dòng 182, KPI-SX dòng 130). Các chỗ còn chữ này đều là câu "không đặt điều kiện ngày công tối thiểu" hoặc dòng Lịch sử – đúng, giữ.
+- Người dùng xác nhận ngày 28/11/2026: thưởng KPI trả hằng tháng (nghĩa vụ BHXH) và giảm thưởng KPI 1 theo vi phạm (BLLĐ Điều 127 khoản 2) **đều hợp pháp**. R4 đóng hai điểm này, không nêu lại.
+
+**Kết luận cuối:** Khung KPI v0.4, KPI-SX v0.4 (`.md` + `.xlsx`) – **Trình duyệt được**, pháp lý **Đạt**.
+
+---
+
+## 17. Rà Khung KPI v0.5 và KPI-SX v0.5 (28/11/2026, 05:45–05:46)
+
+Theo yêu cầu HR-04. **Bản đã đọc:** `05_DANH GIA KPI\VKG_HR_KhungKPI_v0.5_2026-11.md` (đầu file, mục 3, 4, 5A, 6, 7, Việc cần xác nhận), `VKG_HR_KPI-SX_SanXuat_v0.5_2026-11.md` (mục 4A), `.xlsx` sheet HaiKhoan, HuongDan (openpyxl, không chạy Excel); `00_TONG QUAN\HR-00_ThongNhatHaiKhoiKPI_28-11.md`; `G5_QuyCheThuong_v0.9.md` (Điều 5, 9, 13, Phụ lục 2, Lịch sử). Không sửa bản nháp.
+
+### 17.1 Các điểm HR-04 hỏi
+
+| # | Điểm | Kết quả | Bằng chứng, ghi chú |
+|---|---|---|---|
+| 1 | Số đề xuất khởi điểm hợp lý, không lẫn vào ô đã chốt | **Đạt** (góp ý R4-42) | Bảng "Đề xuất khởi điểm" riêng, tiêu đề ghi "không phải số đã chốt", mỗi dòng có lý do; ô KPI 1, KPI 2 trong bảng chính vẫn [GĐ QUYẾT]; sheet HaiKhoan: đề xuất nằm ở cột H (chữ), ô vàng C6:E9 và tỷ trọng G24:G32 để trống. Số: KPI 1 điểm đủ 3/3/2/2 = 10, ngưỡng đi trễ 3 → 1, nghỉ không phép 1 → 0, biên bản 1 → 0, bảo hộ 3 → 1; KPI 2 A 100% / B 70% / C 40% / D 0%; tỷ trọng thợ 30/25/20/15/10/0 = 100% – cộng đúng, có lý do |
+| 2 | Không còn "chạy thử không gắn tiền", "07/2027" cũ | **Chưa đạt** ở `.xlsx` | Hai `.md`: không còn; "01/07/2027" chỉ còn cho xét nâng bậc – đúng. **Sheet HuongDan A24 vẫn:** "Kỳ 01–03/2027: chỉ đo mốc, không chấm điểm. Kỳ chấm đầu: quý 2/2027. Kỳ đầu không gắn tiền (đề xuất)" – R4-38 |
+| 3 | KPI 1 khớp QCT Điều 9, Phụ lục 2 | **Đạt** | Tiêu chí 4 việc khớp Điều 9 k.2; thang điểm đủ / ngưỡng / điểm khi vượt khớp Phụ lục 2; `G14 = F14/$C$10` là "tỷ lệ % đạt KPI 1" (0–100%) khớp Điều 9 k.3; công thức thưởng (Khung 5A, sheet A36) = mức cơ sở chung × hệ số lương × tỷ lệ % đạt, trả hằng tháng, ngoài quỹ, trần năm – khớp Điều 5 k.2, k.6, Điều 8d k.5. Công thức F14, cột Kiểm, kiểm dữ liệu ≥ 0 giữ như v0.4 |
+| 4 | Sheet HaiKhoan | **Đạt** phần KPI 1; KPI 2 chưa có bảng chấm | Phần KPI 2 chỉ là danh mục tiêu chí + "Cách chấm tạm" (cột I); A33 "Điểm KPI 2 tính ở ChamXuong, ChamTho khi có tỷ trọng" nhưng ChamTho còn cấu trúc T-01…T-05 với tỷ trọng v0.2 điền sẵn (40/20/15/15/10), chưa có T-06, T-07, T-08 – R4-43 |
+| 5 | Bảng thứ tự dựng nguồn (KPI 1 trước 01/01/2027) | **Đạt** | Dòng 1: sổ đi trễ, bảo hộ, bảng chấm công – mẫu trước 15/12/2026, dùng thử từ 20/12/2026, trước 01/01/2027; dòng 2–6 trước 31/03/2027 kèm cách chấm tạm. Khớp QCT Điều 13 k.3 (công bố Phụ lục 2 trước khi áp dụng, chưa công bố thì chưa chi KPI 1) – nên ghi thêm mốc công bố thang KPI 1 cho người lao động trước 01/01/2027 vào dòng 1 (Thấp) |
+| 6 | X16, X17 | **Đạt** (góp ý nhỏ) | X16 = mục 7 k.6: chỉ tiêu tạm quý 1 do đội trưởng đề xuất theo số 10–12/2026, Giám đốc duyệt trước 10/01/2027; HR-00 đã quyết. Góp ý: phương án dự phòng "đo trong 01/2027" dùng số của chính kỳ chấm làm chỉ tiêu nên gần như ai cũng đạt – ghi rõ chỉ dùng khi không có số 10–12/2026. X17 trỏ bảng điền số của Giám đốc, BHXH đã đóng – đúng |
+
+### 17.2 Phát hiện
+
+| STT | Tài liệu, vị trí | Vấn đề | Mức | Đề xuất |
+|---|---|---|---|---|
+| R4-38 | `.xlsx` HuongDan A24, A6; Khung mục 4 (dòng 37) | A24 còn "chỉ đo mốc, không chấm điểm; kỳ chấm đầu quý 2/2027; kỳ đầu không gắn tiền". A6 và Khung mục 4: "chỉ tiêu để trống tới khi Giám đốc chốt cuối 03/2027" – trái với chấm, trả từ 01/2027 và chỉ tiêu tạm quý 1 (mục 7 k.6) | **TB** | A24: "Chấm và trả từ 01/01/2027; sáu tháng đầu để đánh giá, điều chỉnh"; A6 và Khung mục 4 thêm "quý 1/2027 dùng chỉ tiêu tạm (mục 7 khoản 6)" |
+| R4-39 | Khung 5A quy tắc chung 8; X15 | Quy tắc 8 vẫn ghi "khoản trả hằng tháng có thể bị coi là tiền lương phải đóng BHXH: kế toán và luật sư xem trước khi áp dụng"; X15 vẫn chờ "rà soát pháp lý" Đ.127 – trái với Giám đốc đã xác nhận hợp pháp (X14, X17 ghi Xong; file HR-00 quy tắc 8; QCT v0.9 dòng bổ sung) | **TB** | Bỏ quy tắc 8 (hoặc thay bằng "Giám đốc xác nhận 28/11/2026: hợp pháp"); đóng X15 |
+| R4-40 | Khung mục 3 (dòng 33), 5A quy tắc 9; KPI-SX 4A dòng cuối; HuongDan A16 | Một bên ghi "chưa có nguồn thì **chưa chấm**, tỷ trọng chia lại"; bên kia (bảng "Cách chấm tạm", KPI-SX 4A đầu KPI 2) ghi "chưa có nguồn thì **chấm tạm**, không bỏ trống tiền" – hai quy tắc ngược nhau, ảnh hưởng tiền thưởng | **TB** | Viết một thứ tự: (1) có nguồn chính → chấm; (2) chưa có → chấm theo bảng "Cách chấm tạm" (sáu tháng đầu); (3) không có cả cách tạm (ví dụ lợi nhuận chưa lập được) → chưa chấm, chia lại tỷ trọng. Sửa mục 3, quy tắc 9, KPI-SX 4A theo thứ tự này |
+| R4-41 | Khung 5A đoạn mở đầu; KPI-SX 4A đoạn mở đầu; quy tắc 1 | "Mỗi khoản một mức cơ sở theo nhóm lương" – KPI 1 nay là **mức cơ sở chung × hệ số lương** (bảng ngay dưới và QCT Điều 5 k.2 đã đúng); quy tắc 1 và KPI-SX 4A dẫn "Quy chế thưởng bản **v0.8**" – nay v0.9; mục 7 khoản 2 và 3 dính một dòng ("…không chấm cảm nhận.3. Mức tiền"); KPI-SX ghi "(0 đến 1)" bên cạnh "tỷ lệ %"; KPI-SX 4A "giữ để chạy thử" | Thấp | Một lượt chữ |
+| R4-42 | Bảng "Đề xuất khởi điểm" | Góp ý số (không bắt sửa): (a) bảo hộ cho phép 2 lần/tháng không mất điểm – lệch tinh thần "an toàn là điều kiện cứng" (HD-13) và nội quy; đề xuất ngưỡng **từ 1 lần → 1 điểm**; (b) QCT Điều 5 k.3: kỳ thiếu số liệu không do lỗi người lao động thì xếp hệ số loại C – với C = 40% và nhiều nguồn quý 1 chưa có, phần lớn thợ có thể chỉ nhận 40% KPI 2 quý 1; nên nói rõ khi trình để Giám đốc chọn mức C hoặc mức riêng cho trường hợp thiếu số liệu; (c) 55% tỷ trọng KPI 2 của thợ (T-06 tạm T-01, T-07) là chỉ số tổ hoặc công đoạn – đã có ở lưu ý 1, giữ | Thấp | Ghi (a), (b) vào cột Lý do hoặc lưu ý khi trình |
+| R4-43 | `.xlsx` ChamTho, HaiKhoan phần B | Chưa có bảng chấm KPI 2 theo cấu trúc mới (T-06, T-07, T-08, T-03, T-04, T-05 + cách chấm tạm); ChamTho vẫn là T-01…T-05 với tỷ trọng v0.2 điền sẵn | Thấp (đủ thời gian) | Dựng trước kỳ chấm KPI 2 quý 1 (đầu 04/2027); bỏ tỷ trọng điền sẵn ở ChamTho hoặc ghi "số của bản v0.2, không dùng" |
+
+### 17.3 Kết luận
+
+| Tài liệu | Chất lượng | Pháp lý | Còn lại |
+|---|---|---|---|
+| Khung KPI v0.5 | **Cần sửa rồi trình** – sửa ít (R4-38 mục 4, R4-39, R4-40, R4-41) | **Đạt** (hai điểm Giám đốc đã xác nhận 28/11) | TB: R4-38, R4-39, R4-40; Thấp: R4-41, R4-42 |
+| KPI-SX v0.5 (`.md` + `.xlsx`) | **Cần sửa rồi trình** – sửa ít (HuongDan A24, A6; 4A theo R4-40, R4-41) | **Đạt** | TB: R4-38, R4-40; Thấp: R4-41, R4-43 |
+
+Không có dòng Cao. Ba dòng TB đều là chữ lệch, sửa trong một lượt ngắn; phần thiết kế (KPI 1 theo Phụ lục 2, đề xuất khởi điểm tách khỏi ô chốt, thứ tự dựng nguồn, chỉ tiêu tạm quý 1) đạt.
+
+### 17.4 Đối chiếu bản Khung v0.5 lưu 05:47 (HR-04 báo sửa tại chỗ)
+
+Mục 17 đọc Khung bản 05:45; HR-04 lưu lại lúc 05:47. Đã đọc lại các dòng liên quan: chỗ xuống dòng dính ở mục 5A (trước "Cách chấm tạm", "Quy tắc chung") và mục 7 (khoản 2–3) **đã sửa** – bỏ phần này khỏi R4-41. Mục 7 khoản 6, X14, X16, X17 đúng như 17.1 điểm 6. **Các dòng khác giữ nguyên:** R4-38 (mục 4 dòng 37; `.xlsx` không đổi nên HuongDan A24, A6 còn), R4-39 (quy tắc 8 dòng 147, X15 dòng 212), R4-40 (mục 3 dòng 33, quy tắc 9 dòng 148), R4-41 (đoạn mở đầu 5A dòng 61 "mỗi khoản một mức cơ sở theo nhóm lương"; quy tắc 1 dòng 140 dẫn "bản v0.8"). Kết luận 17.3 giữ.
+
+### 17.5 Rà lại bản sửa 05:49 – kết luận cuối
+
+Đọc lại Khung `.md`, KPI-SX `.md` (05:49:40) và `.xlsx` (05:49:48).
+
+| Dòng | Kết quả | Bằng chứng |
+|---|---|---|
+| R4-38 | **Đạt** | Khung mục 4 dòng 37 thêm "quý 1/2027 dùng chỉ tiêu tạm để chấm KPI 2 (mục 7 khoản 6)"; mục 6 dòng 158 cùng ý; `.xlsx` HuongDan A24 "Từ 01/01/2027: chấm và trả … Quý 1/2027 dùng chỉ tiêu tạm … Giám đốc duyệt trước 10/01/2027"; A6 "để trống tới khi Giám đốc duyệt chỉ tiêu tạm quý 1/2027 … hoặc chốt chính thức cuối 03/2027" |
+| R4-39 | **Đạt** (còn một chữ) | Quy tắc 8: "Khoản KPI 1 trả hằng tháng: Giám đốc xác nhận 28/11/2026 là hợp pháp về bảo hiểm xã hội, không đưa luật sư". Còn X15 (dòng 212) "BLLĐ Đ.127, Đ.104: đối chiếu nguyên văn – Rà soát pháp lý": nên ghi "Xong – Giám đốc xác nhận 28/11/2026" như X14 (Thấp) |
+| R4-40 | **Đạt** | Một thứ tự ở Khung mục 3 (dòng 33), quy tắc 9 (dòng 148), KPI-SX 4A (dòng 103), HuongDan A16: nguồn chính → chấm tạm (sáu tháng đầu) → chưa chấm, chia lại tỷ trọng; bảng "Cách chấm tạm" khớp |
+| R4-41 | **Đạt** | Đoạn mở đầu 5A không còn "mỗi khoản một mức cơ sở theo nhóm lương"; X9 tách "mức cơ sở chung và hệ số lương của KPI 1; mức cơ sở KPI 2 theo nhóm lương"; quy tắc 1 dẫn "bản v0.9"; không còn "(0 đến 1)", "chạy thử" ngoài dòng Lịch sử cũ |
+| R4-42, R4-43 | **Ghi nhận** | X18: bảng chấm KPI 2 mới làm xong trước 04/2027; góp ý ngưỡng bảo hộ, mức C khi thiếu số liệu đưa vào lúc chốt thang – đủ, không chặn trình |
+
+**Kết luận cuối:**
+
+| Tài liệu | Chất lượng | Pháp lý |
+|---|---|---|
+| Khung KPI v0.5 (05:49) | **Trình duyệt được** | **Đạt** |
+| KPI-SX v0.5 (`.md` + `.xlsx`, 05:49) | **Trình duyệt được** | **Đạt** |
+
+Không còn dòng Cao, TB. Còn một chữ Thấp (X15) sửa khi tiện; việc X18 làm trước 04/2027.
+
+**Ghi thêm về X15 (sau trao đổi với HR-04):** xác nhận của Giám đốc ngày 28/11/2026 gồm **cả hai điểm**: thưởng KPI trả hằng tháng (BHXH) và giảm thưởng KPI 1 theo vi phạm không là phạt tiền, cắt lương (BLLĐ Đ.127 k.2) – xem 16.3 và QCT v0.9 dòng Lịch sử "v0.9 (bổ sung)". R4 **chưa đọc nguyên văn** Đ.104, Đ.127. Vì vậy X15 chỉ còn là việc **đối chiếu chữ để trích dẫn đúng điều, khoản**, không phải câu hỏi pháp lý mở; HR-04 giữ X15 được nếu đổi chữ thành "Đối chiếu nguyên văn để trích dẫn (nội dung đã được Giám đốc xác nhận 28/11/2026)", người làm: nhóm Nhân sự. Kết luận 17.5 giữ.

@@ -82,6 +82,8 @@ Lưu tại `00_TONG QUAN/VKG_HR_NhatKyQuyetDinh.xlsx` (hoặc bảng tương đ�
 
 **Phạm vi dùng skill:** các skill VKG chỉ dùng trong Project VKG_HR OFFICER, nơi có file 01–04 và Hồ sơ chung.
 
+**Văn phong tài liệu phát cho nhân viên** (nội quy, quy trình, hướng dẫn, phiếu): theo mục "Tài liệu triển khai và tài liệu giao khách: viết như người làm việc viết" trong `KHO-TRI-THUC-VKG\02-BAN-GIAO-NHAN-SU\WIKI-CHUNG\quy-tac-noi-dung-va-thuong-mai.md`. Không viết lại hàng loạt bản đã phát hành; bản sắp trình Giám đốc thì dò từ khóa theo quy tắc 8. Sổ quyết định, nhật ký, file việc nội bộ không thuộc phạm vi.
+
 ## Lịch sử phiên bản
 | Phiên bản | Ngày | Nội dung thay đổi | Người duyệt |
 |---|---|---|---|

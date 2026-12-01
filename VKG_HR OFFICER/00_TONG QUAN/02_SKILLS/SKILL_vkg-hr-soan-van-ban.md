@@ -35,6 +35,7 @@ Yêu cầu soạn mới, sửa, chuẩn hóa quy chế / chính sách / nội qu
   - Đối chiếu đủ nội dung bắt buộc theo Điều 118 BLLĐ 2019.
   - VKG có từ 10 lao động trở lên nên thuộc diện **phải đăng ký nội quy** (Điều 119 BLLĐ 2019). Kèm ghi chú thủ tục đăng ký: hồ sơ, cơ quan tiếp nhận, thời hạn, thời điểm có hiệu lực. Tra cứu quy định hướng dẫn hiện hành và ghi ngày tra cứu.
 - Đặt tên file theo `04_QUY_TAC_VAN_HANH.md`; bản nháp là v0.x.
+- Văn phong tài liệu phát cho nhân viên: theo mục "Tài liệu triển khai và tài liệu giao khách: viết như người làm việc viết" trong `KHO-TRI-THUC-VKG\02-BAN-GIAO-NHAN-SU\WIKI-CHUNG\quy-tac-noi-dung-va-thuong-mai.md`; tự kiểm theo quy tắc 8 của mục đó.
 
 ## Kiểm tra trước khi giao
 1. Chạy phiếu tự kiểm C1–C7 trong `03_TIEU_CHI_THUC_HIEN_NGHIEM_THU.md`.

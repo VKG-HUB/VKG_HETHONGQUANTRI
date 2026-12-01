@@ -173,7 +173,7 @@ Tiêu chuẩn: Luật Kế toán Đ.54 k.1 (trung cấp kế toán trở lên; c
 | K-5 | Người giữ sổ HS-01 và đầu mối nhận phản ánh | Giám đốc; nhóm ISO, BM |
 | K-6 | Ngày chốt số liệu M1–M5 hằng tháng | Nhóm ISO |
 | K-7 | Đại diện ISO học khóa đánh giá viên nội bộ ở đâu, chi phí | Giám đốc |
-| R3-47 (Giám đốc trả lời "2" ngày 15/11, thay R3-KTT 14/11) | Đơn vị dịch vụ kế toán, chi phí; người đi học lớp bồi dưỡng kế toán trưởng, thời điểm. Chữ "2" chỉ một chữ số, hiểu là phương án (2) – chờ Giám đốc xác nhận | Giám đốc |
+| R3-47 (Giám đốc trả lời "2" ngày 15/11, thay R3-KTT 14/11) | Đơn vị dịch vụ kế toán, chi phí; người đi học lớp bồi dưỡng kế toán trưởng, thời điểm. Giám đốc đã xác nhận ngày 22/11/2026: phương án (2) (thuê dịch vụ kế toán có kế toán trưởng ngay; người trong công ty học lớp bồi dưỡng) | Giám đốc |
 
 ### Đã sửa theo rà soát (R3, 14/11/2026)
 

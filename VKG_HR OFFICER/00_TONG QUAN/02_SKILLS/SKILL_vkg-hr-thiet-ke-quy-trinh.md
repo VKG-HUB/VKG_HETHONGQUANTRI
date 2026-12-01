@@ -33,6 +33,7 @@ Yêu cầu xây dựng hoặc cải tiến một quy trình HR.
 - Thời hạn tính bằng ngày làm việc.
 - Bước có yếu tố pháp lý (thử việc, ký HĐLĐ, chấm dứt HĐLĐ, kỷ luật, BHXH, ATVSLĐ) phải ghi căn cứ.
 - Đặt tên file theo `04_QUY_TAC_VAN_HANH.md`; bản nháp là v0.x.
+- Văn phong quy trình phát cho nhân viên: theo mục "Tài liệu triển khai và tài liệu giao khách: viết như người làm việc viết" trong `KHO-TRI-THUC-VKG\02-BAN-GIAO-NHAN-SU\WIKI-CHUNG\quy-tac-noi-dung-va-thuong-mai.md`; tự kiểm theo quy tắc 8 của mục đó.
 
 ## Kiểm tra trước khi giao
 1. Chạy phiếu tự kiểm C1–C7 trong `03_TIEU_CHI_THUC_HIEN_NGHIEM_THU.md`.

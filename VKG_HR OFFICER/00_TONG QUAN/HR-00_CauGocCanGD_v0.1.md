@@ -6,7 +6,7 @@ Nguyên văn câu trả lời Giám đốc (qua bảng Đánh giá độc lập,
 
 ## 1. Số liệu quét ngày 15/11 (bản .md nguồn của bộ nộp, không tính khối nội bộ cuối file)
 
-- 337 dấu [CẦN …] trong 48 file .md (đánh giá viên đếm 229 chỗ trong 37 trên 49 file; khác số vì cách đếm: em đếm từng dấu trong bản nguồn). Dùng số đã quét làm gốc, đối chiếu lại khi đóng gói 19/11.
+- 337 dấu [CẦN …] trong 48 file .md (đánh giá viên đếm 229 chỗ trong 37 trên 49 file; khác số vì cách đếm: em đếm từng dấu trong bản nguồn). Dùng số đã quét làm gốc, đối chiếu lại khi đóng gói 19/11. **Đếm lại 19/11: 313 dấu trong 41 file** (không tính phiếu yêu cầu biểu mẫu, khối nội bộ, sau sửa R3-47); số này thay cho 337 khi nộp.
 - 45 dấu là [CẦN ĐỐI CHIẾU / KIỂM LẠI / rà soát]: việc của nhóm và luật sư, **không hỏi Giám đốc** (đối chiếu nguyên văn luật, số điều, Công báo, TT 25/2026…).
 - Còn khoảng 290 dấu [CẦN XÁC NHẬN]: gom vào các câu gốc dưới đây.
 
@@ -68,3 +68,4 @@ Tổng: khoảng 23 câu (A1–A7, B1–B8 gộp thành 15; D1–D8) – trong k
 2. Khi Giám đốc trả lời một câu gốc, nhóm điền cả loạt chỗ liên quan và dựng lại Word/PDF những file có đổi; không dựng cả bộ.
 3. Nhóm (b) điền số đề xuất kèm căn cứ trước 19/11 ở bản trình đánh dấu "đề xuất"; việc này **chưa làm**, cần giao trước 17/11 (xem báo cáo gửi HTQT-00).
 4. Nhóm (d), (a) còn chờ: ghi vào VIEC-CHO-GIAM-DOC (HTQT-00 ghi).
+5. Đề xuất cho Giám đốc (chưa có quyết định): đặt một buổi duyệt cố định khoảng 60 phút mỗi tuần để duyệt gói tài liệu nhân sự theo thứ tự ký; HTQT-00 ghi vào sổ khi Giám đốc đồng ý.

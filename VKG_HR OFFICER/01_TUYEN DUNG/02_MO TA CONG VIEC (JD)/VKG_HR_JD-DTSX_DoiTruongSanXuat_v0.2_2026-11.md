@@ -6,6 +6,8 @@
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
+
 **Phục vụ ISO điều:** 5.3 · 7.2 a · 7.3 (phổ biến chính sách cho thợ) · 7.1.4 · 8.5.1 · 9.1.1 (đếm hàng lỗi M3) · 10.2 (họp thứ Hai sửa gốc).
 **Căn cứ pháp luật:** BLLĐ 45/2019/QH14 Đ.21, Đ.122 (lập biên bản vi phạm – thẩm quyền xử lý kỷ luật thuộc Giám đốc); Luật ATVSLĐ 84/2015/QH13; NĐ 44/2016/NĐ-CP (người phụ trách bộ phận sản xuất: nhóm 1); Luật PCCC và CNCH 55/2024/QH15, NĐ 105/2025/NĐ-CP Đ.14, Đ.16, Đ.20 k.2 (người được phân công phụ trách PCCC).
 **Chức danh đề xuất:** công ty chưa có chức danh chính thức; JD này áp dụng khi Giám đốc ban hành sơ đồ tổ chức (ST-04) và giao nhiệm vụ. Nơi làm việc ("CN1", "CN2" là mã nội bộ hai xưởng): CN1 = Chi nhánh Công ty, mã số 0311563372-002, địa chỉ 144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất), gồm văn phòng; CN2 = Địa điểm kinh doanh Phước Tân (địa điểm kinh doanh 001, mã 00001, trực thuộc công ty), P. Phước Tân, Đồng Nai.
@@ -18,7 +20,7 @@
 | Chức danh | Đội trưởng tổ sản xuất – người được Giám đốc giao phụ trách tổ sản xuất (một người ở CN1, một người ở CN2) |
 | Bộ phận | Quản lý cấp trung |
 | Cấp bậc | Quản lý cấp trung · nhóm lương 2 (theo Quy chế lương, bản nháp) |
-| Báo cáo trực tiếp | Phó Giám đốc [CẦN XÁC NHẬN: PGĐ hay Giám đốc] |
+| Báo cáo trực tiếp | Phó Giám đốc Sản xuất (hiện Giám đốc kiêm) [CẦN XÁC NHẬN: báo cáo Phó Giám đốc Sản xuất hay Giám đốc] |
 | Quản lý trực tiếp | Mọi thợ và lao động phổ thông của tổ (số hiện có mỗi xưởng [CẦN XÁC NHẬN]; định biên đề xuất CN1: 11, CN2: 4) |
 | Nơi làm việc | Xưởng CN1 (144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất)) hoặc xưởng CN2 (Phước Tân, Đồng Nai) |
 | Định biên · hiện có | 2 · chưa giao (2 người đang dẫn việc 2 xưởng, kiêm nhiệm tự phát); Giám đốc giao bằng quyết định giao phụ trách tổ, ký **trước nội quy lao động** |
@@ -31,14 +33,14 @@ Tổ chức sản xuất của xưởng: giao việc, giữ tiến độ, tự k
 
 | # | Nhiệm vụ | Tỷ trọng | Kết quả, bằng chứng |
 |---|---|---|---|
-| 1 | Nhận lệnh sản xuất (SX-01) và đơn lẻ; xếp thứ tự, giao việc từng người, từng máy hằng ngày; báo PGĐ khi không kịp ngày hẹn trước khi trễ | 25% | Lệnh có người làm, ngày xong; báo trễ trước hạn |
+| 1 | Nhận lệnh sản xuất (SX-01) và đơn lẻ; xếp thứ tự, giao việc từng người, từng máy hằng ngày; báo Phó Giám đốc Sản xuất (hiện Giám đốc) khi không kịp ngày hẹn trước khi trễ | 25% | Lệnh có người làm, ngày xong; báo trễ trước hạn |
 | 2 | Theo dõi tiến độ, chất lượng tại chỗ; nhắc tự kiểm; đếm hàng lỗi của tổ mỗi tháng (ST-05 M3); dự họp 15 phút thứ Hai cùng Giám đốc chọn 1 lỗi lặp lại để sửa gốc | 15% | Số liệu M3 của xưởng gửi Đại diện ISO trước ngày 5 tháng sau [CẦN XÁC NHẬN ngày]; biên bản họp |
 | 3 | Ghi phiếu KPI sản xuất theo tuần (NS-14), chấm công tổ; giao hàng, ghi biên bản giao nhận GH-02 khi được giao (số liệu M1) | 10% | NS-14 đủ ngày; GH-02 có ngày giao |
 | 4 | An toàn lao động tại xưởng: phân công đúng người đã huấn luyện, có thẻ an toàn; kiểm bảo hộ; cấp phát bảo hộ, ghi sổ NS-05; kiểm cuối ca (NS-12); dừng máy, dừng việc khi mất an toàn; báo sự cố ngay | 15% | NS-05, NS-12 đủ; 0 tai nạn |
 | 5 | **Người phụ trách PCCC tại xưởng** (theo QĐ-003): chỉ huy ban đầu khi có cháy cho tới khi lực lượng chữa cháy đến; tự kiểm tra thường xuyên ≤ 1 tháng/lần, ký sổ NS-06; soạn và tổ chức thực tập phương án chữa cháy ≥ 1 lần/năm | 10% | Sổ NS-06 ký đủ tháng; biên bản thực tập |
-| 6 | Kèm cặp, đào tạo tại chỗ; chấm ma trận tay nghề thợ trong tổ (Kế hoạch đào tạo, NS-09); đề xuất nhu cầu tuyển, thử tay nghề ứng viên cùng PGĐ | 10% | Ma trận tay nghề cập nhật; phiếu NS-09 |
+| 6 | Kèm cặp, đào tạo tại chỗ; chấm ma trận tay nghề thợ trong tổ (Kế hoạch đào tạo, NS-09); đề xuất nhu cầu tuyển, thử tay nghề ứng viên cùng Phó Giám đốc Sản xuất (hiện Giám đốc) | 10% | Ma trận tay nghề cập nhật; phiếu NS-09 |
 | 7 | Giữ nội quy: phổ biến nội quy, chính sách chất lượng bản ngắn (ST-02), tài liệu mới cho tổ; lập biên bản vi phạm (NS-08) gửi Giám đốc; thu bản in tài liệu hết hiệu lực (QT-01 B10) | 10% | Danh sách ký phổ biến; NS-08 |
-| 8 | Đề xuất vật tư, dụng cụ, bảo trì máy; báo hỏng máy cho PGĐ, hãng | 5% | Phiếu đề xuất vật tư |
+| 8 | Đề xuất vật tư, dụng cụ, bảo trì máy; báo hỏng máy cho Phó Giám đốc Sản xuất (hiện Giám đốc), hãng | 5% | Phiếu đề xuất vật tư |
 | | **Tổng** | **100%** | |
 
 Đội trưởng CN2 nếu được giao **QC kiêm nhiệm CN2** (đề xuất ST-04 mục 4): thêm nhiệm vụ JD-KN mục 2; giảm tỷ trọng nhiệm vụ 1 và 6 tương ứng.
@@ -54,7 +56,7 @@ Tổ chức sản xuất của xưởng: giao việc, giữ tiến độ, tự k
 
 | Bên trong | Bên ngoài |
 |---|---|
-| PGĐ, Giám đốc: nhận đơn, báo tiến độ, đề xuất · Kỹ thuật: bản vẽ, file cắt, chạy thử · QC kiêm nhiệm: kiểm cuối · Đại diện ISO: số liệu M3, hồ sơ · Kế toán: chấm công, vật tư · Người làm công tác ATVSLĐ: huấn luyện, sổ an toàn · Đội trưởng xưởng kia: điều phối khi chuyển hàng, người | Quý khách lấy hàng, giao hàng tại xưởng · Kỹ thuật viên hãng máy · Lực lượng PCCC khi có sự cố, kiểm tra |
+| Phó Giám đốc Sản xuất (hiện Giám đốc), Phó Giám đốc Kinh doanh: nhận đơn, báo tiến độ, đề xuất · Kỹ thuật: bản vẽ, file cắt, chạy thử · QC kiêm nhiệm: kiểm cuối · Đại diện ISO: số liệu M3, hồ sơ · Kế toán: chấm công, vật tư · Người làm công tác ATVSLĐ: huấn luyện, sổ an toàn · Đội trưởng xưởng kia: điều phối khi chuyển hàng, người | Quý khách lấy hàng, giao hàng tại xưởng · Kỹ thuật viên hãng máy · Lực lượng PCCC khi có sự cố, kiểm tra |
 
 ## 6. Tiêu chuẩn
 
@@ -102,7 +104,7 @@ Người phụ trách PCCC tại xưởng (đã gồm ở nhiệm vụ 5; cử b
 
 | # | Nội dung | Ai |
 |---|---|---|
-| 1 | Đội trưởng báo cáo PGĐ hay Giám đốc | Giám đốc |
+| 1 | Đội trưởng báo cáo Phó Giám đốc Sản xuất hay Giám đốc (hiện cùng một người) | Giám đốc |
 | 2 | Ai quyết tăng ca, điều người giữa 2 xưởng | Giám đốc |
 | 3 | Đội trưởng có trực tiếp chạy máy không (quyết định nhóm huấn luyện, thẻ an toàn) | Giám đốc, đội trưởng |
 | 4 | Ngày gửi số liệu M3 hằng tháng cho Đại diện ISO | Nhóm ISO |
@@ -130,7 +132,7 @@ Người phụ trách PCCC tại xưởng (đã gồm ở nhiệm vụ 5; cử b
 
 | # | Nội dung | Ai |
 |---|---|---|
-| D-1 | Đội trưởng báo cáo PGĐ hay Giám đốc | Giám đốc |
+| D-1 | Đội trưởng báo cáo Phó Giám đốc Sản xuất hay Giám đốc (hiện cùng một người) | Giám đốc |
 | D-2 | Ai quyết tăng ca, điều người giữa 2 xưởng | Giám đốc |
 | D-3 | Đội trưởng có trực tiếp chạy máy không (quyết định nhóm huấn luyện, thẻ an toàn) | Giám đốc, đội trưởng |
 | D-4 | Ngày gửi số liệu M3 hằng tháng cho Đại diện ISO | Nhóm ISO |
@@ -160,3 +162,7 @@ Người phụ trách PCCC tại xưởng (đã gồm ở nhiệm vụ 5; cử b
 ### Đã sửa theo kiểm hình PDF lần 2 (15/11/2026)
 
 - Thay mã nội bộ (G2, G4, G5, G7, G8, G9, G11, MT2, MT5–MT7, "file 01 mục 3") bằng tên văn bản hoặc bỏ.
+
+### Đã sửa chỗ "Phó Giám đốc" cũ (22/11/2026, HR-00b)
+
+- Chỗ "PGĐ" (báo cáo, báo trễ, thử tay nghề, báo hỏng máy, quan hệ công việc, hai câu chờ) đổi sang Phó Giám đốc Sản xuất (hiện Giám đốc kiêm), theo ST-04 v0.5 mục 2b và 3.1. Chưa dựng lại Word/PDF; dựng sau khi Giám đốc duyệt ST-04.

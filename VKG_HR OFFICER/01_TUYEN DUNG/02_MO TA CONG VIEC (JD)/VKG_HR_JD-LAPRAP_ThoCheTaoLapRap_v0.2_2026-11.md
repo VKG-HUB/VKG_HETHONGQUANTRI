@@ -47,7 +47,7 @@ Không lắp khi chi tiết sai, thiếu; dừng và báo khi thấy lỗi (ST-0
 
 | Bên trong | Bên ngoài |
 |---|---|
-| Đội trưởng · Kỹ thuật (bản vẽ lắp, chạy thử) · Thợ laser, chấn, hàn, mài · QC kiêm nhiệm | Quý khách khi lắp đặt, bàn giao tại công trình (theo chỉ đạo đội trưởng, PGĐ) |
+| Đội trưởng · Kỹ thuật (bản vẽ lắp, chạy thử) · Thợ laser, chấn, hàn, mài · QC kiêm nhiệm | Quý khách khi lắp đặt, bàn giao tại công trình (theo chỉ đạo đội trưởng, Phó Giám đốc Sản xuất) |
 
 ## 6. Tiêu chuẩn
 
@@ -142,3 +142,7 @@ QC kiêm nhiệm (JD-KN mục 2) · An toàn, vệ sinh viên (JD-KN mục 5).
 ### Đã sửa theo kiểm hình PDF lần 2 (15/11/2026)
 
 - Thay mã nội bộ (G2, G4, G5, G7, G8, G9, G11, MT2, MT5–MT7, "file 01 mục 3") bằng tên văn bản hoặc bỏ.
+
+### Đã sửa chỗ "Phó Giám đốc" cũ (22/11/2026, HR-00b)
+
+- "PGĐ" đổi sang Phó Giám đốc Sản xuất (việc lắp đặt tại công trình do kế hoạch sản xuất điều phối). Chưa dựng lại Word/PDF; dựng sau khi Giám đốc duyệt ST-04.

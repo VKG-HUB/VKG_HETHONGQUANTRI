@@ -6,6 +6,8 @@
 
 **BẢN NHÁP TRÌNH DUYỆT – CHƯA KÝ**
 
+**Lưu ý: một số căn cứ pháp lý của văn bản này chưa được đối chiếu với nguyên văn từ nguồn chính thức; đánh giá viên đang đối chiếu. Chưa ký khi chưa hoàn tất.**
+
 **Phục vụ ISO điều:** 5.3 · 7.2 a · 7.1.4 · 8.5.1.
 **Căn cứ pháp luật:** BLLĐ 45/2019/QH14 Đ.21, Đ.113 k.1; Luật ATVSLĐ 84/2015/QH13 Đ.21, Đ.23; NĐ 44/2016/NĐ-CP (nhóm 3); TT 11/2020/TT-BLĐTBXH mục 53 "Mài khô kim loại", mục 114 vận hành máy mài (loại IV).
 **Chức danh đề xuất:** công ty chưa có chức danh chính thức; JD này áp dụng khi Giám đốc ban hành sơ đồ tổ chức (ST-04) và giao nhiệm vụ. Nơi làm việc ("CN1", "CN2" là mã nội bộ hai xưởng): CN1 = Chi nhánh Công ty, mã số 0311563372-002, địa chỉ 144/46 đường Thống Nhất, khu phố Tân Hòa, Phường Đông Hòa, TP.HCM (nay là số 42A Thống Nhất), gồm văn phòng; CN2 = Địa điểm kinh doanh Phước Tân (địa điểm kinh doanh 001, mã 00001, trực thuộc công ty), P. Phước Tân, Đồng Nai.

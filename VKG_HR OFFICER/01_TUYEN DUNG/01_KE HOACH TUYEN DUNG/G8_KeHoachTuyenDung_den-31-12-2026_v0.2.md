@@ -24,7 +24,7 @@
 
 | Bộ phận | Định biên (Giám đốc chốt) | Hiện có (15 người) | Còn thiếu |
 |---|---|---|---|
-| Ban giám đốc | 2 | [CẦN XÁC NHẬN] | — |
+| Ban giám đốc (Giám đốc, Phó Giám đốc Kinh doanh; thêm Phó Giám đốc Sản xuất, mục 2.3) | 2 hoặc 3 [CẦN XÁC NHẬN: định biên thành 27 hay vẫn 26] | [CẦN XÁC NHẬN] | — |
 | Quản lý cấp trung (đội trưởng tổ SX) | 2 | [CẦN XÁC NHẬN] | — |
 | Kỹ thuật | 4 | [CẦN XÁC NHẬN] | — |
 | Sản xuất | 15 | [CẦN XÁC NHẬN] | — |
@@ -42,6 +42,18 @@ Thứ tự đề xuất ở mục 3 dựa trên những chỗ thiếu đã biế
 | D3 | **Kỹ thuật thiết kế** (2/4) | Thiết kế máy, thiết bị theo yêu cầu nằm trong phạm vi chứng nhận ISO (8.3). Kỹ thuật còn làm báo giá theo bản vẽ, file cắt laser. Đang có 3 người cùng nhận đơn (ST-04 mục 5.2) | TB–Cao |
 | D4 | **Lao động phổ thông, thợ phụ** | Thợ chính phải tự bốc xếp, vệ sinh, nên mất giờ máy. Người phụ việc có thể được kèm để thành thợ hàn (nguồn thợ hàn từ trong xưởng) | TB |
 | D5 | **Vai kiêm nhiệm** (Đại diện ISO, QC, người làm công tác ATVSLĐ, ATVSV, PCCC) | Phải giao cho 15 người hiện có. Thêm người giúp những người được cử có giờ làm vai mới | TB |
+| D6 | **Phó Giám đốc Sản xuất** (vị trí mới theo lệnh Giám đốc 22/11/2026; chưa có người) | Sản xuất, kế hoạch, điều phối hai xưởng, duyệt mua vật tư, bảo trì, PCCC hiện do Giám đốc kiêm; Phó Giám đốc hiện tại chuyển sang kinh doanh, khách hàng (ST-04 v0.4 đang soạn). Thiếu người này thì Giám đốc vừa giữ vai cốt lõi vừa điều hành xưởng | Cao (chưa xếp thứ tự, mục 2.3) |
+
+### 2.3 Phó Giám đốc Sản xuất (bổ sung 22/11/2026, đề xuất, chờ Giám đốc)
+
+Giám đốc quyết: thêm một Phó Giám đốc phụ trách sản xuất, kế hoạch, điều phối hai xưởng; việc chưa có người thì Giám đốc kiêm. Kế hoạch này **chưa đặt vị trí vào thứ tự tuyển** của mục 3 vì chưa có quyết định về định biên, cách tuyển và mức lương. Các câu chờ Giám đốc:
+
+- **Hướng Giám đốc đang cân nhắc (22/11/2026):** Phó Giám đốc Sản xuất kiêm trưởng kỹ thuật; bộ phận kỹ thuật tổ chức hỗ trợ sản xuất. Chưa chốt. Phó Giám đốc Kinh doanh không duyệt mua hàng nữa; việc này giao Phó Giám đốc Sản xuất (hiện Giám đốc kiêm).
+- **[CẦN XÁC NHẬN] Định biên:** thành 27 người hay vẫn 26 (vị trí này nằm trong 26 hay thêm; nếu kiêm trưởng kỹ thuật thì có nằm trong 4 người kỹ thuật không)?
+- **[CẦN XÁC NHẬN] Thứ tự ưu tiên tuyển:** trước hay sau hai thợ hàn, kế toán, kỹ thuật thiết kế, lao động phổ thông (mục 3.1)?
+- **[CẦN XÁC NHẬN] Nguồn:** tuyển ngoài hay đề bạt một người phụ trách tổ sản xuất?
+- Mức lương: theo nhóm 1 của quy chế lương (quản lý), số tiền chờ quy chế lương; chưa tự đặt.
+- Mô tả công việc: JD-PGD-SX (đang soạn, HR-00b); người ký tuyển và phỏng vấn tay nghề tạm là Giám đốc (kiêm).
 
 ---
 

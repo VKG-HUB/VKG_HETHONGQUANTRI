@@ -12,7 +12,7 @@ TP. Hồ Chí Minh, ngày …… tháng …… năm 2026
 Căn cứ Luật Doanh nghiệp số 59/2020/QH14 ngày 17/6/2020, được sửa đổi, bổ sung bởi Luật số 03/2022/QH15 và Luật số 76/2025/QH15 (Điều 63 khoản 2 điểm đ: Giám đốc bổ nhiệm, miễn nhiệm người quản lý khác trừ chức danh thuộc thẩm quyền Hội đồng thành viên);
 Căn cứ Bộ luật Lao động số 45/2019/QH14 ngày 20/11/2019;
 Căn cứ Sơ đồ tổ chức, chức danh, trách nhiệm (ST-04) ban hành kèm Quyết định số VKG/HR/QĐ-001/2026;
-Xét đề nghị của Phó Giám đốc,
+Xét đề nghị của Phó Giám đốc Sản xuất [CẦN XÁC NHẬN: hiện Giám đốc kiêm; bỏ căn cứ này nếu Giám đốc tự đề xuất],
 
 **QUYẾT ĐỊNH:**
 
@@ -23,14 +23,14 @@ Giao Ông/Bà ………………………, hiện làm ……………………�
 1. Nhiệm vụ theo mô tả công việc JD-DTSX: giao việc, theo dõi tiến độ; đếm hàng lỗi của tổ; ghi phiếu KPI tuần, kiểm tra cuối ca; cấp phát bảo hộ; kèm thợ, chấm tay nghề; phổ biến nội quy, tài liệu cho tổ; lập biên bản vi phạm gửi Giám đốc.
 2. Là người phụ trách phòng cháy, chữa cháy tại xưởng theo Quyết định số VKG/HR/QĐ-003/2026.
 3. Quyền hạn theo ST-04 mục 7: phân việc, điều người trong tổ trong ngày; dừng máy, dừng việc khi mất an toàn; không tự xử lý kỷ luật.
-4. Báo cáo trực tiếp: Phó Giám đốc [CẦN XÁC NHẬN].
+4. Báo cáo trực tiếp: Phó Giám đốc Sản xuất (hiện Giám đốc kiêm) [CẦN XÁC NHẬN].
 
 **Điều 3. Quyền lợi**
 Lương theo nhóm chức danh và phụ cấp chức vụ (nếu có) theo Quy chế lương VKG/HR/QC-001/2026, ghi tại phụ lục hợp đồng lao động ký cùng ngày.
 
 **Điều 4. Hiệu lực và thi hành**
 1. Quyết định này có hiệu lực kể từ ngày ký.
-2. Ông/Bà có tên tại Điều 1, Phó Giám đốc, người lao động trong tổ và các cá nhân liên quan chịu trách nhiệm thi hành Quyết định này.
+2. Ông/Bà có tên tại Điều 1, Phó Giám đốc Sản xuất, người lao động trong tổ và các cá nhân liên quan chịu trách nhiệm thi hành Quyết định này.
 
 **GIÁM ĐỐC**
 (Ký, ghi rõ họ tên, đóng dấu)

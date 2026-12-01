@@ -117,7 +117,8 @@ Số "tạm" thành chính thức khi Giám đốc trả lời H4 (ai cấp số
 | NS-17 | Danh sách ký tên dự đào tạo | Cấp 14/11; BM dựng nháp xong 15/11 (xlsx, macro, PDF bản trắng; 1 trang dọc, 20 dòng); chờ HR-04 xem, chưa phát hành |
 | NS-18 | Hồ sơ đào tạo cá nhân (dùng thật từ 01/04/2027) | Cấp 14/11; BM dựng nháp xong 15/11 (2 trang: A khóa đã học, B mức tay nghề K01–K14 chép từ NS-09); chờ HR-04 xem, chưa phát hành |
 | NS-19 | Hợp đồng thử việc (hợp đồng riêng, không phải HĐLĐ; nội dung ở `G1_NoiDungMauHDLD_v0.5` mục 2b; có quốc hiệu, HT-025) | Cấp 14/11 theo yêu cầu HR-00 sau câu R1-BHXH; nháp NS. Điểm pháp lý (tên gọi khác, thời hạn thử việc, văn bản) ở gói LS5, chờ phiên pháp lý |
-| NS-20 trở đi | Biểu mẫu nhân sự khác | Cấp khi có yêu cầu |
+| NS-36 | Chứng chỉ kỹ năng nội bộ VKG (cho nhân sự làm tủ PCCC và khâu khác; Giám đốc chọn phương án A, HT-041) | Cấp 25/11 theo yêu cầu HR-00. Dải NS-20 đến NS-34 đang để dành cho 15 mẫu nội quy chưa duyệt (I20), NS-35 bỏ không dùng, nên cấp NS-36. HR-00 dựng mẫu; đề xuất số CC-<khâu>-<năm>-<STT>, hiệu lực 24 tháng (thợ hàn 12 tháng), điều kiện cấp NS-09 mức từ 2 (thợ hàn thêm Phần C), Giám đốc ký: **chưa duyệt**. Mẫu mới: chốt trước 05/12 hoặc xin ngoại lệ QĐ-141 (I21) |
+| NS-20 trở đi | Biểu mẫu nhân sự khác | Cấp khi có yêu cầu (NS-20 đến NS-34 để dành cho mẫu nội quy, NS-35 bỏ, NS-36 đã cấp) |
 | MH-xx | Mua hàng, nhà cung cấp | Chưa cấp |
 
 ## Tài liệu tham chiếu (không mang mã HTQT, chỉ dẫn chiếu)
@@ -139,6 +140,21 @@ Mã `JD-<vị trí>` cho mọi chức danh (G6), `KPI-<bộ phận>` (G10) – n
 **12 JD (nháp, ghi 14/11):** JD-GD Giám đốc · JD-PGD Phó Giám đốc · JD-DTSX Đội trưởng sản xuất · JD-KTTK Kỹ thuật thiết kế · JD-KTOAN Kế toán · JD-LASER Thợ laser · JD-CHAN Thợ chấn · JD-HAN Thợ hàn · JD-LAPRAP Thợ lắp ráp · JD-MAI Thợ mài, hoàn thiện · JD-LDPT Lao động phổ thông · JD-KN Phụ lục vai kiêm nhiệm (Đại diện ISO, QC kiêm nhiệm, ATVSLĐ, PCCC).
 
 **Sơ đồ tổ chức, chức danh, ma trận trách nhiệm (ISO dẫn chiếu làm ST-04):** nháp **v0.2** (14/11, đã sửa theo rà soát R3; khớp ST-05 v0.4; Giám đốc giữ vai Q ở P3a, P3b đến khi có trưởng kỹ thuật) `VKG_HR OFFICER\06_NOI QUY CHINH SACH\VKG_HR_ST-04_SoDoToChuc_ChucDanh_TrachNhiem_v0.2_2026-11`; ban hành bằng `VKG/HR/QĐ-001/2026` (số tạm). Hạn JD mọi vị trí 31/12/2026 (MT3). Cần thêm nhiệm vụ Đại diện ISO, QC kiêm nhiệm.
+
+## Dải mã giữ chỗ cho bộ hồ sơ chất lượng sản phẩm (ghi 26/11/2026, HTQT-00)
+
+Phiên "Bộ hồ sơ kiểm soát chất lượng sản xuất tủ PCCC" đề nghị mã trung tính thay mã tự đặt PCCC-xx, SE-xx (căn cứ: Giám đốc đồng ý tách ba lớp, PCCC-QĐ-16 26/11; bản đồ `05_DU_AN_KHACH_HANG\2026-11_TU-PCCC\00_QUAN_LY_DU_AN\BAN-DO-BA-LOP_v0.1.md`, chờ Giám đốc duyệt). **Chỉ giữ chỗ, chưa cấp mã chính thức, chưa đổi mã nào.** Cấp từng số khi Giám đốc duyệt bản đồ và nhóm dựng tài liệu báo. Theo QUY-TAC-MA-CHUNG: quy trình dùng `QT-xx`, tiêu chí kiểm dùng `HD-xx`, biểu dùng nhóm `CL` (chất lượng). Mô-đun không có tiền tố riêng, tách bằng dải số.
+
+| Lớp | Tài liệu (QT, HD) | Biểu (CL) |
+|---|---|---|
+| A. Lõi chung | QT-07 đến QT-08 (kế hoạch chất lượng sản phẩm); HD-21 đến HD-24 (khung ITP, danh mục hồ sơ lô, dự phòng) | CL-10 đến CL-19 (6 biểu: kiểm vật tư đầu vào, kiểm gia công, kiểm cuối, hồ sơ nhân sự triển khai, phiếu xuất xưởng kiêm CQ, dự phòng) |
+| B1. Sơn tĩnh điện | QT-09 đến QT-10 (quy trình sơn, kiểm soát nhà thầu phụ); HD-25 đến HD-26 (quy cách, kiểm lớp sơn) | CL-20 đến CL-29 (7 biểu; phiếu đo chiều dày màng sơn gộp một biểu dùng cả epoxy, đặt ở dải này) |
+| B2. Sơn epoxy | QT-11; HD-27 đến HD-28 | CL-30 đến CL-39 (4 biểu, trừ biểu đo chiều dày đã gộp) |
+| B3. Mạ kẽm (dự phòng) | QT-12; HD-29 đến HD-30 | CL-40 đến CL-49 |
+
+Không đụng: CL-01 (phiếu kiểm lắp ráp máy), CL-02 đến CL-09 (để cho yêu cầu ISO-03: tem ĐẠT/KHÔNG ĐẠT, phiếu đo mức A, sổ hàng lỗi, phản ánh, bảo hành), NL-xx (sổ dụng cụ đo).
+**Tờ thông số theo hợp đồng (lớp C):** là hồ sơ của từng đơn hàng, không phải tài liệu kiểm soát nên không cấp mã tài liệu mới; BM-00 đề xuất (26/11) coi là phụ lục của hợp đồng/đơn hàng (loại 2), không cấp dãy số riêng: in "mã mẫu + số chứng từ loại 2 của đơn" (ví dụ PCCC-Fxx / 26110421-21-HGT, theo QĐ-75, 77), số hợp đồng khách tự đặt chỉ là ô thông tin, đổi thông số thì tăng lượt. Giám đốc chưa duyệt; BM-00 chưa đối chiếu nguyên văn QĐ-75, 77: [CẦN XÁC NHẬN].
+**Việc cấp công ty:** PCCC-F10 phiếu không phù hợp dự kiến nằm trong CL-02 đến CL-09 (sổ hàng lỗi); PCCC-F11 danh mục thiết bị đo dự kiến nằm trong NL-xx (sổ dụng cụ đo). **Cải chính 26/11 (ISO-02):** phía ISO-03 mới có ý tưởng ở `ISO-03_QC_CUOI\DE-XUAT-QC-CUOI_v1.md` (tem đỏ HÀNG LỖI, nhóm Zalo, sổ dụng cụ đo đối chiếu thước chuẩn), chưa có biểu hay quy trình, và hiện không có phiên ISO-03. Nên cứ dùng tạm PCCC-F10, F11; khi ISO-03 có biểu chung thì đối chiếu từng ô trước khi chuyển dẫn chiếu. Không cấp thêm mã cho hai biểu này trong dải trên.
 
 ## Tài liệu bên ngoài (tiêu chuẩn áp dụng) – ISO 9001 điều 7.5.3, 8.4
 

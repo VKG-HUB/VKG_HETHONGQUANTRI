@@ -24,8 +24,8 @@
 ## 2. Địa điểm làm việc
 | Địa điểm | Địa chỉ | Chức năng | Hình thức đăng ký | Vùng lương tối thiểu |
 |---|---|---|---|---|
-| Văn phòng chính + Xưởng CN1 Đông Hòa | 42A Đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM | Điều hành; laser 6 kW, laser ống, chấn, đột, hàn laser, chế tạo inox | **Chi nhánh Công ty TNHH Thương mại Kỹ thuật Dịch vụ Việt Khoa**, mã số 0311563372-002; địa chỉ trên giấy **144/46 đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM (nay là số 42A Thống Nhất)** – cùng một nơi, đổi số do thay đổi địa chỉ hành chính (HT-021) | **Vùng I** |
-| Xưởng CN2 Phước Tân | Tổ 13, KP Tân Lập, P. Phước Tân, Đồng Nai | Laser 12 kW tấm khổ lớn, thép dày, kết cấu; 500 m² kho bãi | **Địa điểm kinh doanh 001 – Công ty TNHH Thương mại Kỹ thuật Dịch vụ Việt Khoa**, mã 00001, trực thuộc công ty | **Vùng I** |
+| Văn phòng chính + Xưởng CN1 Đông Hòa | 42A Đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM | 1.000 m². Điều hành; laser 6 kW, laser ống, chấn, đột, hàn laser, chế tạo inox; máy đang dùng | **Chi nhánh Công ty TNHH Thương mại Kỹ thuật Dịch vụ Việt Khoa**, mã số 0311563372-002; địa chỉ trên giấy **144/46 đường Thống Nhất, KP Tân Hòa, P. Đông Hòa, TP.HCM (nay là số 42A Thống Nhất)** – cùng một nơi, đổi số do thay đổi địa chỉ hành chính (HT-021) | **Vùng I** |
+| Xưởng CN2 Phước Tân | Tổ 13, KP Tân Lập, P. Phước Tân, Đồng Nai | 1.000 m² xưởng + 500 m² kho bãi. Laser 12 kW tấm khổ lớn, thép dày, kết cấu; máy đang dùng | **Địa điểm kinh doanh 001 – Công ty TNHH Thương mại Kỹ thuật Dịch vụ Việt Khoa**, mã 00001, trực thuộc công ty | **Vùng I** |
 
 **Lương tối thiểu vùng I** (Nghị định 293/2025/NĐ-CP, áp dụng từ 01/01/2026): **5.310.000 đồng/tháng · 25.500 đồng/giờ**. Tra cứu ngày 2026-11-02 trên Thư viện Pháp luật và LuatVietnam. Kế toán đối chiếu văn bản gốc trước khi dùng cho quy chế lương.
 - Hai địa điểm **cùng vùng I**, nên không phát sinh chênh lệch lương tối thiểu giữa hai xưởng.
